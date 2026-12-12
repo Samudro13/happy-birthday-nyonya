@@ -3940,6 +3940,63 @@
       border-color: rgba(255, 255, 255, 0.03);
     }
 
+    /* === MODE NERAKA: LEVEL 10, 11, 12 === */
+    .mg-hell-hud {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 0 auto 8px;
+      max-width: 380px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .mg-hell-pill {
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(255, 250, 244, 0.92);
+      border: 1.5px solid var(--paper-edge);
+    }
+    .mg-hell-pill.danger {
+      background: rgba(235, 92, 114, 0.16);
+      border-color: rgba(181, 67, 94, 0.45);
+      color: var(--wc-rose-deep);
+    }
+    .mg-timer-track {
+      width: 100%;
+      max-width: 380px;
+      height: 8px;
+      margin: 0 auto 10px;
+      border-radius: 999px;
+      background: rgba(164, 128, 114, 0.22);
+      overflow: hidden;
+    }
+    .mg-timer-fill {
+      height: 100%;
+      width: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #628F6E, #EBB03E, #C94664);
+      transition: width 0.1s linear;
+    }
+    .mg-maze-grid.grid-13 {
+      grid-template-columns: repeat(13, 1fr);
+      width: min(378px, 100%);
+    }
+    .mg-maze-grid.grid-13 .mg-maze-cell {
+      font-size: 0.68rem;
+    }
+    .mg-maze-cell.trap-warn {
+      background: rgba(235, 176, 62, 0.45);
+    }
+    .mg-maze-cell.trap-zap {
+      background: rgba(201, 70, 100, 0.55);
+    }
+    .mg-shake-err {
+      animation: gentleShake 0.36s ease;
+    }
+
     .mg-maze-dpad {
       display: grid;
       grid-template-columns: repeat(3, 44px);
@@ -5798,7 +5855,7 @@
               Selamat Ulang Tahun, <span class="accent-name" id="heroRecipientName">Cantik</span>!
             </h1>
             <p class="hero-sub">
-             Ini sesuatu yang kamu minta di tahun lalu di konichiwa kalo nggak salah kamu mintanya, dan janji tahun lalu yang tidak sempat aku buat karena kita selalu disibukan oleh UAS dan Studio di setiap desember, tapi setidaknya tahun lalu aku traktir kamu makan sate padang tepat di tengah malam di hari ini, jadi tahun ini aku buatkan web ucapan yang kamu mau dan juga biar hari spesialmu tidak sekadar lewat di layar notifikasi, aku buatkan sebuah taman tulip kecil, yang bisa menjadi tempat kecil untuk berhenti sejenak, membaca pelan, dan merayakan bertambahnya umurmu.
+              Ini sesuatu yang kamu minta di tahun lalu di konichiwa kalo nggak salah kamu mintanya, dan janji tahun lalu yang tidak sempat aku buat karena kita selalu disibukan oleh UAS dan Studio di setiap desember, tapi setidaknya tahun lalu aku traktir kamu makan sate padang tepat di tengah malam di hari ini, jadi tahun ini aku buatkan web ucapan yang kamu mau dan juga biar hari spesialmu tidak sekadar lewat di layar notifikasi, aku buatkan sebuah taman tulip kecil, yang bisa menjadi tempat kecil untuk berhenti sejenak, membaca pelan, dan merayakan bertambahnya umurmu.
             </p>
           </div>
         </div>
@@ -6470,9 +6527,9 @@
                   <line x1="-58" y1="2" x2="58" y2="2" stroke="#E8D8CC" stroke-width="1.4" />
                   <line x1="-58" y1="20" x2="36" y2="20" stroke="#E8D8CC" stroke-width="1.4" />
                   <text id="wishMiniText" x="0" y="-22" text-anchor="middle" font-family="Caveat, cursive" font-size="15" fill="#4A343B">Harapan untuk Cantik...</text>
-                  <text id="wishMiniText2" x="0" y="-2" text-anchor="middle" font-family="Caveat, cursive" font-size="14" fill="#6A5058">Semoga terkabul</text>
-                  <circle cx="54" cy="24" r="9" fill="#D96B84" />
-                  <circle cx="54" cy="24" r="3" fill="#FFFDF8" opacity="0.85" />
+                  <text id="wishMiniText2" x="0" y="-2" text-anchor="middle" font-family="Caveat, cursive" font-size="14" fill="#6A5058">Semoga terkabul 🤍</text>
+                  <circle cx="54" cy="24" r="10" fill="#E56C86" />
+                  <text x="54" y="28" text-anchor="middle" font-size="10" fill="#FFFDF8">🤍</text>
                 </g>
 
                 <!-- Pesawat kertas cat air bercahaya yang lepas landas dari bunga mekar menuju langit -->
@@ -6503,7 +6560,7 @@
                     <path id="wishRootR2" d="M 211 310 C 219 318, 224 326, 228 335" fill="none" stroke="#FFEEC0" stroke-width="1.4" stroke-linecap="round" />
                   </g>
 
-                  <text id="wishPotLabel" x="210" y="324" text-anchor="middle" font-family="Caveat, cursive" font-size="17" fill="#FFF4E6" opacity="0.94">Pot Harapan</text>
+                  <text id="wishPotLabel" x="210" y="324" text-anchor="middle" font-family="Caveat, cursive" font-size="17" fill="#FFF4E6" opacity="0.94">Pot Harapan 🌷</text>
                 </g>
               </svg>
 
@@ -6602,7 +6659,7 @@
   <!-- Mini-player melayang disembunyikan supaya musik latar Pamungkas selalu mengiringi tanpa tombol matikan -->
   <aside class="floating-song-bar offstage" id="floatingSongBar" style="display:none !important;" aria-hidden="true" aria-label="Pemutar lagu Happy Birthday To You oleh Pamungkas">
     <div class="floating-song-head">
-      <span class="floating-song-title" id="floatingSongTitle">Happy Birthday To You · Pamungkas</span>
+      <span class="floating-song-title" id="floatingSongTitle">🎵 Happy Birthday To You · Pamungkas</span>
       <button class="floating-song-toggle" id="floatingSongToggle" type="button">Sembunyikan</button>
     </div>
     <div class="floating-song-embed" id="floatingSpotifyHost">
@@ -6711,12 +6768,13 @@
 
         <button class="pq-btn pq-btn-gold pq-title-start-btn" id="pqStartQuestBtn" type="button">
           <span>▶ Mulai</span>
+          <span aria-hidden="true">👆🏻</span>
         </button>
         <div class="pq-title-sub-actions">
-          <button class="pq-btn pq-btn-dark" id="pqTitleMusicBtn" type="button" style="display:none;" aria-hidden="true">Musik</button>
-          <button class="pq-btn pq-btn-dark" id="pqTitleLaptopBtn" type="button" style="display:none;" aria-hidden="true">Buka Laptop</button>
-          <button class="pq-btn pq-btn-dark" id="confessGoBdayBtn" type="button">Halaman Ultah</button>
-          <button class="pq-btn pq-btn-dark" id="confessGoLockBtn" type="button">Layar Kunci</button>
+          <button class="pq-btn pq-btn-dark" id="pqTitleMusicBtn" type="button" style="display:none;" aria-hidden="true">🎵 Musik</button>
+          <button class="pq-btn pq-btn-dark" id="pqTitleLaptopBtn" type="button" style="display:none;" aria-hidden="true">💻 Buka Laptop</button>
+          <button class="pq-btn pq-btn-dark" id="confessGoBdayBtn" type="button">🎂 Taman Ultah</button>
+          <button class="pq-btn pq-btn-dark" id="confessGoLockBtn" type="button">🔒 Layar Kunci</button>
         </div>
       </div>
     </div>
@@ -6733,16 +6791,16 @@
 
       <div class="pq-top-right">
         <div class="pq-icon-row">
-          <button class="pq-icon-btn" id="pqSwitchSceneBtn" type="button" style="display:none;" title="Pindah Taman / Ruang Keluarga">Rumah</button>
-          <button class="pq-icon-btn" id="pqOpenLaptopHudBtn" type="button" style="display:none;" title="Buka Laptop TulipOS">Laptop</button>
-          <button class="pq-icon-btn" id="pqOpenTetrisHudBtn" type="button" style="display:none;" title="Main Tetris">Game</button>
-          <button class="pq-icon-btn" id="pqOpenPhotoboothHudBtn" type="button" style="display:none;" title="Photobooth">Foto</button>
-          <button class="pq-icon-btn" id="pqBagBtn" type="button" title="Tas & Catatan">Tas <span id="pqKeyStatusBadge">0/4</span></button>
+          <button class="pq-icon-btn" id="pqSwitchSceneBtn" type="button" style="display:none;" title="Pindah Taman / Ruang Keluarga">🏠 Rumah</button>
+          <button class="pq-icon-btn" id="pqOpenLaptopHudBtn" type="button" style="display:none;" title="Buka Laptop TulipOS (Surat, Album, Musik, Catatan)">💻 Laptop</button>
+          <button class="pq-icon-btn" id="pqOpenTetrisHudBtn" type="button" style="display:none;" title="Main Mini-Game Arcade Tetris">🕹️ Game</button>
+          <button class="pq-icon-btn" id="pqOpenPhotoboothHudBtn" type="button" style="display:none;" title="Studio Photobooth Chibi">📸 Foto</button>
+          <button class="pq-icon-btn" id="pqBagBtn" type="button" title="Tas & Catatan Petunjuk">🎒 <span id="pqKeyStatusBadge">0/4 🗝️</span></button>
           <button class="pq-icon-btn" id="confessAudioBtn" type="button" title="Putar / Jeda Melodi" style="display:none;" aria-hidden="true">
-            <span>Audio</span><span id="confessAudioLabel" style="display:none;">Putar Melodi</span>
+            <span>🔊</span><span id="confessAudioLabel" style="display:none;">Putar Melodi</span>
           </button>
-          <button class="pq-icon-btn" id="goToBirthdayFromConfess" type="button" title="Ke Halaman Ulang Tahun">Ultah</button>
-          <button class="pq-icon-btn" id="backToLockFromConfess" type="button" title="Kembali ke Layar Kunci">Kunci</button>
+          <button class="pq-icon-btn" id="goToBirthdayFromConfess" type="button" title="Ke Taman Ulang Tahun (12122003)">🎂</button>
+          <button class="pq-icon-btn" id="backToLockFromConfess" type="button" title="Kembali ke Layar Kunci">🔒</button>
         </div>
         <div class="pq-hint-banner" id="pqHintBanner" style="display:none;"></div>
       </div>
@@ -6760,7 +6818,7 @@
       </div>
 
       <div class="pq-action-cluster">
-        <button class="pq-btn pq-btn-gold" id="pqInteractBtn" type="button">Interaksi (E)</button>
+        <button class="pq-btn pq-btn-gold" id="pqInteractBtn" type="button">✨ Interaksi (E)</button>
       </div>
     </div>
 
@@ -6791,10 +6849,10 @@
     <div class="pq-modal-backdrop" id="pqParkLetterModal" role="dialog" aria-modal="true" aria-label="Surat pembuka di taman">
       <div class="pq-window">
         <button class="pq-win-close" data-close-pq="pqParkLetterModal" type="button" aria-label="Tutup">✕</button>
-        <div class="pq-win-tag">KOTAK POS TAMAN</div>
-        <h2 class="pq-win-title">Catatan di Kotak Pos</h2>
+        <div class="pq-win-tag">✉️ TITIPAN DI KOTAK POS TAMAN</div>
+        <h2 class="pq-win-title">Sepucuk Catatan Misterius</h2>
         <p class="pq-win-desc" style="font-style: italic; background: #FFFDF7; padding: 14px 16px; border: 2px dashed #B89B72; text-align: left;">
-          "Rumah kecil di ujung tangga terkunci oleh 4 pecahan kunci dan gembok 4 angka. Jelajahi sendiri sudut taman, temui setiap penjaga dan prasasti batu, pecahkan teka-tekinya, lalu catat setiap angka yang kamu temukan."
+          "Rumah kecil di ujung tangga terkunci sangat rapat oleh 4 Pecahan Kunci Emas dan Gembok Sandi 4 Angka. Tidak ada yang akan menuntun langkahmu secara otomatis di sini — gerakkan kakimu sendiri, temui setiap penjaga & batu prasasti di sudut taman, pecahkan semua teka-teki mereka, dan catat setiap angka sandi yang kau temukan."
         </p>
         <button class="pq-btn pq-btn-gold" id="pqParkLetterOkBtn" type="button" style="width: 100%;">Tutup & Mulai Menjelajah Sendiri</button>
       </div>
@@ -6804,7 +6862,7 @@
     <div class="pq-modal-backdrop" id="pqLockedDoorModal" role="dialog" aria-modal="true" aria-label="Pintu rumah terkunci">
       <div class="pq-window">
         <button class="pq-win-close" data-close-pq="pqLockedDoorModal" type="button" aria-label="Tutup">✕</button>
-        <div class="pq-lock-icon-box" aria-hidden="true" style="font-size:0.75rem; font-weight:700; letter-spacing:0.08em;">LOCK</div>
+        <div class="pq-lock-icon-box" aria-hidden="true">🔒</div>
         <div class="pq-win-tag">TERKUNCI RAPAT</div>
         <h2 class="pq-win-title">Pintu Belum Bisa Dibuka.</h2>
         <p class="pq-win-desc" id="pqLockedDoorDesc">
@@ -6818,7 +6876,7 @@
     <div class="pq-modal-backdrop" id="pqPixelPuzzleModal" role="dialog" aria-modal="true" aria-label="Teka-teki rahasia Taman Kecil">
       <div class="pq-window" style="width: min(460px, 94vw); text-align: left;">
         <button class="pq-win-close" data-close-pq="pqPixelPuzzleModal" type="button" aria-label="Tutup">✕</button>
-        <div class="pq-win-tag" id="pqPzTag">TEKA-TEKI</div>
+        <div class="pq-win-tag" id="pqPzTag">🧩 TEKA-TEKI RAHASIA</div>
         <h2 class="pq-win-title" id="pqPzTitle" style="font-size: 1.15rem; margin-bottom: 8px;">Pecahkan Teka-Teki</h2>
         <p class="pq-win-desc" id="pqPzDesc" style="text-align: left; font-size: 0.88rem; margin-bottom: 12px;"></p>
         <div id="pqPzBody"></div>
@@ -6830,7 +6888,7 @@
     <div class="pq-modal-backdrop" id="pqCakeWishModal" role="dialog" aria-modal="true" aria-label="Buat harapan ulang tahun">
       <div class="pq-window pq-starry-window">
         <button class="pq-win-close" data-close-pq="pqCakeWishModal" type="button" aria-label="Tutup">✕</button>
-        <div class="pq-win-tag">SATU HAL LAGI</div>
+        <div class="pq-win-tag">✨ SATU HAL KECIL LAGI</div>
         <h2 class="pq-win-title">Pejamkan mata.<br/>Buat sebuah harapan.</h2>
         <div class="pq-pixel-cake-wrap">
           <canvas id="pqPixelCakeCanvas" width="160" height="136"></canvas>
@@ -6838,7 +6896,8 @@
         <p class="pq-win-desc">
           Semoga yang kamu simpan di dalam hati menemukan jalannya untuk menjadi nyata.
         </p>
-        <button class="pq-btn pq-btn-gold" id="pqBlowWishCandleBtn" type="button" style="padding: 12px 24px;">Padamkan lilinnya</button>
+        <button class="pq-btn pq-btn-gold" id="pqBlowWishCandleBtn" type="button" style="padding: 12px 24px;">Padamkan lilinnya ✨</button>
+        <p style="font-size: 0.72rem; color: #B7A790; margin-top: 12px;">Cukup sentuh tombolnya. Harapannya tetap rahasia.</p>
       </div>
     </div>
 
@@ -6846,20 +6905,22 @@
     <div class="pq-modal-backdrop" id="pqFinalConfessModal" role="dialog" aria-modal="true" aria-label="Petualangan selesai dan pengakuan jujur">
       <div class="pq-window pq-starry-window">
         <button class="pq-win-close" data-close-pq="pqFinalConfessModal" type="button" aria-label="Tutup">✕</button>
+        <div style="font-size: 1.55rem; margin-bottom: 4px;" aria-hidden="true">🌷🤍✨</div>
         <div class="pq-win-tag">HARI INI, AKU INGIN JUJUR PADAMU</div>
+        <div class="pq-chapter-banner">☆ PETUALANGAN SELESAI · 7/7 BAB ☆</div>
         <h2 class="pq-win-title">Selamat ulang tahun,<br/>Moy.</h2>
         <p class="pq-win-desc" style="font-size: 0.96rem; color: #FFF5E4;">
-          "Semoga dunia selalu punya cara baik untuk memelukmu. Dan kalau boleh jujur sepenuhnya di ruang rahasia ini, semakin sering kita ngobrol dan tertawa bareng, perasaanku tumbuh lebih dari sekadar teman biasa. Aku suka kamu, Moy. Tulus, tenang, dan tanpa paksaan."
+          "Semoga dunia selalu punya cara baik untuk memelukmu. Dan kalau boleh jujur sepenuhnya di ruang rahasia ini... semakin sering kita ngobrol dan tertawa bareng, perasaanku tumbuh lebih dari sekadar teman biasa. Aku suka kamu, Moy — tulus, tenang, dan tanpa paksaan."
         </p>
-        <div class="pq-starry-sign">Dengan tulus, dari aku (13 · 03 · 2004)</div>
-        <button class="pq-btn pq-btn-gold" id="pqExploreHouseBtn" type="button" style="padding: 11px 22px;">Buka laptop & jelajahi rumah →</button>
+        <div class="pq-starry-sign">Dengan tulus, dari aku (13 · 03 · 2004) 🤍🌷</div>
+        <button class="pq-btn pq-btn-gold" id="pqExploreHouseBtn" type="button" style="padding: 11px 22px;">Jelajahi rumah & buka laptop →</button>
         <div class="pq-starry-links">
-          <button class="pq-starry-link" id="pqFinalReadLetterLink" type="button">Baca surat lengkap</button>
-          <button class="pq-starry-link" id="pqFinalAlbumLink" type="button">Lihat album</button>
-          <button class="pq-starry-link" id="pqFinalNotesLink" type="button">Baca catatan</button>
-          <button class="pq-starry-link" id="pqFinalTetrisLink" type="button">Main Tetris</button>
-          <button class="pq-starry-link" id="pqFinalPhotoLink" type="button">Photobooth</button>
-          <button class="pq-starry-link" id="pqFinalRestartLink" type="button">Ulang dari awal</button>
+          <button class="pq-starry-link" id="pqFinalReadLetterLink" type="button">✉️ Baca surat lengkap & balas</button>
+          <button class="pq-starry-link" id="pqFinalAlbumLink" type="button">🖼️ Lihat album</button>
+          <button class="pq-starry-link" id="pqFinalNotesLink" type="button">📝 Baca 3 catatan</button>
+          <button class="pq-starry-link" id="pqFinalTetrisLink" type="button">🕹️ Main Tetris</button>
+          <button class="pq-starry-link" id="pqFinalPhotoLink" type="button">📸 Photobooth</button>
+          <button class="pq-starry-link" id="pqFinalRestartLink" type="button">↻ Ulang dari awal</button>
         </div>
       </div>
     </div>
@@ -6868,23 +6929,25 @@
     <div class="pq-modal-backdrop" id="pqLaptopModal" role="dialog" aria-modal="true" aria-label="Laptop TulipOS">
       <div class="pq-window pq-laptop-window">
         <div class="pq-os-topbar">
-          <span>TulipOS · untuk Moy</span>
+          <span>🌷 TulipOS · untuk Moy</span>
           <div style="display:flex; align-items:center; gap:10px;">
-            <span id="pqOsClock">13:03</span>
-            <button class="pq-btn" data-close-pq="pqLaptopModal" type="button" style="padding: 4px 10px; font-size: 0.62rem;">← Kembali</button>
+            <span id="pqOsClock">Ruang Rahasia · 13:03</span>
+            <button class="pq-btn" data-close-pq="pqLaptopModal" type="button" style="padding: 4px 10px; font-size: 0.62rem;">← Kembali ke rumah</button>
           </div>
         </div>
 
         <div class="pq-os-screen">
           <div class="pq-os-greeting">
+            <small>SEBUAH HADIAH KECIL UNTUKMU</small>
             <h2>Halo, Moy.</h2>
+            <p>Beberapa cerita, surat pengakuan jujur, musik, dan catatan kecil. Pilih aplikasi di bawah untuk membukanya.</p>
           </div>
 
           <!-- Aplikasi 1: Surat pengakuan lengkap + pilihan balasan santai -->
           <div class="pq-os-app-window active" id="pqAppSurat">
             <div class="pq-os-app-titlebar">
-              <span>Surat untuk Moy.txt</span>
-              <span>13·03·2004</span>
+              <span>✉️ Surat_Pengakuan_Untuk_Moy.txt</span>
+              <span>[13·03·2004]</span>
             </div>
             <div class="pq-os-app-body">
               <h3 id="confessHeroTitle" style="font-family: var(--font-serif); font-size: 1.5rem; margin-bottom: 4px;">Ada Sesuatu yang Lama Ingin Aku Bilang...</h3>
@@ -6894,14 +6957,14 @@
               <div id="confessSignOff" style="font-family: var(--font-hand); font-size: 1.55rem; color: var(--wc-rose-deep); font-weight: 700; margin: 14px 0 16px;"></div>
 
               <div style="border-top: 2px dashed #B89B72; padding-top: 14px;">
-                <div style="font-family: var(--font-pixel); font-size: 0.72rem; color: #2B1E14; margin-bottom: 4px;">SANTAI SAJA, TANPA TEKANAN</div>
-                <p style="font-size: 0.84rem; color: #5A4634;">Nggak harus langsung jawab hari ini. Kalau mau, kamu bisa pilih salah satu di bawah:</p>
+                <div style="font-family: var(--font-pixel); font-size: 0.72rem; color: #2B1E14; margin-bottom: 4px;">🌤️ SANTAI SAJA, TANPA TEKANAN</div>
+                <p style="font-size: 0.84rem; color: #5A4634;">Nggak harus langsung jawab hari ini kok. Kalau mau, kamu bisa pilih salah satu yang paling menggambarkan perasaanmu:</p>
                 <div class="reply-options" id="confessReplyOptions"></div>
                 <div class="reply-response-box" id="confessResponseBox" role="status" aria-live="polite">
                   <p id="confessResponseText"></p>
                   <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:8px;">
-                    <button class="pq-btn pq-btn-gold" id="copyReplyBtn" type="button" style="font-size: 0.68rem;">Salin Pesan untuk Chat</button>
-                    <button class="pq-btn" id="openDuoPhotoboothBtn" type="button" style="display:none; font-size: 0.68rem; background:#F8D4DD; border-color:#8E243D; color:#4A1322;">Buka Photobooth (6 Pose Berdua)</button>
+                    <button class="pq-btn pq-btn-gold" id="copyReplyBtn" type="button" style="font-size: 0.68rem;">📋 Salin Pesan Singkat untuk Chat</button>
+                    <button class="pq-btn" id="openDuoPhotoboothBtn" type="button" style="display:none; font-size: 0.68rem; background:#F8D4DD; border-color:#8E243D; color:#4A1322;">📸 Buka Photobooth (6 Pose Berdua Terbuka!)</button>
                   </div>
                 </div>
               </div>
@@ -6911,7 +6974,7 @@
           <!-- Aplikasi 2: Album foto kenangan & cerita singkat -->
           <div class="pq-os-app-window" id="pqAppAlbum">
             <div class="pq-os-app-titlebar">
-              <span>Album Kenangan</span>
+              <span>🖼️ Album_Kenangan_&_Tulip.app</span>
               <span id="pqAlbumCounter">1 / 4</span>
             </div>
             <div class="pq-os-app-body pq-album-viewer">
@@ -6927,16 +6990,16 @@
           <!-- Aplikasi 3: Pengatur musik latar di dalam laptop -->
           <div class="pq-os-app-window" id="pqAppMusik">
             <div class="pq-os-app-titlebar">
-              <span>Pemutar Kaset</span>
+              <span>🎵 Pemutar_Kaset_Taman_Kecil.app</span>
               <span>STEREO</span>
             </div>
             <div class="pq-os-app-body" style="text-align: center;">
-              <p style="font-size: 0.88rem; color: #4A3828; margin-bottom: 14px;">Pilih musik latar:</p>
+              <p style="font-size: 0.88rem; color: #4A3828; margin-bottom: 14px;">Pilih musik latar yang menemanimu menjelajahi Taman Kecil & Ruang Keluarga:</p>
               <div style="display: flex; flex-direction: column; gap: 9px; max-width: 440px; margin: 0 auto;">
-                <button class="pq-btn pq-btn-gold" id="pqMusicOptMp3" type="button">Pamungkas · Happy Birthday To You</button>
-                <button class="pq-btn" id="pqMusicOptLofi" type="button">Melodi Malam & Kopi Hangat</button>
-                <button class="pq-btn" id="pqMusicOptBox" type="button">Kotak Musik Taman Kecil</button>
-                <button class="pq-btn" id="pqMusicOptPause" type="button" style="display:none;" aria-hidden="true">Heningkan Musik</button>
+                <button class="pq-btn pq-btn-gold" id="pqMusicOptMp3" type="button">🎂 Pamungkas — Happy Birthday To You (Musik Latar Utama)</button>
+                <button class="pq-btn" id="pqMusicOptLofi" type="button">🌙 Melodi Malam & Kopi Hangat (Acoustic Synth)</button>
+                <button class="pq-btn" id="pqMusicOptBox" type="button">🌷 Kotak Musik Taman Kecil (Waltz Synth)</button>
+                <button class="pq-btn" id="pqMusicOptPause" type="button" style="display:none;" aria-hidden="true">⏸ Heningkan Musik Sementara</button>
               </div>
             </div>
           </div>
@@ -6944,23 +7007,23 @@
           <!-- Aplikasi 4: Tiga catatan tempel kecil -->
           <div class="pq-os-app-window" id="pqAppCatatan">
             <div class="pq-os-app-titlebar">
-              <span>Catatan Kecil</span>
-              <span>3 CATATAN</span>
+              <span>📝 Catatan_Kecil_Untuk_Moy.app</span>
+              <span>3 PINNED</span>
             </div>
             <div class="pq-os-app-body">
               <div class="pq-notes-grid">
                 <div class="pq-sticky-note note-yellow">
-                  <small>01</small>
+                  <small>01 · untuk harimu</small>
                   <h4>Untuk harimu</h4>
                   <p>Semoga hatimu selalu adem, Moy. Hari yang sibuk pasti ada, tapi semoga kamu selalu punya alasan kecil buat tersenyum, dan ingat kamu nggak harus menghadapi semuanya sendirian.</p>
                 </div>
                 <div class="pq-sticky-note note-pink">
-                  <small>02</small>
+                  <small>02 · untuk mimpimu</small>
                   <h4>Untuk mimpimu</h4>
-                  <p>Semoga semua yang lagi kamu kejar, mulai dari kuliah, skripsi, sampai cita-cita sukses di usia muda, pelan-pelan kesampaian. Nggak harus terburu-buru, yang penting tetap jadi kamu.</p>
+                  <p>Semoga semua yang lagi kamu kejar — kuliah, studio, sampai cita-cita sukses di usia muda — pelan-pelan kesampaian. Nggak harus terburu-buru, yang penting tetap jadi kamu.</p>
                 </div>
                 <div class="pq-sticky-note note-green">
-                  <small>03</small>
+                  <small>03 · untuk kita</small>
                   <h4>Untuk kita</h4>
                   <p>Apa pun perasaanmu setelah baca halaman ini, kenyamananmu tetap nomor satu buatku. Semoga kita tetap bisa saling cerita, bercanda receh, dan ketawa bareng sampai kapan pun.</p>
                 </div>
@@ -6971,10 +7034,18 @@
 
           <!-- Deretan 4 tombol aplikasi di bagian bawah layar laptop -->
           <div class="pq-os-dock" role="tablist" aria-label="Menu aplikasi laptop">
-            <button class="pq-dock-btn active" data-os-app="Surat" type="button"><span>Surat</span></button>
-            <button class="pq-dock-btn" data-os-app="Album" type="button"><span>Album</span></button>
-            <button class="pq-dock-btn" data-os-app="Musik" type="button"><span>Musik</span></button>
-            <button class="pq-dock-btn" data-os-app="Catatan" type="button"><span>Catatan</span></button>
+            <button class="pq-dock-btn active" data-os-app="Surat" type="button">
+              <span>✉️</span><span>Surat</span>
+            </button>
+            <button class="pq-dock-btn" data-os-app="Album" type="button">
+              <span>🖼️</span><span>Album</span>
+            </button>
+            <button class="pq-dock-btn" data-os-app="Musik" type="button">
+              <span>🎵</span><span>Musik</span>
+            </button>
+            <button class="pq-dock-btn" data-os-app="Catatan" type="button">
+              <span>📝</span><span>Catatan</span>
+            </button>
           </div>
         </div>
       </div>
@@ -6984,7 +7055,7 @@
     <div class="pq-modal-backdrop" id="pqTetrisModal" role="dialog" aria-modal="true" aria-label="Mini-game Arcade Tetris">
       <div class="pq-window pq-arcade-window">
         <div class="pq-arcade-header">
-          <span>TULIP PLAY · TETRIS</span>
+          <span>🕹️ TULIP PLAY · TETRIS</span>
           <button class="pq-btn" data-close-pq="pqTetrisModal" type="button" style="padding: 4px 10px; font-size: 0.62rem;">Kembali →</button>
         </div>
 
@@ -7012,10 +7083,10 @@
 
         <div class="pq-arcade-controls">
           <button class="pq-btn" data-tctrl="left" type="button">◀</button>
-          <button class="pq-btn" data-tctrl="rot" type="button">Putar</button>
+          <button class="pq-btn" data-tctrl="rot" type="button">⟳ Putar</button>
           <button class="pq-btn" data-tctrl="down" type="button">▼</button>
           <button class="pq-btn" data-tctrl="right" type="button">▶</button>
-          <button class="pq-btn pq-btn-gold" data-tctrl="drop" type="button">Jatuhkan</button>
+          <button class="pq-btn pq-btn-gold" data-tctrl="drop" type="button">⏬ Jatuhkan</button>
         </div>
       </div>
     </div>
@@ -7025,7 +7096,7 @@
       <div class="pq-window pq-photobooth-window" style="max-height:92vh; overflow-y:auto;">
         <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;">
           <div>
-            <div class="pq-win-tag" style="margin-bottom:2px;">SUDUT FOTO · TAMAN KECIL</div>
+            <div class="pq-win-tag" style="margin-bottom:2px;">📸 SUDUT FOTO · TAMAN KECIL</div>
             <h2 class="pq-win-title" style="margin-bottom:0;">Tiga jepret, satu kenangan.</h2>
           </div>
           <button class="pq-btn" data-close-pq="pqPhotoboothModal" type="button" style="padding: 6px 12px; font-size: 0.65rem;">Kembali ke Taman</button>
@@ -7043,7 +7114,7 @@
             <div class="pq-pb-canvas-frame">
               <canvas id="pqPhotoboothCanvas" width="248" height="300"></canvas>
             </div>
-            <button class="pq-btn pq-pb-shutter-btn" id="pqPbShutterBtn" type="button">Ambil Foto 1</button>
+            <button class="pq-btn pq-pb-shutter-btn" id="pqPbShutterBtn" type="button">📸 Ambil Foto 1</button>
           </div>
 
           <div>
@@ -7052,7 +7123,7 @@
 
             <!-- Bagian pose berdua ini baru muncul kalau dia menjawab "Iya" di surat pengakuan Laptop TulipOS -->
             <div class="pq-pb-duo-section" id="pqPbDuoSection" style="display:none;">
-              <div class="pq-pb-duo-badge">POSE BERDUA · mær &amp; samm. (6 POSE)</div>
+              <div class="pq-pb-duo-badge">✨ POSE SPESIAL BERDUA · mær &amp; samm. (6 POSE TERBUKA!)</div>
               <div class="pq-pb-poses-grid" id="pqPbDuoPosesGrid" style="margin-bottom:6px;"></div>
             </div>
 
@@ -7067,10 +7138,10 @@
             </div>
 
             <div class="pq-pb-save-actions">
-              <button class="pq-btn pq-btn-gold" id="pqPbDownloadBtn" type="button" style="font-size:0.64rem; padding:7px 11px;">Simpan Strip (3 Foto)</button>
-              <button class="pq-btn" id="pqPbSaveAllBtn" type="button" style="font-size:0.64rem; padding:7px 11px; background:#E5F4E8; border-color:#2E6F4E; color:#1E4E36;">Simpan Semua</button>
-              <button class="pq-btn" id="pqPbOpenGalleryBtn" type="button" style="font-size:0.64rem; padding:7px 11px; background:#FFF2DC;">Galeri Simpan</button>
-              <button class="pq-btn" id="pqPbResetBtn" type="button" style="font-size:0.62rem; padding:7px 10px;">Ulangi Strip</button>
+              <button class="pq-btn pq-btn-gold" id="pqPbDownloadBtn" type="button" style="font-size:0.64rem; padding:7px 11px;">💾 Simpan Strip (3 Foto)</button>
+              <button class="pq-btn" id="pqPbSaveAllBtn" type="button" style="font-size:0.64rem; padding:7px 11px; background:#E5F4E8; border-color:#2E6F4E; color:#1E4E36;">🖼️ Simpan Semua Foto</button>
+              <button class="pq-btn" id="pqPbOpenGalleryBtn" type="button" style="font-size:0.64rem; padding:7px 11px; background:#FFF2DC;">📱 Galeri Simpan (HP/Laptop)</button>
+              <button class="pq-btn" id="pqPbResetBtn" type="button" style="font-size:0.62rem; padding:7px 10px;">↻ Ulangi Strip</button>
             </div>
             <p class="pq-pb-save-status" id="pqPbSaveStatus" role="status" aria-live="polite"></p>
           </div>
@@ -7082,14 +7153,14 @@
     <div class="pq-modal-backdrop" id="pqPbGalleryModal" role="dialog" aria-modal="true" aria-label="Galeri Simpan Foto Taman Kecil">
       <div class="pq-window" style="width:min(680px, 95vw); max-height:92vh; overflow-y:auto; text-align:left;">
         <button class="pq-win-close" data-close-pq="pqPbGalleryModal" type="button" aria-label="Tutup galeri">✕</button>
-        <div class="pq-win-tag">GALERI FOTO</div>
-        <h2 class="pq-win-title" style="font-size:1.15rem; margin-bottom:6px;">Simpan Foto ke Galeri</h2>
+        <div class="pq-win-tag">📱 GALERI FOTO · LAPTOP &amp; HP</div>
+        <h2 class="pq-win-title" style="font-size:1.15rem; margin-bottom:6px;">Simpan Semua Hasil Fotomu ke Galeri</h2>
         <p style="font-size:0.82rem; color:#4A3828; line-height:1.55; margin-bottom:10px;">
-          Klik tombol simpan di tiap foto, atau tekan lama gambarnya jika dibuka dari HP.
+          Klik tombol <b>Simpan ke Galeri</b> di tiap foto, atau tekan <b>Simpan Semua Sekaligus</b>. Kalau dibuka lewat browser bawaan aplikasi di HP (iPhone/Android), kamu juga bisa <b>tekan lama gambarnya → Simpan ke Foto / Download gambar</b> ya! 📸🤍
         </p>
         <div style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:8px;">
-          <button class="pq-btn pq-btn-gold" id="pqPbGalSaveAllBtn" type="button" style="font-size:0.65rem; padding:8px 12px;">Simpan Semua</button>
-          <button class="pq-btn" id="pqPbGalClearAllBtn" type="button" style="font-size:0.62rem; padding:8px 10px;">Bersihkan Galeri</button>
+          <button class="pq-btn pq-btn-gold" id="pqPbGalSaveAllBtn" type="button" style="font-size:0.65rem; padding:8px 12px;">💾 Simpan Semua Foto Sekaligus</button>
+          <button class="pq-btn" id="pqPbGalClearAllBtn" type="button" style="font-size:0.62rem; padding:8px 10px;">🗑️ Bersihkan Semua Galeri</button>
         </div>
         <p class="pq-pb-save-status" id="pqPbGalStatus" role="status" aria-live="polite"></p>
         <div class="pq-pb-gallery-grid" id="pqPbGalleryGrid"></div>
@@ -7451,6 +7522,7 @@
         ]
       }
     };
+
 
     /* =========================================================================
        PENGATUR SUARA EFEK INTERAKSI & MELODI PIRINGAN HITAM
@@ -8198,7 +8270,7 @@
         const mainFill = document.getElementById('mainMp3SeekFill');
 
         if (mainToggle) mainToggle.textContent = playing ? '⏸ Jeda Lagu' : '▶ Putar Lagu';
-        if (mainBadge) mainBadge.textContent = playing ? 'Sedang Berputar' : 'Dijeda';
+        if (mainBadge) mainBadge.textContent = playing ? '🎵 Sedang Berputar' : '⏸ Dijeda';
         if (mainCur) mainCur.textContent = fmtTime(cur);
         if (mainTot) mainTot.textContent = fmtTime(dur);
         if (mainFill) mainFill.style.width = `${pct}%`;
@@ -8504,7 +8576,7 @@
     function hydrateConfig() {
       document.getElementById('lockHint').textContent = BIRTHDAY_CONFIG.passcodeHint;
       document.getElementById('heroRecipientName').textContent = BIRTHDAY_CONFIG.recipientName;
-      document.getElementById('heroDatePill').textContent = `${BIRTHDAY_CONFIG.birthdayDateLabel} · Taman Tulip untuk ${BIRTHDAY_CONFIG.recipientName}`;
+      document.getElementById('heroDatePill').textContent = `🤍 ${BIRTHDAY_CONFIG.birthdayDateLabel} · Taman Tulip untuk ${BIRTHDAY_CONFIG.recipientName}`;
       document.getElementById('envelopeToLabel').textContent = BIRTHDAY_CONFIG.envelopeTo;
       document.getElementById('letterSalutation').textContent = BIRTHDAY_CONFIG.letterSalutation;
       document.getElementById('letterDateBadge').textContent = BIRTHDAY_CONFIG.birthdayDateLabel;
@@ -8579,8 +8651,8 @@
           sessionStorage.setItem('tulip_bday_entry_count', String(entryCount));
         } catch (_) {}
 
-        slots.forEach((s) => { s.classList.add('success'); s.textContent = '✓'; });
-        feedback.textContent = 'Tepat sekali. Membuka taman tulip untukmu...';
+        slots.forEach((s) => { s.classList.add('success'); s.textContent = '🌷'; });
+        feedback.textContent = 'Tepat sekali! Taman tulip sedang bermekaran untukmu, Cantik 🤍🌷';
         feedback.classList.add('ok');
         SoundEngine.chimeUnlock();
         // Siapkan izin putar otomatis MP3 tepat dari klik angka terakhir di layar kunci!
@@ -8588,7 +8660,7 @@
 
         setTimeout(() => {
           playTulipBloomTransition(
-            `Selamat Ulang Tahun, ${BIRTHDAY_CONFIG.recipientName}.`,
+            `Selamat Ulang Tahun, ${BIRTHDAY_CONFIG.recipientName}! 🤍🌷`,
             { confession: false },
             () => {
               ViewRouter.show('birthday');
@@ -8603,8 +8675,8 @@
 
       function handleSuccessConfessionGate() {
         isChecking = true;
-        slots.forEach((s) => { s.classList.add('success'); s.textContent = '✓'; });
-        feedback.textContent = 'Eh, kamu memasukkan tanggal lahirku. Selesaikan 12 tantangan ini dulu ya.';
+        slots.forEach((s) => { s.classList.add('success'); s.textContent = '✨'; });
+        feedback.textContent = 'Eh... kamu memasukkan tanggal lahirku. Selesaikan 12 game rahasia ini dulu ya 🧩✨';
         feedback.classList.add('ok');
         SoundEngine.chimeConfess();
         // Jangan putar musik latar dulu waktu masih main 12 tantangan — baru diputar begitu masuk halaman pixel!
@@ -8613,7 +8685,7 @@
 
         setTimeout(() => {
           playTulipBloomTransition(
-            'Gerbang 12 tantangan rahasia (13 · 03 · 2004)',
+            'Kamu menemukan gerbang 12 tantangan rahasia (13 · 03 · 2004) ✨',
             { confession: true },
             () => {
               ViewRouter.show('sudoku');
@@ -8626,7 +8698,7 @@
       function handleFail() {
         isChecking = true;
         SoundEngine.chimeError();
-        feedback.textContent = 'Angkanya belum tepat. Coba periksa lagi ya.';
+        feedback.textContent = 'Sepertinya angkanya belum tepat, Cantik 😅 Coba periksa kembali format DDMMYYYY ya.';
         feedback.classList.remove('ok');
         lockCard.classList.remove('shake');
         void lockCard.offsetWidth;
@@ -8702,20 +8774,20 @@
         // Tahap 1: Segel lilin terbuka & tutup amplop 3D mengayun buka ke atas
         stage.dataset.state = 'flap-open';
         wrapper.setAttribute('aria-expanded', 'true');
-        hintBtn.textContent = 'Membuka amplop...';
+        hintBtn.textContent = '✨ Membuka lipatan amplop...';
         SoundEngine.chimeEnvelope();
 
         // Tahap 2: Kertas surat yang terlipat meluncur naik keluar dari dalam kantong amplop
         timers.push(setTimeout(() => {
           stage.dataset.state = 'sliding-out';
-          hintBtn.textContent = 'Mengeluarkan surat...';
+          hintBtn.textContent = '📄 Mengeluarkan surat dari dalam amplop...';
         }, 460));
 
         // Tahap 3: Kertas surat maju ke depan lalu membuka lipatannya sampai terbuka penuh
         timers.push(setTimeout(() => {
           stage.dataset.state = 'unfolded';
           physicalLetter.setAttribute('aria-hidden', 'false');
-          hintBtn.textContent = 'Lipat kembali surat';
+          hintBtn.textContent = '🤍 Surat terbuka — klik di sini untuk melipat kembali';
           const r = physicalLetter.getBoundingClientRect();
           ConfettiFX.burst(r.left + r.width / 2, Math.max(120, r.top + 60), 34);
           isOpen = true;
@@ -8731,7 +8803,7 @@
         // Tahap tutup 1: Lipat kembali bagian bawah surat di atas mulut amplop
         stage.dataset.state = 'refolding';
         physicalLetter.setAttribute('aria-hidden', 'true');
-        hintBtn.textContent = 'Melipat surat...';
+        hintBtn.textContent = '✉️ Melipat surat kembali...';
         SoundEngine.chimeKey(2);
 
         // Tahap tutup 2: Pindahkan posisi kertas ke belakang kantong depan amplop
@@ -8748,7 +8820,7 @@
         timers.push(setTimeout(() => {
           stage.dataset.state = 'closed';
           wrapper.setAttribute('aria-expanded', 'false');
-          hintBtn.textContent = 'Buka amplop surat';
+          hintBtn.textContent = '💌 Klik amplopnya untuk membuka surat ulang tahunmu';
           isOpen = false;
           isAnimating = false;
         }, 1220));
@@ -8825,8 +8897,7 @@
         badge.innerHTML = `<img src="${t.img}" alt="${t.name}" />`;
         stepLabel.textContent = `IN THIS BOUQUET · TULIP ${idx + 1} DARI 6`;
         titleEl.textContent = t.name;
-        meaningEl.style.display = 'inline-block';
-        meaningEl.textContent = t.meaning;
+        meaningEl.textContent = `Makna: ${t.meaning}`;
         meaningEl.style.background = t.softBg;
         meaningEl.style.color = t.textColor;
         msgEl.textContent = t.message;
@@ -8844,7 +8915,7 @@
         SoundEngine.chimePluck(idx);
         showPostcard(idx);
         renderStrip();
-        counterEl.textContent = `${pluckedSet.size} / 6 dipetik`;
+        counterEl.textContent = `🌷 ${pluckedSet.size} dari 6 tulip dipetik`;
         completeBanner.classList.toggle('show', pluckedSet.size === 6);
         if (!already && pt) ConfettiFX.burst(pt.x, pt.y, 18);
         if (!already && pluckedSet.size === 6) setTimeout(() => ConfettiFX.burst(window.innerWidth / 2, window.innerHeight * 0.42, 70), 200);
@@ -8856,7 +8927,7 @@
         const arr = Array.from(pluckedSet);
         pluckedSet.delete(arr[arr.length - 1]);
         tulipBtns.forEach((b, i) => b.classList.toggle('plucked', pluckedSet.has(i)));
-        counterEl.textContent = `${pluckedSet.size} / 6 dipetik (1 diambil Moy)`;
+        counterEl.textContent = `🌷 ${pluckedSet.size} dari 6 tulip dipetik (1 dicuri Moy!)`;
         renderStrip();
         return true;
       };
@@ -8864,12 +8935,12 @@
       tulipBtns.forEach((btn, idx) => {
         const t = BIRTHDAY_CONFIG.tulips[idx];
         btn.addEventListener('mouseenter', () => {
-          hoverHint.textContent = pluckedSet.has(idx) ? `Sudah dipetik · ${t.name}` : `Petik ${t.name}`;
+          hoverHint.textContent = pluckedSet.has(idx) ? `Sudah dipetik · Klik lagi untuk membaca ${t.name}` : `Petik ${t.name} ✨`;
         });
         btn.addEventListener('mouseleave', () => {
           hoverHint.textContent = pluckedSet.size === 6
-            ? 'Keenam tulip sudah dipetik.'
-            : 'Klik salah satu tulip untuk membaca.';
+            ? 'Keenam tulip sudah dipetik! Klik lagi kapan saja untuk membaca ulang 💐'
+            : 'Klik salah satu bunga tulip di atas — ada tulip putih kesukaanmu di tengahnya 🤍';
         });
         btn.addEventListener('click', (e) => pluckTulip(idx, { x: e.clientX, y: e.clientY }));
       });
@@ -8884,9 +8955,9 @@
       resetBtn.addEventListener('click', () => {
         pluckedSet.clear(); activeIdx = -1;
         tulipBtns.forEach((b) => b.classList.remove('plucked'));
-        counterEl.textContent = '0 / 6 dipetik';
+        counterEl.textContent = '🌼 0 dari 6 tulip dipetik';
         completeBanner.classList.remove('show');
-        hoverHint.textContent = 'Buket sudah tersusun lagi.';
+        hoverHint.textContent = 'Buket tersusun rapi kembali — silakan petik bunganya pelan-pelan 🤍';
         renderStrip();
       });
 
@@ -9064,7 +9135,7 @@
         progressFill.style.width = `${st.totalSec > 0 ? (st.elapsedSec / st.totalSec) * 100 : 0}%`;
 
         crackleBtn.classList.toggle('on', st.crackleEnabled);
-        crackleBtn.textContent = st.crackleEnabled ? 'Suara Vinyl: Aktif' : 'Suara Vinyl: Mati';
+        crackleBtn.textContent = st.crackleEnabled ? '✨ Suara Vinyl Hangat: Aktif' : '✨ Suara Vinyl Hangat: Mati';
         Array.from(tracklistEl.children).forEach((el, i) => el.classList.toggle('active', i === st.trackIndex));
       });
 
@@ -9103,7 +9174,7 @@
           <span class="washi-tape" style="background: ${item.tapeBg}; --tape-rot: ${item.tapeRot};" aria-hidden="true"></span>
           <div class="polaroid-frame">
             <img src="${item.imageUrl}" alt="${item.title}" loading="lazy" />
-            <span class="polaroid-zoom-pill">Lihat</span>
+            <span class="polaroid-zoom-pill">🔍 Perbesar</span>
           </div>
           <div class="polaroid-caption">${item.title}</div>
           <div class="polaroid-sub">${item.date} · ${item.location}</div>`;
@@ -9116,7 +9187,7 @@
         mediaEl.innerHTML = `<img src="${item.imageUrl}" alt="${item.title}" />`;
         titleEl.textContent = item.title;
         dateEl.textContent = item.date;
-        locEl.textContent = item.location;
+        locEl.textContent = `📍 ${item.location}`;
         storyEl.textContent = item.story;
         counterEl.textContent = `${activeIdx + 1} / ${BIRTHDAY_CONFIG.polaroids.length}`;
       }
@@ -9368,23 +9439,23 @@
         // Moy diam-diam nyalain balik 2 lilin sambil ketawa usil!
         if (lit === 0 && typeof window.moyInterceptAllCandlesBlown === 'function' && window.moyInterceptAllCandlesBlown(candles, updateState)) {
           if (micStatusText) {
-            micStatusText.textContent = 'Moy menyalakan lagi 2 lilin. Tiup sekali lagi ya.';
+            micStatusText.textContent = '😈 Penjaga taman Moy menyalakan lagi 2 lilin! Ayo tiup sekali lagi ke mikrofonmu, Cantik! 🎤💨';
           }
           return;
         }
         if (lit > 0) {
-          statusPill.textContent = `${lit} lilin menyala`;
+          statusPill.textContent = `🕯️ ${lit} lilin masih menyala · Tiup pakai mikrofon ya!`;
           statusPill.style.background = 'var(--wc-rose-wash)';
           statusPill.style.color = 'var(--wc-rose-deep)';
         } else {
-          statusPill.textContent = 'Semua lilin sudah padam';
+          statusPill.textContent = '🎉 Yeay! Semua lilin sudah padam ditiup Cantik!';
           statusPill.style.background = 'var(--wc-sage-wash)';
           statusPill.style.color = 'var(--wc-sage-deep)';
           wishCard.classList.add('show');
           relightBtn.style.display = 'inline-flex';
           stopMic();
           if (micStatusText) {
-            micStatusText.textContent = 'Semua lilin sudah padam.';
+            micStatusText.textContent = '✨ Hebat! Semua lilin berhasil kamu tiup sampai padam, Cantik!';
           }
           SoundEngine.chimeCelebration();
           ConfettiFX.grandCelebration();
@@ -9404,10 +9475,10 @@
         c.addEventListener('click', () => {
           micMeterWrap.classList.add('active');
           if (!micActive) {
-            micStatusText.textContent = 'Lilinnya hanya bisa ditiup pakai mikrofon. Mengaktifkan mikrofon...';
+            micStatusText.textContent = 'Lilinnya hanya bisa dimatikan dengan ditiup pakai mikrofon ya, Cantik! Mengaktifkan mikrofon... 🎤💨';
             startMic();
           } else {
-            micStatusText.textContent = 'Mikrofon sudah menyala, tiup langsung ke arah layar.';
+            micStatusText.textContent = 'Mikrofon sudah menyala — ayo tiup langsung ke arah mikrofonmu sekarang, Cantik! 🎤💨';
           }
         });
       });
@@ -9427,19 +9498,19 @@
         if (micStream) { micStream.getTracks().forEach((t) => t.stop()); micStream = null; }
         if (micCtx) { try { micCtx.close(); } catch (_) {} micCtx = null; }
         micBtn.classList.remove('listening');
-        micBtn.textContent = 'Aktifkan Mikrofon & Tiup';
+        micBtn.textContent = '🎤 Aktifkan Mikrofon & Tiup Lilin';
         micMeterFill.style.width = '0%';
       }
 
       async function startMic() {
         if (micActive) {
           micMeterWrap.classList.add('active');
-          micStatusText.textContent = 'Mikrofon aktif, tiup sekarang...';
+          micStatusText.textContent = 'Mikrofon sedang aktif mendengarkan! Ayo embuskan napas ke arah mikrofonmu sekarang... 💨';
           return;
         }
         if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
           micMeterWrap.classList.add('active');
-          micStatusText.textContent = 'Izinkan akses mikrofon di browser untuk meniup lilin.';
+          micStatusText.textContent = 'Aktifkan izin mikrofon di browsermu untuk meniup lilin ulang tahun ini ya, Cantik 🎤';
           return;
         }
         try {
@@ -9451,9 +9522,9 @@
           const data = new Uint8Array(an.frequencyBinCount);
           micActive = true;
           micBtn.classList.add('listening');
-          micBtn.textContent = 'Mikrofon Aktif · Tiup Sekarang';
+          micBtn.textContent = '🎙️ Mikrofon Aktif — Ayo Tiup Lilinnya!';
           micMeterWrap.classList.add('active');
-          micStatusText.textContent = 'Tiup agak dekat ke arah mikrofon untuk memadamkan lilin.';
+          micStatusText.textContent = 'Tiup agak dekat ke arah mikrofonmu sekarang untuk memadamkan lilinnya... 💨';
           let streak = 0;
           function mon() {
             if (!micActive) return;
@@ -9473,7 +9544,7 @@
           mon();
         } catch (_) {
           micMeterWrap.classList.add('active');
-          micStatusText.textContent = 'Izinkan akses mikrofon di browser untuk meniup lilin.';
+          micStatusText.textContent = 'Klik "Allow / Izinkan Mikrofon" pada browsermu supaya kamu bisa meniup lilinnya langsung ya, Cantik 🎤✨';
         }
       }
 
@@ -9554,102 +9625,102 @@
         { num: 8, name: 'Nyalakan 16 Lentera', desc: 'Klik kotak untuk membalik cahaya sekitarnya sampai semua 16 kotak menyala.' },
         { num: 9, name: 'Kunci Zona Emas (5×)', desc: 'Hentikan jarum di zona emas 5 kali berturut-turut. Sekali meleset kembali ke 0.' },
         { num: 10, name: 'Tangkap 18 Kumbang', desc: 'Pukul 18 kumbang yang muncul sekejap. Jangan pukul tulip (3× salah = reset ke 0).' },
-        { num: 11, name: 'Labirin Kabut 11×11', desc: 'Arahkan titik menuju bintang di pojok kanan bawah dalam 45 detik.' },
-        { num: 12, name: 'Hancurkan 24 Batu Segel', desc: 'Pantulkan bola untuk menghancurkan 24 batu dengan 3 nyawa.' }
+        { num: 11, name: 'Labirin Bayangan 13×13 (45 Detik)', desc: 'Labirin acak dengan kabut buta jarak 1 petak! Ambil 2 Kunci Mini (🔑) dulu untuk membuka Bintang (★) sambil hindari jebakan petir (⚡).' },
+        { num: 12, name: 'FINAL BOSS: 30 Batu Baja (1 Nyawa)', desc: '30 batu berlapis (3HP Baja, 2HP Kristal, 1HP Pastel), hanya 1 nyawa, palang bergerak, angin, dan serangan duri merah!' }
       ];
 
       // Pertanyaan keyakinan sebelum Level 1 (index 0) dan setelah tiap level (index 1..12)
       const READINESS_QUESTIONS = [
         {
-          icon: '01 / 12',
-          title: 'Kamu baru saja memasukkan tanggal lahir si pembuat web ini (13 · 03 · 2004)',
-          sub: 'Di balik gerbang ini ada 12 tantangan dan satu rahasia yang sengaja tidak ditaruh di halaman utama. Sebelum mulai dari Level 1, kamu yakin mau membuka rahasianya?',
-          confirm: 'Ya, aku yakin. Mulai Level 1 →',
-          hesitate: 'Nggak apa-apa kalau masih ragu. Kalau sudah mantap, klik tombol di atas kapan saja, atau kembali ke Layar Kunci.'
+          icon: '🔐',
+          title: 'Eh... kamu baru saja masukin tanggal lahir si pembuat web ini (13 · 03 · 2004)',
+          sub: 'Di balik gerbang ini ada 12 tantangan berbeda dan satu rahasia yang sengaja tidak ditaruh di halaman utama. Sebelum mulai dari Level 1, kamu benar-benar sangat yakin mau membuka rahasia si pembuat web ini?',
+          confirm: '🤍 Ya, aku yakin! Mulai Tantangan Level 1 →',
+          hesitate: 'Nggak apa-apa kok kalau masih deg-degan. Kalau hatimu sudah mantap, klik tombol di atas kapan aja ya — atau kamu bisa kembali ke Layar Kunci 🤍'
         },
         {
-          icon: '02 / 12',
-          title: 'Level 1 selesai. Yakin mau lanjut ke Level 2?',
-          sub: 'Baru gerbang pertama yang terbuka. Kamu sudah siap mulai mencari tahu apa yang selama ini disimpan si pembuat web ini?',
-          confirm: 'Siap, lanjut ke Level 2 →',
-          hesitate: 'Santai saja, nggak ada yang memaksa. Kalau sudah siap, lanjut ke Level 2 ya.'
+          icon: '🌷',
+          title: 'Level 1 (Sudoku) Berhasil! Yakin mau lanjut ke Level 2?',
+          sub: 'Baru gerbang pertama yang terbuka lho... Kamu beneran udah siap buat mulai menggali hal apa yang selama ini disembunyikan sama si pembuat web ini?',
+          confirm: '✨ Siap & yakin! Lanjut ke Level 2 →',
+          hesitate: 'Tarik napas dulu aja santai... nggak ada yang maksa kok. Kalau sudah siap, lanjut ke Level 2 ya!'
         },
         {
-          icon: '03 / 12',
-          title: 'Level 2 terlewati. Serius sudah siap tahu rahasianya?',
-          sub: 'Makin jauh kamu melangkah, makin dekat kamu dengan satu hal jujur yang selama ini dipendam. Yakin nggak mau mundur?',
-          confirm: 'Masih yakin, buka Level 3 →',
-          hesitate: 'Kalau masih ragu, istirahat sebentar juga boleh. Pintu Level 3 tetap menunggumu di sini.'
+          icon: '💭',
+          title: 'Level 2 Terlewati! Kamu serius sudah siap tahu rahasianya?',
+          sub: 'Makin jauh kamu melangkah, makin dekat kamu sama satu hal jujur yang selama ini dipendem si pembuat web ini. Kamu benar-benar yakin nggak mau mundur?',
+          confirm: '🤍 Masih sangat yakin! Buka Level 3 →',
+          hesitate: 'Kalau masih ragu, istirahat sebentar juga boleh kok. Pintu Level 3 tetap nungguin kamu di sini.'
         },
         {
-          icon: '04 / 12',
-          title: 'Level 3 selesai. Kalau sudah tahu, nggak bisa pura-pura nggak baca ya...',
-          sub: 'Sekali rahasia ini terbuka di akhir nanti, semuanya akan jadi jujur apa adanya. Yakin hatimu siap melanjutkan?',
-          confirm: 'Yakin, lanjut ke Level 4 →',
-          hesitate: 'Pelan-pelan saja mikirnya. Kalau sudah mantap, tinggal klik tombol di atas.'
+          icon: '✨',
+          title: 'Level 3 Selesai! Kalau sudah tahu, nggak bisa pura-pura nggak baca lho...',
+          sub: 'Sekali rahasia si pembuat web ini terbuka di akhir nanti, semuanya bakal jadi jujur apa adanya. Kamu beneran yakin hatimu siap melanjutkannya?',
+          confirm: '🌷 Yakin banget! Lanjut ke Level 4 →',
+          hesitate: 'Pelan-pelan aja mikirnya ya. Kalau kamu sudah mantap, tinggal klik tombol lanjut di atas.'
         },
         {
-          icon: '05 / 12',
-          title: 'Level 4 selesai. Masih penasaran dengan yang disembunyikan?',
-          sub: 'Jujur, si pembuat web ini agak grogi bayangin kamu sampai di level ini. Kamu beneran sudah siap tahu rahasianya?',
-          confirm: 'Sudah siap, masuk Level 5 →',
-          hesitate: 'Nggak perlu buru-buru, ambil waktu senyamanmu saja.'
+          icon: '🧩',
+          title: 'Level 4 Tuntas! Masih pengen banget tahu apa yang disembunyikan?',
+          sub: 'Jujur aja, si pembuat web ini agak grogi lho bayangin kamu sampai di level ini. Kamu beneran udah siap mengetahui rahasianya?',
+          confirm: '😊 Iya udah siap! Masuk Level 5 →',
+          hesitate: 'Hehehe nggak perlu buru-buru kok. Ambil waktu senyaman kamu ya!'
         },
         {
-          icon: '06 / 12',
-          title: 'Level 5 selesai. Kamu beneran se-penasaran itu ya?',
-          sub: 'Sebentar lagi masuk paruh kedua dari 12 tantangan ini. Sekali lagi, yakin mau lanjut membongkar rahasianya?',
-          confirm: 'Penasaran, lanjut Level 6 →',
-          hesitate: 'Kalau mau berhenti sejenak juga boleh. Kapan pun kamu yakin, lanjutkan lagi ya.'
+          icon: '🤍',
+          title: 'Level 5 Berhasil! Kamu beneran se-penasaran itu ya?',
+          sub: 'Sebentar lagi kamu masuk ke paruh kedua dari 12 tantangan ini. Sekali lagi nih, kamu yakin banget mau lanjut membongkar rahasia si pembuat web ini?',
+          confirm: '🔥 Penasaran banget! Lanjut Level 6 →',
+          hesitate: 'Kalau mau berhenti sejenak juga boleh banget. Kapan pun kamu yakin, lanjutkan lagi ya!'
         },
         {
-          icon: '07 / 12',
-          title: 'Sudah setengah jalan (6 / 12). Yakin nggak bakal kaget nanti?',
-          sub: 'Enam kunci sudah di tanganmu. Di balik enam sisanya ada isi hati paling jujur dari si pembuat web ini. Kamu beneran siap menerimanya?',
-          confirm: 'Siap kok! Lanjut ke Level 7 →',
-          hesitate: 'Nggak apa-apa kalau sedikit gugup, si pembuat web ini juga gugup waktu menyiapkannya.'
+          icon: '🔑',
+          title: 'Sudah Setengah Jalan (6 / 12)! Yakin nggak bakal kaget nanti?',
+          sub: 'Enam kunci sudah di tanganmu! Di balik 6 kunci sisanya ada isi hati paling jujur dari si pembuat web ini. Kamu beneran siap menerimanya?',
+          confirm: '🤍 Siap kok! Lanjut ke Level 7 →',
+          hesitate: 'Nggak apa-apa kalau sedikit gugup — si pembuat web ini juga gugup banget kok waktu nyiapin ini 😅'
         },
         {
-          icon: '08 / 12',
-          title: 'Level 7 selesai. Matamu jeli juga ya.',
-          sub: 'Selain jeli cari yang beda, apa kamu juga sudah siap melihat perasaan yang selama ini disembunyikan di balik halaman ulang tahun tadi?',
-          confirm: 'Ya, aku siap. Buka Level 8 →',
-          hesitate: 'Ambil napas pelan dulu. Kalau sudah mantap, pintu Level 8 siap dibuka.'
+          icon: '👀',
+          title: 'Level 7 Selesai! Matamu jeli banget ya...',
+          sub: 'Tapi selain jeli cari yang beda, apa kamu juga sudah benar-benar siap melihat perasaan yang selama ini disembunyikan rapat di balik halaman ulang tahun tadi?',
+          confirm: '🌷 Ya, aku siap lihat! Buka Level 8 →',
+          hesitate: 'Ambil napas pelan dulu ya. Kalau sudah mantap, pintu Level 8 siap dibuka.'
         },
         {
-          icon: '09 / 12',
-          title: 'Level 8 selesai. Tinggal 4 tantangan lagi.',
-          sub: 'Pintu rahasianya sudah makin dekat. Coba tanya ke dirimu sekali lagi: benar-benar yakin mau terus melangkah sampai akhir?',
-          confirm: 'Yakin, lanjut Level 9 →',
-          hesitate: 'Santai saja, nggak ada batas waktu untuk memastikan perasaanmu.'
+          icon: '🏮',
+          title: 'Level 8 Terang Benderang! Tinggal 4 tantangan lagi lho...',
+          sub: 'Pintu rahasianya sudah makin dekat nih. Coba tanya ke dirimu sekali lagi: kamu benar-benar sangat yakin mau terus melangkah sampai akhir?',
+          confirm: '✨ Sangat yakin! Lanjut Level 9 →',
+          hesitate: 'Santai aja ya, nggak ada batas waktu sama sekali buat kamu memastikan perasaanmu.'
         },
         {
-          icon: '10 / 12',
-          title: 'Level 9 terbuka. Yakin nanti nggak bakal canggung?',
-          sub: 'Ini hal yang paling dikhawatirkan si pembuat web ini, kalau setelah tahu rahasianya suasana jadi beda. Yakin tetap lanjut ke Level 10?',
-          confirm: 'Nggak bakal canggung, ayo Level 10 →',
-          hesitate: 'Apa pun jawabanmu nanti, kenyamananmu tetap yang paling utama. Lanjut kalau kamu beneran nyaman ya.'
+          icon: '🗝️',
+          title: 'Level 9 Terbuka! Kamu yakin nanti nggak bakal canggung?',
+          sub: 'Ini hal yang paling dikhawatirin si pembuat web ini... kalau setelah tau rahasianya nanti suasana jadi beda. Kamu yakin siap tetap lanjut ke Level 10?',
+          confirm: '🤍 Nggak bakal canggung, ayo Level 10 →',
+          hesitate: 'Apa pun jawabanmu nanti, kenyamananmu tetap yang paling utama kok. Lanjut kalau kamu beneran nyaman ya!'
         },
         {
-          icon: '11 / 12',
-          title: 'Level 10 selesai. Tinggal dua lagi sebelum semuanya terungkap.',
-          sub: 'Serius tinggal dua level lagi. Kamu sudah benar-benar yakin dan siap tahu apa yang disimpan khusus untukmu?',
-          confirm: 'Sudah siap, masuk Level 11 →',
-          hesitate: 'Tinggal selangkah dua langkah lagi. Tarik napas dulu kalau mau, lalu lanjut kalau sudah mantap.'
+          icon: '☕',
+          title: 'Level 10 Selesai! Dua kunci lagi sebelum semuanya terungkap...',
+          sub: 'Serius nih tinggal dua level lagi! Kamu sudah 100% yakin dan siap mengetahui hal apa yang selama ini disimpan si pembuat web ini khusus buat kamu?',
+          confirm: '🌷 Sudah siap 100%! Masuk Level 11 →',
+          hesitate: 'Tinggal selangkah dua langkah lagi nih... tarik napas dulu kalau mau, lalu lanjut kalau sudah mantap!'
         },
         {
-          icon: '12 / 12',
-          title: 'Level 11 berhasil. Tinggal satu tantangan terakhir.',
-          sub: 'Setelah Level 12 selesai, nggak ada lagi rahasia yang ditutup-tutupi. Kamu yakin mau masuk ke tantangan terakhir?',
-          confirm: 'Yakin 1000%! Buka Tantangan Terakhir →',
-          hesitate: 'Ini gerbang terakhir. Kalau hatimu sudah tenang dan siap, klik tombol di atas ya.'
+          icon: '🌿',
+          title: 'Level 11 Berhasil! Tinggal SATU tantangan terakhir lagi!!',
+          sub: 'Setelah Level 12 ini selesai, nggak ada lagi rahasia yang ditutup-tutupi. Kamu beneran yakin 1000% siap masuk ke tantangan terakhir?',
+          confirm: '🤍 Yakin 1000%! Buka Tantangan Terakhir →',
+          hesitate: 'Ini gerbang paling terakhir lho. Kalau hatimu udah tenang dan siap, klik tombol di atas ya!'
         },
         {
-          icon: 'TERBUKA',
-          title: 'Semua 12 Tantangan Berhasil Kamu Selesaikan.',
+          icon: '💌',
+          title: 'Semua 12 Tantangan Berhasil Kamu Taklukkan!! 🎉',
           sub: 'Ini kesempatan terakhirmu buat memastikan sebelum pintunya benar-benar terbuka: apakah kamu benar-benar yakin dan sudah siap mengetahui rahasia yang disembunyikan si pembuat web ini?',
-          confirm: 'Ya, aku siap sepenuhnya! Buka Halaman Rahasia →',
-          hesitate: 'Semua 12 kuncimu sudah aman tersimpan di sini. Kapan pun kamu siap membaca semuanya, tinggal klik tombol buka halaman rahasia di atas.'
+          confirm: '🤍 Ya, aku siap sepenuhnya! Buka Halaman Rahasia →',
+          hesitate: 'Semua 12 kuncimu sudah aman tersimpan di sini. Kapan pun kamu siap membaca semuanya, tinggal klik tombol buka halaman rahasia di atas ya 🌷'
         }
       ];
 
@@ -9670,7 +9741,7 @@
           stepDotsEl.appendChild(d);
         }
         if (levelBadge) {
-          levelBadge.textContent = currentLevel <= 12 ? `Level ${currentLevel} / 12` : '12 / 12 Terbuka';
+          levelBadge.textContent = currentLevel <= 12 ? `🗝️ Level ${currentLevel} / 12` : '✨ 12 / 12 Terbuka!';
         }
       }
 
@@ -9692,7 +9763,7 @@
         qTitle.textContent = q.title;
         qSub.textContent = q.sub;
         qConfirmBtn.textContent = q.confirm;
-        qHesitateBtn.textContent = 'Sebentar, aku mikir dulu';
+        qHesitateBtn.textContent = '😅 Sebentar, aku mikir dulu...';
         qHesitateNote.textContent = q.hesitate;
 
         qConfirmBtn.onclick = () => {
@@ -9721,7 +9792,7 @@
             SpotifyBridge.primeOnGesture();
             ConfettiFX.grandCelebration();
             playTulipBloomTransition(
-              'Terima kasih sudah melewati 12 tantangan ini.',
+              'Terima kasih sudah melewati 12 game rahasia ini... 🌷💌',
               { confession: true },
               () => {
                 ViewRouter.show('confession');
@@ -9812,13 +9883,13 @@
           }
         }
 
-        if (progressPill) progressPill.textContent = `${filledCorrectCount} / ${totalBlanks} terisi`;
+        if (progressPill) progressPill.textContent = `🧩 ${filledCorrectCount} / ${totalBlanks} kotak terisi`;
 
         // Cek apakah semua kotak Sudoku sudah terisi lengkap dan benar -> Lanjut ke Pertanyaan Keyakinan Level 1 -> Level 2!
         const allFilled = grid.every((row) => row.every((v) => v >= 1 && v <= 9));
         if (allFilled && !hasAnyConflict && !solved) {
           solved = true;
-          statusEl.textContent = 'Level 1 (Sudoku) berhasil diselesaikan.';
+          statusEl.textContent = '🎉 Hebat! Level 1 (Sudoku) berhasil kamu selesaikan!';
           statusEl.className = 'sudoku-status ok';
           setTimeout(() => completeLevel(1), 650);
         }
@@ -9828,7 +9899,7 @@
         if (solved || currentLevel !== 1 || showingQuestion) return;
         const { r, c } = selected;
         if (PUZZLE[r][c] !== 0) {
-          statusEl.textContent = 'Kotak itu angka bawaan, pilih kotak kosong ya.';
+          statusEl.textContent = 'Kotak itu angka bawaan — pilih kotak kosong ya 🌷';
           statusEl.className = 'sudoku-status';
           return;
         }
@@ -9842,7 +9913,7 @@
           statusEl.className = 'sudoku-status err';
         } else {
           SoundEngine.chimeKey(num);
-          statusEl.textContent = 'Cocok, lanjutkan kotak berikutnya.';
+          statusEl.textContent = 'Cocok! Lanjutkan kotak berikutnya ✨';
           statusEl.className = 'sudoku-status ok';
         }
         renderBoard();
@@ -9862,7 +9933,7 @@
         if (now < hintCooldownUntil) return;
         if (hintsRemaining <= 0) {
           SoundEngine.chimeError();
-          statusEl.textContent = 'Jatah intip (5×) sudah habis, pecahkan sisanya sendiri ya.';
+          statusEl.textContent = '🚫 Jatah bantuan buram (5×) sudah habis! Pecahkan sisanya sendiri ya!';
           statusEl.className = 'sudoku-status err';
           return;
         }
@@ -9891,7 +9962,7 @@
         btn.textContent = String(SOLUTION[target.r][target.c]);
         btn.classList.add('blur-peek');
         SoundEngine.chimePluck((target.r + target.c) % 6);
-        statusEl.textContent = `Intip sebentar di baris ${target.r + 1}, kolom ${target.c + 1}. Sisa: ${hintsRemaining}×`;
+        statusEl.textContent = `👁️ Sekilas sangat buram (0.22 dtk) di baris ${target.r + 1}, kolom ${target.c + 1}! Sisa bantuan: ${hintsRemaining}×`;
         statusEl.className = 'sudoku-status';
 
         hintCooldownUntil = now + 5000;
@@ -9907,8 +9978,8 @@
         setTimeout(() => {
           hintBtn.disabled = hintsRemaining <= 0;
           hintBtn.textContent = hintsRemaining > 0
-            ? `Intip Sebentar (${hintsRemaining}×)`
-            : 'Jatah Habis';
+            ? `👁️ Intip Buram (0.22 dtk · ${hintsRemaining}×)`
+            : '🚫 Bantuan Habis';
         }, 5000);
       });
 
@@ -9916,10 +9987,10 @@
         solved = false;
         hintsRemaining = 5;
         hintBtn.disabled = false;
-        hintBtn.textContent = 'Intip Sebentar (5×)';
+        hintBtn.textContent = '👁️ Intip Buram (0.22 dtk · 5×)';
         grid = PUZZLE.map((r) => [...r]);
         selected = { r: 0, c: 1 };
-        statusEl.textContent = 'Papan Sudoku diulang dari awal.';
+        statusEl.textContent = 'Papan Sudoku diulang dari awal. Semangat ya! 🌷';
         statusEl.className = 'sudoku-status';
         renderBoard();
       });
@@ -9928,7 +9999,7 @@
       // MESIN 11 GAME TANTANGAN BERBEDA MODE SANGAT SULIT (LEVEL 2 SAMPAI LEVEL 12)
       // =====================================================================
       function renderLevel2Memory() {
-        const icons = ['★', '♦', '●', '▲', '♪', '☾', '✦', '❖'];
+        const icons = ['🌷', '☕', '🍵', '💌', '👟', '🎂', '🌙', '🗝️'];
         let deck = [], first = null, lock = false, matched = 0, movesLeft = 22;
 
         miniStage.innerHTML = `<div class="mg-mem-grid" id="mgMemGrid"></div><p class="sudoku-status" id="mgStatus"></p>`;
@@ -9946,7 +10017,7 @@
             const c = document.createElement('button');
             c.type = 'button';
             c.className = 'mg-mem-card';
-            c.textContent = '?';
+            c.textContent = '❔';
             c.addEventListener('click', () => {
               if (lock || c.classList.contains('flipped') || c.classList.contains('matched')) return;
               c.classList.add('flipped');
@@ -9972,12 +10043,12 @@
                   stEl.textContent = `Belum cocok! Pasangan: ${matched} / 8 · Sisa langkah: ${movesLeft}`;
                   stEl.className = 'sudoku-status err';
                   setTimeout(() => {
-                    prev.classList.remove('flipped'); prev.textContent = '?';
-                    c.classList.remove('flipped'); c.textContent = '?';
+                    prev.classList.remove('flipped'); prev.textContent = '❔';
+                    c.classList.remove('flipped'); c.textContent = '❔';
                     lock = false;
                     if (movesLeft <= 0 && matched < 8) {
                       SoundEngine.chimeError();
-                      stEl.textContent = 'Kehabisan langkah, semua kartu diacak ulang.';
+                      stEl.textContent = '💥 Kehabisan langkah! Semua kartu diacak ulang dari awal!';
                       setTimeout(setup, 900);
                     }
                   }, 520);
@@ -9986,7 +10057,7 @@
                 if (movesLeft <= 0 && matched < 8) {
                   lock = true;
                   SoundEngine.chimeError();
-                  stEl.textContent = 'Kehabisan langkah, semua kartu diacak ulang.';
+                  stEl.textContent = '💥 Kehabisan langkah! Semua kartu diacak ulang dari awal!';
                   stEl.className = 'sudoku-status err';
                   setTimeout(setup, 900);
                 }
@@ -10000,10 +10071,10 @@
 
       function renderLevel3Simon() {
         const pads = [
-          { emoji: '♪', label: 'Merah Muda', bg: '#F9CFD9', note: 1 },
-          { emoji: '♫', label: 'Kuning', bg: '#FCE8B2', note: 3 },
-          { emoji: '♩', label: 'Lavender', bg: '#DFD2FA', note: 5 },
-          { emoji: '♬', label: 'Biru Langit', bg: '#CBE5FA', note: 7 }
+          { emoji: '🌷', label: 'Merah Muda', bg: '#F9CFD9', note: 1 },
+          { emoji: '🌼', label: 'Kuning', bg: '#FCE8B2', note: 3 },
+          { emoji: '🪻', label: 'Lavender', bg: '#DFD2FA', note: 5 },
+          { emoji: '💠', label: 'Biru Langit', bg: '#CBE5FA', note: 7 }
         ];
         const roundLens = [4, 5, 6, 7, 8];
         let round = 0, seq = [], inputIdx = 0, playingSeq = false;
@@ -10029,18 +10100,18 @@
               if (inputIdx === seq.length) {
                 round++;
                 if (round >= roundLens.length) {
-                  stEl.textContent = 'Semua 5 ronde urutan nada tuntas.';
+                  stEl.textContent = '🎉 Luar biasa! Semua 5 ronde memori panjang (8 langkah) tuntas!';
                   stEl.className = 'sudoku-status ok';
                   timers.push(setTimeout(() => completeLevel(3), 500));
                 } else {
-                  stEl.textContent = `Lolos, lanjut Ronde ${round + 1} / 5 (${roundLens[round]} langkah)...`;
+                  stEl.textContent = `✨ Lolos! Lanjut Ronde ${round + 1} / 5 (${roundLens[round]} langkah)...`;
                   stEl.className = 'sudoku-status ok';
                   timers.push(setTimeout(startRound, 700));
                 }
               }
             } else {
               SoundEngine.chimeError();
-              stEl.textContent = 'Salah urutan, mengulang dari Ronde 1...';
+              stEl.textContent = '💥 Salah urutan! Mengulang dari Ronde 1 lagi...';
               stEl.className = 'sudoku-status err';
               round = 0;
               inputIdx = 0;
@@ -10125,12 +10196,12 @@
                 SoundEngine.chimeKey(v);
                 draw();
                 if (tiles.every((val, i) => val === (i === 8 ? 0 : i + 1))) {
-                  stEl.textContent = 'Puzzle geser selesai.';
+                  stEl.textContent = '🎉 Rapi sempurna! Puzzle geser hardcore tuntas!';
                   stEl.className = 'sudoku-status ok';
                   setTimeout(() => completeLevel(4), 450);
                 } else if (movesLeft <= 0) {
                   SoundEngine.chimeError();
-                  stEl.textContent = 'Batas 60 langkah habis, papan diacak ulang.';
+                  stEl.textContent = '💥 Batas 60 langkah habis! Papan diacak ulang!';
                   stEl.className = 'sudoku-status err';
                   setTimeout(setup, 900);
                 } else {
@@ -10189,11 +10260,11 @@
                 SoundEngine.chimeError();
                 if (misses >= 3) {
                   score = 0; misses = 0;
-                  stEl.textContent = '3× kena awan mendung, skor kembali ke 0 / 20.';
+                  stEl.textContent = '💥 3× kena awan mendung! Skor di-reset balik ke 0 / 20!';
                   stEl.className = 'sudoku-status err';
                 } else {
                   score = Math.max(0, score - 1);
-                  stEl.textContent = `Kena awan. Tulip: ${score} / 20 · Salah: ${misses} / 3`;
+                  stEl.textContent = `🌧️ Kena awan! Tulip: ${score} / 20 · Kena Awan: ${misses} / 3`;
                   stEl.className = 'sudoku-status err';
                 }
               }
@@ -10217,40 +10288,13 @@
             g.strokeStyle = it.isWhite ? '#D6A4B0' : '#6A788C';
             g.lineWidth = 2;
             g.stroke();
+            g.font = '20px sans-serif';
+            g.textAlign = 'center';
+            g.textBaseline = 'middle';
+            g.fillText(it.isWhite ? '🌷' : '🌧️', it.x, it.y + 1);
             if (it.isWhite) {
-              g.strokeStyle = '#5B8866';
-              g.lineWidth = 2;
-              g.beginPath();
-              g.moveTo(it.x, it.y + 11);
-              g.lineTo(it.x, it.y + 1);
-              g.stroke();
-              g.fillStyle = '#FFFDF8';
-              g.strokeStyle = '#C6B09A';
-              g.lineWidth = 1.4;
-              g.beginPath();
-              g.moveTo(it.x, it.y + 3);
-              g.bezierCurveTo(it.x - 9, it.y + 2, it.x - 10, it.y - 8, it.x - 5, it.y - 11);
-              g.lineTo(it.x - 2, it.y - 6);
-              g.lineTo(it.x, it.y - 12);
-              g.lineTo(it.x + 2, it.y - 6);
-              g.lineTo(it.x + 5, it.y - 11);
-              g.bezierCurveTo(it.x + 10, it.y - 8, it.x + 9, it.y + 2, it.x, it.y + 3);
-              g.fill();
-              g.stroke();
-            } else {
-              g.fillStyle = '#5B6A7E';
-              g.beginPath();
-              g.arc(it.x - 5, it.y - 1, 6, 0, Math.PI * 2);
-              g.arc(it.x + 2, it.y - 4, 7, 0, Math.PI * 2);
-              g.arc(it.x + 7, it.y, 5, 0, Math.PI * 2);
-              g.fill();
-              g.strokeStyle = '#3F4E62';
-              g.lineWidth = 1.6;
-              g.beginPath();
-              g.moveTo(it.x - 4, it.y + 6); g.lineTo(it.x - 6, it.y + 11);
-              g.moveTo(it.x + 1, it.y + 6); g.lineTo(it.x - 1, it.y + 11);
-              g.moveTo(it.x + 6, it.y + 6); g.lineTo(it.x + 4, it.y + 11);
-              g.stroke();
+              g.font = '10px sans-serif';
+              g.fillText('🤍', it.x + 11, it.y - 11);
             }
             g.restore();
           }
@@ -10290,15 +10334,15 @@
         function startTimer() {
           clearInterval(tickId);
           timeLeft = 30;
-          timerEl.textContent = `Sisa waktu: ${timeLeft} detik`;
+          timerEl.textContent = `⏱️ Sisa waktu: ${timeLeft} detik`;
           tickId = setInterval(() => {
             timeLeft--;
-            timerEl.textContent = `Sisa waktu: ${timeLeft} detik`;
+            timerEl.textContent = `⏱️ Sisa waktu: ${timeLeft} detik`;
             if (timeLeft <= 0) {
               clearInterval(tickId);
               SoundEngine.chimeError();
               wIdx = 0;
-              stEl.textContent = 'Waktu habis, mengulang dari Kata 1 / 5.';
+              stEl.textContent = '💥 Waktu habis! Mengulang dari Kata 1 / 5!';
               stEl.className = 'sudoku-status err';
               setTimeout(loadWord, 850);
             }
@@ -10309,7 +10353,7 @@
           const item = words[wIdx];
           picked = [];
           scrambled = item.word.split('').map((ch, i) => ({ ch, i, used: false })).sort(() => Math.random() - 0.5);
-          clueEl.textContent = `Kata ${wIdx + 1} / 5 · Petunjuk: "${item.clue}"`;
+          clueEl.textContent = `Kata ${wIdx + 1} / 5 — Petunjuk samar: "${item.clue}"`;
           stEl.textContent = '';
           startTimer();
           drawWord();
@@ -10343,11 +10387,11 @@
                   SoundEngine.chimePluck(wIdx + 1);
                   wIdx++;
                   if (wIdx >= words.length) {
-                    stEl.textContent = 'Kelima kata tersusun tepat waktu.';
+                    stEl.textContent = '🎉 Kelima kata rahasia tersusun tepat waktu!';
                     stEl.className = 'sudoku-status ok';
                     setTimeout(() => completeLevel(6), 450);
                   } else {
-                    stEl.textContent = 'Benar, lanjut kata berikutnya...';
+                    stEl.textContent = '✨ Benar! Lanjut kata berikutnya...';
                     stEl.className = 'sudoku-status ok';
                     setTimeout(loadWord, 550);
                   }
@@ -10355,7 +10399,7 @@
                   clearInterval(tickId);
                   SoundEngine.chimeError();
                   wIdx = 0;
-                  stEl.textContent = 'Susunan salah, mengulang dari Kata 1 / 5.';
+                  stEl.textContent = '💥 Susunan salah! Mengulang lagi dari Kata 1 / 5!';
                   stEl.className = 'sudoku-status err';
                   setTimeout(loadWord, 850);
                 }
@@ -10376,12 +10420,12 @@
 
       function renderLevel7OddOne() {
         const rounds = [
-          { normal: '●', odd: '○' },
-          { normal: '★', odd: '☆' },
-          { normal: '◆', odd: '◇' },
-          { normal: '▲', odd: '△' },
-          { normal: '■', odd: '□' },
-          { normal: '✦', odd: '✧' }
+          { normal: '🌷', odd: '🥀' },
+          { normal: '☕', odd: '🍵' },
+          { normal: '🤍', odd: '🩶' },
+          { normal: '🌸', odd: '🪷' },
+          { normal: '🌙', odd: '🌛' },
+          { normal: '⭐', odd: '🌟' }
         ];
         let rIdx = 0, timeLeft = 60, tickId = null; // 60 tenths = 6.0 detik
 
@@ -10398,19 +10442,19 @@
           const item = rounds[rIdx];
           const oddPos = Math.floor(Math.random() * 25);
           gridEl.innerHTML = '';
-          stEl.textContent = `Ronde ${rIdx + 1} / 6 · 1× salah atau telat = ulang Ronde 1`;
+          stEl.textContent = `Ronde ${rIdx + 1} / 6 — 1× salah atau telat = Ulang Ronde 1!`;
           stEl.className = 'sudoku-status';
 
           timeLeft = 60;
-          timerEl.textContent = `Sisa waktu: ${(timeLeft / 10).toFixed(1)} dtk`;
+          timerEl.textContent = `⏱️ Sisa waktu: ${(timeLeft / 10).toFixed(1)} dtk`;
           tickId = setInterval(() => {
             timeLeft--;
-            timerEl.textContent = `Sisa waktu: ${(timeLeft / 10).toFixed(1)} dtk`;
+            timerEl.textContent = `⏱️ Sisa waktu: ${(timeLeft / 10).toFixed(1)} dtk`;
             if (timeLeft <= 0) {
               clearInterval(tickId);
               SoundEngine.chimeError();
               rIdx = 0;
-              stEl.textContent = 'Waktu habis, mengulang dari Ronde 1 / 6.';
+              stEl.textContent = '💥 Waktu habis! Mengulang dari Ronde 1 / 6!';
               stEl.className = 'sudoku-status err';
               setTimeout(drawRound, 750);
             }
@@ -10427,7 +10471,7 @@
                 SoundEngine.chimePluck(rIdx % 6);
                 rIdx++;
                 if (rIdx >= rounds.length) {
-                  stEl.textContent = 'Semua 6 ronde selesai.';
+                  stEl.textContent = '🎉 Matamu super tajam! Semua 6 ronde 5×5 selesai!';
                   stEl.className = 'sudoku-status ok';
                   setTimeout(() => completeLevel(7), 450);
                 } else {
@@ -10436,7 +10480,7 @@
               } else {
                 SoundEngine.chimeError();
                 rIdx = 0;
-                stEl.textContent = 'Salah kotak, mengulang dari Ronde 1 / 6.';
+                stEl.textContent = '💥 Salah kotak! Mengulang dari Ronde 1 / 6!';
                 stEl.className = 'sudoku-status err';
                 setTimeout(drawRound, 750);
               }
@@ -10469,18 +10513,18 @@
         function draw() {
           gridEl.innerHTML = '';
           const litCount = lights.filter(Boolean).length;
-          stEl.textContent = `Lentera menyala: ${litCount} / 16`;
+          stEl.textContent = `Lentera 4×4 menyala: ${litCount} / 16 🏮`;
           lights.forEach((on, idx) => {
             const b = document.createElement('button');
             b.type = 'button';
             b.className = 'mg-light-btn' + (on ? ' on' : '');
-            b.textContent = on ? '●' : '○';
+            b.textContent = on ? '🏮' : '🌑';
             b.addEventListener('click', () => {
               flip(idx);
               SoundEngine.chimeKey((idx % 7) + 1);
               draw();
               if (lights.every(Boolean)) {
-                stEl.textContent = 'Semua 16 lentera menyala.';
+                stEl.textContent = '🎉 Semua 16 lentera 4×4 menyala terang!';
                 stEl.className = 'sudoku-status ok';
                 setTimeout(() => completeLevel(8), 450);
               }
@@ -10500,7 +10544,7 @@
             <div class="mg-timing-zone" id="mgZone" style="left:41%; width:18%;"></div>
             <div class="mg-timing-needle" id="mgNeedle" style="left:10%;"></div>
           </div>
-          <button class="btn-wc btn-wc-primary" id="mgLockBtn" type="button">Kunci di Zona Emas</button>
+          <button class="btn-wc btn-wc-primary" id="mgLockBtn" type="button">🔑 Kunci Tepat di Zona Emas!</button>
           <p class="sudoku-status" id="mgStatus" style="margin-top:12px;">Tepat beruntun: 0 / 5 (1× meleset = Reset ke 0!)</p>`;
         const zoneEl = miniStage.querySelector('#mgZone');
         const needleEl = miniStage.querySelector('#mgNeedle');
@@ -10531,7 +10575,7 @@
             hits++;
             SoundEngine.chimePluck(hits);
             syncZone();
-            stEl.textContent = `Tepat sasaran. Beruntun: ${hits} / 5`;
+            stEl.textContent = `✨ Tepat sasaran! Beruntun: ${hits} / 5`;
             stEl.className = 'sudoku-status ok';
             if (hits >= 5) {
               running = false;
@@ -10542,7 +10586,7 @@
             hits = 0;
             syncZone();
             SoundEngine.chimeError();
-            stEl.textContent = 'Meleset, progres kembali ke 0 / 5.';
+            stEl.textContent = '💥 Meleset! Progres kembali ke 0 / 5 — fokus lagi!';
             stEl.className = 'sudoku-status err';
           }
         });
@@ -10627,85 +10671,201 @@
       }
 
       function renderLevel11Maze() {
-        // Labirin kabut gelap 11x11 (Fog of War — cuma bisa lihat jarak <= 2 petak!) + Timer 45 detik!
-        const MAZE = [
-          [0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0],
-          [1, 0, 1, 0, 1, 0, 1, 0, 1, 1, 0],
-          [0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0],
-          [0, 1, 1, 1, 1, 1, 1, 1, 0, 1, 0],
-          [0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0],
-          [1, 1, 1, 0, 1, 1, 0, 1, 1, 1, 0],
-          [0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0],
-          [0, 1, 1, 1, 1, 0, 1, 1, 0, 1, 0],
-          [0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0],
-          [1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1],
-          [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
-        ];
-        let pr = 0, pc = 0, done = false, timeLeft = 45, tickId = null;
+        // MODE NERAKA LEVEL 11: Labirin prosedural acak 13x13, kabut buta jarak 1, 2 Kunci Mini, 5 Jebakan Petir, 45 detik!
+        const N = 13, MAX_TIME = 45;
+        let maze = [], keys = [], traps = [], pr = 0, pc = 0, collected = 0;
+        let timeLeft = MAX_TIME, trapPhase = 0, done = false, tickId = null, trapId = null;
+
+        function generateMaze() {
+          const g = Array.from({ length: N }, () => Array(N).fill(1));
+          const dirs = [[-2, 0], [2, 0], [0, -2], [0, 2]];
+          function carve(r, c) {
+            g[r][c] = 0;
+            const order = [...dirs].sort(() => Math.random() - 0.5);
+            for (const [dr, dc] of order) {
+              const nr = r + dr, nc = c + dc;
+              if (nr >= 0 && nr < N && nc >= 0 && nc < N && g[nr][nc] === 1) {
+                g[r + dr / 2][c + dc / 2] = 0;
+                carve(nr, nc);
+              }
+            }
+          }
+          carve(0, 0);
+          g[N - 1][N - 1] = 0;
+
+          // Buka 4 dinding tambahan untuk jalur tipuan / loop
+          let loops = 0, tries = 0;
+          while (loops < 4 && tries < 80) {
+            tries++;
+            const r = 1 + Math.floor(Math.random() * (N - 2));
+            const c = 1 + Math.floor(Math.random() * (N - 2));
+            if (g[r][c] === 1) {
+              const openH = g[r][c - 1] === 0 && g[r][c + 1] === 0;
+              const openV = g[r - 1][c] === 0 && g[r + 1][c] === 0;
+              if (openH || openV) { g[r][c] = 0; loops++; }
+            }
+          }
+
+          // BFS untuk menentukan petak terbuka yang valid & jauh dari titik awal
+          const dist = Array.from({ length: N }, () => Array(N).fill(-1));
+          const q = [[0, 0]];
+          dist[0][0] = 0;
+          const openCells = [];
+          while (q.length) {
+            const [r, c] = q.shift();
+            if (!(r === 0 && c === 0) && !(r === N - 1 && c === N - 1)) openCells.push({ r, c, d: dist[r][c] });
+            for (const [dr, dc] of [[-1, 0], [1, 0], [0, -1], [0, 1]]) {
+              const nr = r + dr, nc = c + dc;
+              if (nr >= 0 && nr < N && nc >= 0 && nc < N && g[nr][nc] === 0 && dist[nr][nc] === -1) {
+                dist[nr][nc] = dist[r][c] + 1;
+                q.push([nr, nc]);
+              }
+            }
+          }
+
+          // Tempatkan 2 Kunci Mini di lokasi strategis
+          const far = openCells.filter((x) => x.d >= 6).sort(() => Math.random() - 0.5);
+          const k1 = far[0] || openCells[0];
+          const k2 = far.find((x) => Math.abs(x.r - k1.r) + Math.abs(x.c - k1.c) >= 5) || far[1] || openCells[1];
+          keys = [
+            { r: k1.r, c: k1.c, got: false },
+            { r: k2.r, c: k2.c, got: false }
+          ];
+
+          // Tempatkan 5 Jebakan Petir di jalur terbuka (bukan start, goal, atau kunci)
+          const trapPool = openCells
+            .filter((x) => x.d >= 3 && !keys.some((k) => k.r === x.r && k.c === x.c))
+            .sort(() => Math.random() - 0.5)
+            .slice(0, 5);
+          traps = trapPool.map((t, i) => ({ r: t.r, c: t.c, offset: i % 2 }));
+          maze = g;
+        }
 
         miniStage.innerHTML = `
-          <p class="sudoku-status" id="mgTimer" style="color:var(--wc-rose-deep); margin-bottom:6px;"></p>
-          <div class="mg-maze-grid" id="mgMazeGrid"></div>
+          <div class="mg-hell-hud">
+            <span class="mg-hell-pill" id="mgL11Keys">🔑 Kunci: 0 / 2</span>
+            <span class="mg-hell-pill danger" id="mgTimer">⏱ 45 dtk</span>
+          </div>
+          <div class="mg-maze-grid grid-13" id="mgMazeGrid"></div>
           <div class="mg-maze-dpad">
             <span></span><button type="button" data-md="-1,0">▲</button><span></span>
             <button type="button" data-md="0,-1">◀</button><button type="button" data-md="1,0">▼</button><button type="button" data-md="0,1">▶</button>
           </div>
-          <p class="sudoku-status" id="mgStatus">Temukan jalan di dalam kabut menuju bintang di pojok kanan bawah.</p>`;
+          <p class="sudoku-status" id="mgStatus">Ambil 2 Kunci (🔑) dulu untuk membuka Bintang (★). Hindari petir (⚡)!</p>`;
+
+        const keysEl = miniStage.querySelector('#mgL11Keys');
         const timerEl = miniStage.querySelector('#mgTimer');
         const gridEl = miniStage.querySelector('#mgMazeGrid');
         const stEl = miniStage.querySelector('#mgStatus');
 
-        function startTimer() {
-          clearInterval(tickId);
-          timeLeft = 45;
-          timerEl.textContent = `Sisa waktu: ${timeLeft} detik`;
-          tickId = setInterval(() => {
-            if (done) return;
-            timeLeft--;
-            timerEl.textContent = `Sisa waktu: ${timeLeft} detik`;
-            if (timeLeft <= 0) {
-              SoundEngine.chimeError();
-              pr = 0; pc = 0;
-              stEl.textContent = 'Waktu habis, kembali ke titik awal.';
-              stEl.className = 'sudoku-status err';
-              startTimer();
-              drawMaze();
-            }
-          }, 1000);
+        function trapState(t) {
+          const cycle = (trapPhase + t.offset * 2) % 4;
+          if (cycle === 2) return 'warn';
+          if (cycle === 3) return 'zap';
+          return 'idle';
+        }
+
+        function resetMazeRun(msg) {
+          pr = 0; pc = 0; collected = 0; timeLeft = MAX_TIME;
+          generateMaze();
+          keysEl.textContent = '🔑 Kunci: 0 / 2';
+          timerEl.textContent = `⏱ ${timeLeft} dtk`;
+          stEl.textContent = msg;
+          stEl.className = 'sudoku-status err';
+          drawMaze();
         }
 
         function drawMaze() {
           gridEl.innerHTML = '';
-          for (let r = 0; r < 11; r++) {
-            for (let c = 0; c < 11; c++) {
+          for (let r = 0; r < N; r++) {
+            for (let c = 0; c < N; c++) {
               const dist = Math.abs(r - pr) + Math.abs(c - pc);
-              const isGoal = r === 10 && c === 10;
-              const inFog = dist > 2 && !isGoal;
+              const isGoal = r === N - 1 && c === N - 1;
+              const keyObj = keys.find((k) => !k.got && k.r === r && k.c === c);
+              const trapObj = traps.find((t) => t.r === r && t.c === c);
+              const inFog = dist > 1 && !isGoal && !keyObj;
+
               const cell = document.createElement('div');
-              cell.className = 'mg-maze-cell' + (inFog ? ' fog' : (MAZE[r][c] === 1 ? ' wall' : ''));
+              let cls = 'mg-maze-cell';
+              if (inFog) cls += ' fog';
+              else if (maze[r][c] === 1) cls += ' wall';
+
+              if (!inFog && trapObj) {
+                const ts = trapState(trapObj);
+                if (ts === 'warn') cls += ' trap-warn';
+                else if (ts === 'zap') cls += ' trap-zap';
+              }
+              cell.className = cls;
+
               if (r === pr && c === pc) cell.textContent = '●';
-              else if (isGoal) cell.textContent = '★';
+              else if (keyObj) cell.textContent = '🔑';
+              else if (isGoal) cell.textContent = collected >= 2 ? '★' : '🔒';
+              else if (!inFog && trapObj) {
+                const ts = trapState(trapObj);
+                if (ts === 'warn') cell.textContent = '⚠';
+                else if (ts === 'zap') cell.textContent = '⚡';
+              }
               gridEl.appendChild(cell);
             }
           }
         }
 
+        function checkTrapHit() {
+          const hit = traps.find((t) => t.r === pr && t.c === pc && trapState(t) === 'zap');
+          if (!hit) return false;
+          SoundEngine.chimeError();
+          pr = 0; pc = 0;
+          timeLeft = Math.max(1, timeLeft - 4);
+          timerEl.textContent = `⏱ ${timeLeft} dtk`;
+          gridEl.classList.remove('mg-shake-err');
+          void gridEl.offsetWidth;
+          gridEl.classList.add('mg-shake-err');
+          stEl.textContent = 'Tersambar petir (⚡)! Terlempar balik ke (0,0) & waktu -4 detik.';
+          stEl.className = 'sudoku-status err';
+          drawMaze();
+          return true;
+        }
+
         function move(dr, dc) {
           if (done) return;
           const nr = pr + dr, nc = pc + dc;
-          if (nr < 0 || nr >= 11 || nc < 0 || nc >= 11 || MAZE[nr][nc] === 1) {
+          if (nr < 0 || nr >= N || nc < 0 || nc >= N || maze[nr][nc] === 1) {
             SoundEngine.chimeError();
             return;
           }
           pr = nr; pc = nc;
-          SoundEngine.chimeKey((pr + pc) % 7);
-          drawMaze();
-          if (pr === 10 && pc === 10) {
-            done = true;
-            clearInterval(tickId);
-            stEl.textContent = 'Labirin kabut berhasil ditembus.';
+
+          if (checkTrapHit()) return;
+
+          const kHit = keys.find((k) => !k.got && k.r === pr && k.c === pc);
+          if (kHit) {
+            kHit.got = true;
+            collected++;
+            keysEl.textContent = `🔑 Kunci: ${collected} / 2`;
+            SoundEngine.chimePluck(collected + 2);
+            stEl.textContent = collected >= 2
+              ? 'Semua 2 kunci terkumpul! Segel Bintang (★) di pojok kanan bawah terbuka.'
+              : 'Kunci 1/2 didapatkan! Cari 1 kunci lagi.';
             stEl.className = 'sudoku-status ok';
-            setTimeout(() => completeLevel(11), 450);
+          } else {
+            SoundEngine.chimeKey((pr + pc) % 7);
+          }
+
+          drawMaze();
+
+          if (pr === N - 1 && pc === N - 1) {
+            if (collected < 2) {
+              SoundEngine.chimeError();
+              stEl.textContent = 'Pintu masih terkunci (🔒)! Ambil kedua kunci (🔑) dulu.';
+              stEl.className = 'sudoku-status err';
+            } else {
+              done = true;
+              clearInterval(tickId);
+              clearInterval(trapId);
+              stEl.textContent = 'Labirin Bayangan 13×13 berhasil ditembus!';
+              stEl.className = 'sudoku-status ok';
+              setTimeout(() => completeLevel(11), 450);
+            }
           }
         }
 
@@ -10725,57 +10885,115 @@
           else if (k === 'arrowright' || k === 'd') { e.preventDefault(); move(0, 1); }
         };
         window.addEventListener('keydown', onKey);
-        activeCleanup = () => { clearInterval(tickId); window.removeEventListener('keydown', onKey); };
-        startTimer();
+
+        generateMaze();
         drawMaze();
+
+        tickId = setInterval(() => {
+          if (done) return;
+          timeLeft--;
+          timerEl.textContent = `⏱ ${timeLeft} dtk`;
+          if (timeLeft <= 0) {
+            SoundEngine.chimeError();
+            resetMazeRun('Waktu 45 detik habis! Labirin diacak ulang dari awal.');
+          }
+        }, 1000);
+
+        trapId = setInterval(() => {
+          if (done) return;
+          trapPhase++;
+          if (!checkTrapHit()) drawMaze();
+        }, 1150);
+
+        activeCleanup = () => {
+          done = true;
+          clearInterval(tickId);
+          clearInterval(trapId);
+          window.removeEventListener('keydown', onKey);
+        };
       }
 
       function renderLevel12BrickBreaker() {
-        // Permainan pamungkas Hardcore Level 12: 24 batu segel, papan sempit, bola cepat, hanya 3 nyawa!
-        const W = 380, H = 285;
+        // MODE NERAKA LEVEL 12 (FINAL BOSS): 30 batu berlapis (3HP Baja, 2HP Kristal, 1HP Pastel), 1 NYAWA, papan 56px, palang bergerak, angin & duri merah!
+        const W = 380, H = 310;
         miniStage.innerHTML = `
-          <canvas class="mg-catch-canvas" id="mgBreakCanvas" width="380" height="285" style="height:285px;"></canvas>
+          <div class="mg-hell-hud">
+            <span class="mg-hell-pill" id="mgL12Bricks">Batu: 0 / 30</span>
+            <span class="mg-hell-pill" id="mgL12Wind">Angin: Tenang</span>
+            <span class="mg-hell-pill danger" id="mgL12Lives">Nyawa: ♥ (1× Mati = Reset)</span>
+          </div>
+          <canvas class="mg-catch-canvas" id="mgBreakCanvas" width="380" height="310" style="height:310px;"></canvas>
           <div class="sudoku-tools" style="margin-bottom:8px;">
             <button class="btn-wc" id="mgPadLeft" type="button">◀ Geser Kiri</button>
             <button class="btn-wc" id="mgPadRight" type="button">Geser Kanan ▶</button>
           </div>
-          <p class="sudoku-status" id="mgStatus">Batu: 0 / 24 · Nyawa: ♥♥♥</p>`;
+          <p class="sudoku-status" id="mgStatus">Hancurkan 30 batu berlapis! Hindari duri merah (▼) yang jatuh dari atas.</p>`;
+
         const cv = miniStage.querySelector('#mgBreakCanvas');
         const g = cv.getContext('2d');
         const stEl = miniStage.querySelector('#mgStatus');
+        const brEl = miniStage.querySelector('#mgL12Bricks');
+        const windEl = miniStage.querySelector('#mgL12Wind');
         const leftBtn = miniStage.querySelector('#mgPadLeft');
         const rightBtn = miniStage.querySelector('#mgPadRight');
 
-        const brickColors = ['#E56C86', '#EBB03E', '#9A79D8', '#5C9CD9', '#628F6E', '#EB8963'];
-        let bricks = [], broken = 0, lives = 3, running = true, raf = null;
-        const paddle = { x: W / 2 - 36, y: H - 22, w: 72, h: 11 };
-        const ball = { x: W / 2, y: H - 44, vx: 3.4, vy: -3.8, r: 7 };
+        const pastelColors = ['#E56C86', '#EBB03E', '#9A79D8', '#5C9CD9', '#628F6E', '#EB8963'];
+        let bricks = [], broken = 0, running = true, raf = null, frame = 0;
+        let windForce = 0, hazards = [];
+        const paddle = { x: W / 2 - 28, y: H - 22, w: 56, h: 10 };
+        const bumper = { x: W / 2 - 36, y: 178, w: 72, h: 9, vx: 2.2 };
+        const ball = { x: W / 2, y: H - 46, vx: 3.4, vy: -3.6, r: 6.5 };
         const holdDir = { left: false, right: false };
 
-        function buildBricks() {
+        function currentSpeed() {
+          return Math.min(7.3, 4.9 + broken * 0.08);
+        }
+
+        function normalizeBallSpeed() {
+          const spd = currentSpeed();
+          const mag = Math.hypot(ball.vx, ball.vy) || 1;
+          ball.vx = (ball.vx / mag) * spd;
+          ball.vy = (ball.vy / mag) * spd;
+          if (Math.abs(ball.vy) < spd * 0.35) {
+            ball.vy = (ball.vy >= 0 ? 1 : -1) * spd * 0.45;
+            const rem = Math.sqrt(Math.max(1, spd * spd - ball.vy * ball.vy));
+            ball.vx = (ball.vx >= 0 ? 1 : -1) * rem;
+          }
+        }
+
+        function buildBossStage(msg) {
           bricks = [];
+          hazards = [];
           broken = 0;
-          lives = 3;
-          for (let r = 0; r < 4; r++) {
+          frame = 0;
+          windForce = 0;
+          paddle.x = W / 2 - paddle.w / 2;
+          bumper.x = W / 2 - bumper.w / 2;
+          for (let r = 0; r < 5; r++) {
             for (let c = 0; c < 6; c++) {
+              const hp = r === 0 ? 3 : (r <= 2 ? 2 : 1);
               bricks.push({
                 x: 16 + c * 59,
-                y: 16 + r * 24,
+                y: 16 + r * 22,
                 w: 52,
-                h: 18,
-                alive: true,
-                color: brickColors[(c + r) % brickColors.length]
+                h: 16,
+                hp,
+                maxHp: hp,
+                color: pastelColors[(c + r) % pastelColors.length]
               });
             }
           }
-          resetBall();
-        }
-
-        function resetBall() {
           ball.x = paddle.x + paddle.w / 2;
-          ball.y = H - 44;
-          ball.vx = (Math.random() > 0.5 ? 1 : -1) * 3.3;
+          ball.y = H - 46;
+          ball.vx = (Math.random() > 0.5 ? 1 : -1) * 3.1;
           ball.vy = -3.8;
+          normalizeBallSpeed();
+          brEl.textContent = 'Batu: 0 / 30';
+          windEl.textContent = 'Angin: Tenang';
+          if (msg) {
+            stEl.textContent = msg;
+            stEl.className = 'sudoku-status err';
+          }
         }
 
         function setPaddleFromClientX(clientX) {
@@ -10807,13 +11025,38 @@
         window.addEventListener('keydown', onKeyDown);
         window.addEventListener('keyup', onKeyUp);
 
-        buildBricks();
+        buildBossStage('');
 
         function loop() {
           if (!running) return;
-          if (holdDir.left) paddle.x = Math.max(4, paddle.x - 6.2);
-          if (holdDir.right) paddle.x = Math.min(W - paddle.w - 4, paddle.x + 6.2);
+          frame++;
 
+          if (holdDir.left) paddle.x = Math.max(4, paddle.x - 6.8);
+          if (holdDir.right) paddle.x = Math.min(W - paddle.w - 4, paddle.x + 6.8);
+
+          // Palang kayu bergerak di tengah arena
+          bumper.x += bumper.vx;
+          if (bumper.x <= 14) { bumper.x = 14; bumper.vx = Math.abs(bumper.vx); }
+          if (bumper.x + bumper.w >= W - 14) { bumper.x = W - 14 - bumper.w; bumper.vx = -Math.abs(bumper.vx); }
+
+          // Perubahan angin setiap ~3.5 detik
+          if (frame % 210 === 0) {
+            const opts = [-0.045, 0, 0.045];
+            windForce = opts[Math.floor(Math.random() * opts.length)];
+            windEl.textContent = windForce < 0 ? 'Angin: ◀ Kiri' : windForce > 0 ? 'Angin: Kanan ▶' : 'Angin: Tenang';
+          }
+
+          // Serangan duri merah jatuh dari batu teratas yang masih hidup
+          if (frame % 105 === 0) {
+            const alive = bricks.filter((b) => b.hp > 0);
+            if (alive.length) {
+              const src = alive[Math.floor(Math.random() * alive.length)];
+              hazards.push({ x: src.x + src.w / 2, y: src.y + src.h, vy: 2.5 + Math.min(1.6, broken * 0.05) });
+            }
+          }
+
+          ball.vx += windForce;
+          normalizeBallSpeed();
           ball.x += ball.vx;
           ball.y += ball.vy;
 
@@ -10821,6 +11064,18 @@
           if (ball.x + ball.r > W) { ball.x = W - ball.r; ball.vx = -Math.abs(ball.vx); }
           if (ball.y - ball.r < 0) { ball.y = ball.r; ball.vy = Math.abs(ball.vy); }
 
+          // Pantulan pada palang bergerak tengah
+          if (
+            ball.x + ball.r > bumper.x && ball.x - ball.r < bumper.x + bumper.w &&
+            ball.y + ball.r > bumper.y && ball.y - ball.r < bumper.y + bumper.h
+          ) {
+            ball.vy = ball.y < bumper.y + bumper.h / 2 ? -Math.abs(ball.vy) : Math.abs(ball.vy);
+            ball.vx += bumper.vx * 0.45;
+            normalizeBallSpeed();
+            SoundEngine.chimeKey(1);
+          }
+
+          // Pantulan pada papan pemain
           if (
             ball.vy > 0 &&
             ball.y + ball.r >= paddle.y &&
@@ -10828,61 +11083,104 @@
             ball.x >= paddle.x - 3 &&
             ball.x <= paddle.x + paddle.w + 3
           ) {
-            const hitRatio = ((ball.x - (paddle.x + paddle.w / 2)) / (paddle.w / 2));
-            ball.vx = hitRatio * 5.0;
-            ball.vy = -Math.max(3.6, Math.abs(ball.vy));
+            const ratio = (ball.x - (paddle.x + paddle.w / 2)) / (paddle.w / 2);
+            const spd = currentSpeed();
+            ball.vx = ratio * spd * 0.85;
+            ball.vy = -Math.sqrt(Math.max(4, spd * spd - ball.vx * ball.vx));
             SoundEngine.chimeKey(3);
           }
 
+          // Cek bola jatuh -> 1 nyawa langsung reset 30 batu!
           if (ball.y > H + 14) {
-            lives--;
             SoundEngine.chimeError();
-            if (lives <= 0) {
-              buildBricks();
-              stEl.textContent = 'Semua 3 nyawa habis, batu dibangun ulang dari 0.';
-              stEl.className = 'sudoku-status err';
-            } else {
-              resetBall();
-              stEl.textContent = `Batu: ${broken} / 24 · Nyawa: ${'♥'.repeat(lives)}`;
-              stEl.className = 'sudoku-status err';
-            }
+            buildBossStage('Bola jatuh! Mode 1 nyawa — seluruh 30 batu segel dibangun ulang.');
           }
 
-          for (const br of bricks) {
-            if (!br.alive) continue;
-            if (
-              ball.x + ball.r > br.x &&
-              ball.x - ball.r < br.x + br.w &&
-              ball.y + ball.r > br.y &&
-              ball.y - ball.r < br.y + br.h
-            ) {
-              br.alive = false;
-              ball.vy = -ball.vy;
-              broken++;
-              SoundEngine.chimePluck(broken % 6);
-              stEl.textContent = `Batu: ${broken} / 24 · Nyawa: ${'♥'.repeat(lives)}`;
-              stEl.className = 'sudoku-status ok';
-              if (broken >= 24) {
-                running = false;
-                stEl.textContent = 'Semua 24 batu segel berhasil dihancurkan.';
-                setTimeout(() => completeLevel(12), 450);
-              }
+          // Gerakkan & cek benturan duri merah dengan papan pemain
+          for (let i = hazards.length - 1; i >= 0; i--) {
+            const hz = hazards[i];
+            hz.y += hz.vy;
+            if (hz.y > H + 12) { hazards.splice(i, 1); continue; }
+            if (hz.y + 7 >= paddle.y && hz.y - 5 <= paddle.y + paddle.h && hz.x + 5 >= paddle.x && hz.x - 5 <= paddle.x + paddle.w) {
+              SoundEngine.chimeError();
+              buildBossStage('Papan terkena duri merah! Seluruh 30 batu segel di-reset ulang.');
               break;
             }
           }
 
+          // Cek tabrakan bola dengan batu berlapis HP
+          for (const br of bricks) {
+            if (br.hp <= 0) continue;
+            if (
+              ball.x + ball.r > br.x && ball.x - ball.r < br.x + br.w &&
+              ball.y + ball.r > br.y && ball.y - ball.r < br.y + br.h
+            ) {
+              const overlapX = Math.min(ball.x + ball.r - br.x, br.x + br.w - (ball.x - ball.r));
+              const overlapY = Math.min(ball.y + ball.r - br.y, br.y + br.h - (ball.y - ball.r));
+              if (overlapX < overlapY) ball.vx = -ball.vx;
+              else ball.vy = -ball.vy;
+
+              br.hp--;
+              if (br.hp <= 0) {
+                broken++;
+                brEl.textContent = `Batu: ${broken} / 30`;
+                SoundEngine.chimePluck(broken % 6);
+                stEl.textContent = `Batu pecah (${broken} / 30)! Bola makin cepat.`;
+                stEl.className = 'sudoku-status ok';
+                if (broken >= 30) {
+                  running = false;
+                  stEl.textContent = 'FINAL BOSS TAKLUK! Seluruh 30 batu baja berhasil dihancurkan.';
+                  setTimeout(() => completeLevel(12), 450);
+                }
+              } else {
+                SoundEngine.chimeKey(5);
+              }
+              normalizeBallSpeed();
+              break;
+            }
+          }
+
+          // Render arena Final Boss
           g.clearRect(0, 0, W, H);
           bricks.forEach((br) => {
-            if (!br.alive) return;
-            g.fillStyle = br.color;
+            if (br.hp <= 0) return;
+            g.fillStyle = br.hp === 3 ? '#5A4A52' : br.hp === 2 ? '#B5749E' : br.color;
             g.beginPath();
-            g.roundRect(br.x, br.y, br.w, br.h, 5);
+            g.roundRect(br.x, br.y, br.w, br.h, 4);
             g.fill();
-            g.strokeStyle = 'rgba(255,255,255,0.65)';
-            g.lineWidth = 1.4;
+            g.strokeStyle = br.hp === 3 ? '#E6D5B8' : 'rgba(255,255,255,0.7)';
+            g.lineWidth = br.hp === 3 ? 1.8 : 1.2;
             g.stroke();
+            if (br.hp > 1) {
+              g.fillStyle = '#FFFDF8';
+              g.font = 'bold 9px sans-serif';
+              g.textAlign = 'center';
+              g.textBaseline = 'middle';
+              g.fillText(`${br.hp}HP`, br.x + br.w / 2, br.y + br.h / 2 + 0.5);
+            }
           });
 
+          // Palang kayu bergerak tengah
+          g.fillStyle = '#7A5643';
+          g.beginPath();
+          g.roundRect(bumper.x, bumper.y, bumper.w, bumper.h, 4);
+          g.fill();
+          g.strokeStyle = '#E8CFA8';
+          g.lineWidth = 1.2;
+          g.stroke();
+
+          // Duri merah jatuh
+          hazards.forEach((hz) => {
+            g.fillStyle = '#C93654';
+            g.beginPath();
+            g.moveTo(hz.x, hz.y + 8);
+            g.lineTo(hz.x - 6, hz.y - 5);
+            g.lineTo(hz.x + 6, hz.y - 5);
+            g.closePath();
+            g.fill();
+          });
+
+          // Papan pemain & bola
           g.fillStyle = '#B5435E';
           g.beginPath();
           g.roundRect(paddle.x, paddle.y, paddle.w, paddle.h, 5);
@@ -10926,7 +11224,7 @@
           solved = false;
           hintsRemaining = 5;
           hintBtn.disabled = false;
-          hintBtn.textContent = 'Intip Sebentar (5×)';
+          hintBtn.textContent = '👁️ Intip Buram (0.22 dtk · 5×)';
           grid = PUZZLE.map((r) => [...r]);
           selected = { r: 0, c: 1 };
           statusEl.textContent = 'Isi 48 kotak kosong! Bantuan cuma berkedip sangat buram 0.22 detik (maksimal 5×).';
@@ -11099,7 +11397,7 @@
             y: 505,
             interactY: 522,
             r: 58,
-            label: 'Kotak Pos Taman',
+            label: '✉️ Kotak Pos Taman',
             marker: '↓+'
           },
           {
@@ -11108,7 +11406,7 @@
             y: 214,
             interactY: 248,
             r: 68,
-            label: 'Pintu Rumah Kecil',
+            label: '🚪 Pintu Rumah Kecil',
             marker: '↓'
           },
           {
@@ -11117,7 +11415,7 @@
             y: 352,
             interactY: 376,
             r: 62,
-            label: 'Pak Tua Penjaga Taman',
+            label: '👴 Pak Tua Penjaga Taman',
             marker: '↓'
           },
           {
@@ -11126,7 +11424,7 @@
             y: 335,
             interactY: 368,
             r: 76,
-            label: 'Kedai Kopi & Matcha',
+            label: '🍵 Kedai Kopi & Matcha',
             marker: '↓'
           },
           {
@@ -11135,7 +11433,7 @@
             y: 462,
             interactY: 472,
             r: 68,
-            label: 'Penjaga Jembatan Sungai',
+            label: '🗝️ Penjaga Jembatan Sungai',
             marker: '↓'
           },
           {
@@ -11144,7 +11442,7 @@
             y: 515,
             interactY: 532,
             r: 74,
-            label: 'Prasasti Batu & Sudut Foto',
+            label: '🗿 Prasasti Batu & Sudut Foto',
             marker: '↓'
           }
         ],
@@ -11156,7 +11454,7 @@
             interactX: 478,
             interactY: 392,
             r: 74,
-            label: 'Aku · samm.',
+            label: '🤍 Aku · samm.',
             marker: '↓'
           },
           {
@@ -11165,7 +11463,7 @@
             y: 348,
             interactY: 388,
             r: 74,
-            label: 'Laptop TulipOS',
+            label: '💻 Laptop TulipOS (Terkunci Sandi)',
             marker: '↓'
           },
           {
@@ -11174,7 +11472,7 @@
             y: 252,
             interactY: 294,
             r: 68,
-            label: 'Arcade Tetris',
+            label: '🕹️ Arcade TULIP PLAY (Tetris)',
             marker: '↓'
           },
           {
@@ -11183,7 +11481,7 @@
             y: 258,
             interactY: 312,
             r: 66,
-            label: 'Perapian & Jam Tua',
+            label: '🔥 Perapian & Jam Tua',
             marker: '↓'
           },
           {
@@ -11192,7 +11490,7 @@
             y: 536,
             interactY: 518,
             r: 68,
-            label: 'Keluar ke Taman Kecil',
+            label: '🌳 Keluar ke Taman Kecil',
             marker: '↓'
           }
         ]
@@ -11201,8 +11499,8 @@
       function updateQuestHud() {
         const kCount = countOutdoorKeys();
         const lCount = countLaptopFrags();
-        keyBadgeEl.textContent = state.houseUnlocked ? `${lCount}/3` : `${kCount}/4`;
-        switchSceneBtn.textContent = state.scene === 'outdoor' ? 'Masuk Rumah' : 'Ke Taman';
+        keyBadgeEl.textContent = state.houseUnlocked ? `${lCount}/3 🔐` : `${kCount}/4 🗝️`;
+        switchSceneBtn.textContent = state.scene === 'outdoor' ? '🏠 Masuk Rumah' : '🌳 Ke Taman';
 
         // Sembunyikan semua tombol pintas HUD sampai Laptop & seluruh rahasia benar-benar berhasil dibuka sendiri!
         const unlockShortcuts = state.laptopUnlocked;
@@ -11213,16 +11511,16 @@
 
         if (state.laptopUnlocked) {
           questIconEl.textContent = '☆';
-          questChapterEl.textContent = 'RAHASIA TERBUKA';
+          questChapterEl.textContent = '☆ RAHASIA TERBUKA SEPENUHNYA ☆';
           questObjEl.textContent = 'Semua teka-teki terpecahkan! Jelajahi sepuasmu.';
         } else if (state.scene === 'indoor') {
-          questIconEl.textContent = '●';
+          questIconEl.textContent = '🔐';
           questChapterEl.textContent = `RUANG KELUARGA · SANDI LAPTOP (${lCount}/3)`;
           questObjEl.textContent = lCount >= 3
             ? '3 fragmen sandi terkumpul! Dekati Laptop di meja kanan.'
             : 'Cari 3 fragmen sandi di dalam ruangan ini untuk membuka Laptop!';
         } else {
-          questIconEl.textContent = kCount >= 4 ? '★' : '·';
+          questIconEl.textContent = kCount >= 4 ? '🗝️' : '🔍';
           questChapterEl.textContent = `TAMAN KECIL · PECAHAN KUNCI (${kCount}/4)`;
           questObjEl.textContent = kCount >= 4
             ? '4 pecahan kunci terkumpul! Jalan sendiri ke pintu rumah & pecahkan gembok 4 angkanya.'
@@ -11303,7 +11601,7 @@
         }
       }
 
-      function showDialogue({ speaker, role, portraitKind, pages, nextLabel = 'Lanjut →', finishLabel = 'Selesai', onFinish = null }) {
+      function showDialogue({ speaker, role, portraitKind, pages, nextLabel = 'Lanjut →', finishLabel = 'Selesai ✨', onFinish = null }) {
         closeAllModals();
         dlgSpeaker.textContent = speaker;
         dlgRole.textContent = role;
@@ -11398,7 +11696,7 @@
         ];
         let step = 0;
         openPixelPuzzle({
-          tag: 'UJIAN PAK TUA PENJAGA TAMAN',
+          tag: '👴 UJIAN PAK TUA PENJAGA TAMAN',
           title: 'Pecahkan 2 Teka-Teki Beruntun',
           desc: 'Jawab 2 teka-teki klasik ini tanpa 1 kali pun salah untuk merebut Pecahan Kunci Emas #1!',
           render: (body, fb, close) => {
@@ -11420,7 +11718,7 @@
                       state.keyFrag1Elder = true;
                       updateQuestHud();
                       fb.style.color = '#2E6F4E';
-                      fb.textContent = 'Benar semua. Kamu dapat Pecahan Kunci #1 & Petunjuk Digit #1.';
+                      fb.textContent = '✨ Benar semua! Kamu dapat Pecahan Kunci #1 & Petunjuk Digit #1!';
                       setTimeout(() => {
                         close();
                         showDialogue({
@@ -11428,7 +11726,7 @@
                           role: 'Penjaga Taman',
                           portraitKind: 'elder',
                           pages: [
-                            'Hebat juga kamu, Moy. Ini Pecahan Kunci Emas #1 (1/4) milikmu.',
+                            'Hebat juga kamu, Moy! Ini Pecahan Kunci Emas #1 (1/4) milikmu 🗝️',
                             'Simpan baik-baik petunjuk Digit Pertama sandi pintu rumah: "Jumlah bunga tulip putih di tengah buket halaman utama (1)". Sekarang cari sendiri 3 pecahan kunci lainnya di sudut-sudut taman ini!'
                           ],
                           finishLabel: 'Tutup Dialog'
@@ -11436,14 +11734,14 @@
                       }, 550);
                     } else {
                       fb.style.color = '#2E6F4E';
-                      fb.textContent = 'Tepat, lanjut Pertanyaan 2/2...';
+                      fb.textContent = '✨ Tepat! Sekarang lanjut Pertanyaan 2/2 (jangan sampai salah)...';
                       draw();
                     }
                   } else {
                     SoundEngine.chimeError();
                     step = 0;
                     fb.style.color = '#8E243D';
-                    fb.textContent = 'Salah, mengulang dari Pertanyaan 1/2.';
+                    fb.textContent = '💥 Salah! Pak Tua mengulang ujianmu dari Pertanyaan 1/2!';
                     draw();
                   }
                 });
@@ -11457,10 +11755,10 @@
 
       // 2) TEKA-TEKI KEDAI MATCHA & AMERICANO: Racik urutan 5 bahan tepat -> Pecahan Kunci #2 & Digit Pintu #2 (3)
       function openBaristaPuzzle() {
-        const order = ['Es Batu', 'Espresso Pahit', 'Air Dingin', 'Bubuk Matcha', 'Krim Susu'];
+        const order = ['🧊 Es Batu', '☕ Espresso Pahit', '💧 Air Dingin', '🍵 Bubuk Matcha', '🍦 Krim Susu'];
         let progress = 0;
         openPixelPuzzle({
-          tag: 'UJIAN RACIK KEDAI TAMAN',
+          tag: '🍵 UJIAN RACIK KEDAI TAMAN',
           title: 'Racik 5 Langkah Americano × Matcha',
           desc: 'Petunjuk Barista: "Dinginkan gelas dengan es dulu, tuang pahitnya kopi, encerkan dengan air dingin khas Americano, tabur bubuk hijau kesukaanmu, lalu tutup paling atas dengan krim manis!" (Salah urutan = ulang dari awal!)',
           render: (body, fb, close) => {
@@ -11482,7 +11780,7 @@
                       state.keyFrag2Barista = true;
                       updateQuestHud();
                       fb.style.color = '#2E6F4E';
-                      fb.textContent = 'Racikan tepat. Pecahan Kunci #2 & Digit #2 didapatkan.';
+                      fb.textContent = '✨ Racikan sempurna! Pecahan Kunci #2 & Digit #2 didapatkan!';
                       setTimeout(() => {
                         close();
                         showDialogue({
@@ -11490,7 +11788,7 @@
                           role: 'Barista Taman',
                           portraitKind: 'barista',
                           pages: [
-                            'Racikan Americano × Matcha-mu pas banget, Moy. Ini Pecahan Kunci Emas #2 (2/4).',
+                            'Racikan Americano × Matcha-mu pas banget, Moy! Ini Pecahan Kunci Emas #2 (2/4) 🗝️',
                             'Catat petunjuk Digit Kedua sandi pintu: "Tanggal lahir si pembuat web dikurangi sepuluh (13 - 10 = 3)". Cari sendiri pecahan lainnya di taman ya!'
                           ],
                           finishLabel: 'Tutup Dialog'
@@ -11498,14 +11796,14 @@
                       }, 550);
                     } else {
                       fb.style.color = '#2E6F4E';
-                      fb.textContent = `Langkah ${progress}/5 tepat, pilih bahan berikutnya...`;
+                      fb.textContent = `✨ Langkah ${progress}/5 tepat! Pilih bahan berikutnya...`;
                       draw();
                     }
                   } else {
                     SoundEngine.chimeError();
                     progress = 0;
                     fb.style.color = '#8E243D';
-                    fb.textContent = 'Salah urutan bahan, ulang dari langkah 0/5.';
+                    fb.textContent = '💥 Salah urutan bahan! Gelas dibuang, ulang dari langkah 0/5!';
                     draw();
                   }
                 });
@@ -11520,7 +11818,7 @@
       // 3) TEKA-TEKI PRASASTI BATU (SUDUT KIRI BAWAH): Deret angka & sandi alfabet -> Pecahan Kunci #3 & Digit Pintu #3 (0)
       function openShrinePuzzle() {
         openPixelPuzzle({
-          tag: 'PRASASTI BATU RAHASIA',
+          tag: '🗿 PRASASTI BATU RAHASIA',
           title: 'Pecahkan Sandi Deret & Alfabet',
           desc: 'Ukiran batu di tepi taman ini menyembunyikan Pecahan Kunci Emas #3. Isi kedua jawaban dengan tepat untuk membuka segel batunya!',
           render: (body, fb, close) => {
@@ -11534,7 +11832,7 @@
                   2) Jika A=1, B=2, C=3... huruf ke-13 dalam alfabet adalah:
                   <input id="pzCharIn" type="text" maxlength="2" placeholder="Ketik 1 huruf..." style="width:100%; margin-top:5px; padding:8px 10px; border:2.5px solid #35251A; background:#FFFDF8; font-weight:700; text-transform:uppercase;" />
                 </label>
-                <button class="pq-btn pq-btn-gold" id="pzShrineSubmit" type="button">Buka Segel Prasasti</button>
+                <button class="pq-btn pq-btn-gold" id="pzShrineSubmit" type="button">🗝️ Buka Segel Prasasti Batu</button>
               </div>`;
             body.querySelector('#pzShrineSubmit').addEventListener('click', () => {
               const v1 = body.querySelector('#pzSeqIn').value.trim();
@@ -11544,7 +11842,7 @@
                 updateQuestHud();
                 SoundEngine.chimeCelebration();
                 fb.style.color = '#2E6F4E';
-                fb.textContent = 'Segel batu terbuka. Pecahan Kunci #3 didapatkan.';
+                fb.textContent = '✨ Segel batu terbuka! Pecahan Kunci #3 didapatkan!';
                 setTimeout(() => {
                   close();
                   showDialogue({
@@ -11552,7 +11850,7 @@
                     role: 'Ukiran Kuno',
                     portraitKind: 'moy',
                     pages: [
-                      'Batu prasasti bergeser dan memunculkan Pecahan Kunci Emas #3 (3/4).',
+                      'Batu prasasti bergeser dan memunculkan Pecahan Kunci Emas #3 (3/4) 🗝️✨',
                       'Terukir petunjuk Digit Ketiga sandi pintu rumah: "Hasil pengurangan tanggal lahir Cantik dengan bulan lahirnya (12 - 12 = 0)".'
                     ],
                     finishLabel: 'Tutup Dialog'
@@ -11561,7 +11859,7 @@
               } else {
                 SoundEngine.chimeError();
                 fb.style.color = '#8E243D';
-                fb.textContent = 'Sandi prasasti belum tepat. Periksa lagi pola deret (×2 + 1) dan urutan alfabet.';
+                fb.textContent = '💥 Sandi prasasti belum tepat! Periksa lagi pola deret (×2 + 1) dan urutan huruf alfabet.';
               }
             });
           }
@@ -11589,7 +11887,7 @@
         ];
         let idx = 0;
         openPixelPuzzle({
-          tag: 'UJIAN PENJAGA JEMBATAN',
+          tag: '🌉 UJIAN AKHIR PENJAGA JEMBATAN',
           title: '3 Soal Logika & Sandi Tanpa Salah',
           desc: 'Jawab ke-3 soal beruntun untuk merebut Pecahan Kunci Emas terakhir (#4)! 1× salah = ulang dari Ujian 1/3!',
           render: (body, fb, close) => {
@@ -11611,7 +11909,7 @@
                       state.keyFrag4Bridge = true;
                       updateQuestHud();
                       fb.style.color = '#2E6F4E';
-                      fb.textContent = 'Semua 3 ujian lulus. Pecahan Kunci #4 (4/4) di tanganmu.';
+                      fb.textContent = '✨ Semua 3 ujian lulus! Pecahan Kunci #4 (4/4) di tanganmu!';
                       setTimeout(() => {
                         close();
                         showDialogue({
@@ -11619,7 +11917,7 @@
                           role: 'Pemegang Kunci #4',
                           portraitKind: 'bridgeNpc',
                           pages: [
-                            'Kamu luar biasa, Moy. Ini Pecahan Kunci Emas #4, keempat pecahan kuncimu sudah lengkap (4/4).',
+                            'Kamu luar biasa, Moy! Ini Pecahan Kunci Emas #4 — sekarang keempat pecahan kuncimu sudah lengkap (4/4) 🗝️✨',
                             'Dan ini petunjuk Digit Keempat sandi pintu rumah: "Bulan Maret adalah bulan urutan ke-... (3)".',
                             'Sekarang berjalanlah sendiri menaiki tangga batu menuju Pintu Rumah Putih dan masukkan gabungan 4 digit sandinya!'
                           ],
@@ -11628,14 +11926,14 @@
                       }, 550);
                     } else {
                       fb.style.color = '#2E6F4E';
-                      fb.textContent = `Tepat, lanjut ke Ujian ${idx + 1}/3...`;
+                      fb.textContent = `✨ Tepat! Lanjut ke Ujian ${idx + 1}/3...`;
                       draw();
                     }
                   } else {
                     SoundEngine.chimeError();
                     idx = 0;
                     fb.style.color = '#8E243D';
-                    fb.textContent = 'Salah, mengulang dari Ujian 1/3.';
+                    fb.textContent = '💥 Salah! Penjaga Jembatan mengulang ujianmu dari Ujian 1/3!';
                     draw();
                   }
                 });
@@ -11650,21 +11948,21 @@
       // 5) GEMBOK KOMBINASI 4 ANGKA PINTU RUMAH PUTIH (1303)
       function openDoorLockPuzzle() {
         openPixelPuzzle({
-          tag: 'GEMBOK PINTU RUMAH',
+          tag: '🚪 GEMBOK KOMBINASI PINTU RUMAH',
           title: 'Masukkan 4 Digit Sandi Pintu',
           desc: 'Ke-4 Pecahan Kunci Emas sudah terpasang! Sekarang gabungkan 4 digit sandi dari petunjuk Pak Tua, Kedai Matcha, Prasasti Batu, dan Penjaga Jembatan (urutan 1 → 2 → 3 → 4):',
           render: (body, fb, close) => {
             body.innerHTML = `
               <div style="display:flex; flex-direction:column; gap:10px;">
                 <input id="pzDoorCode" type="text" maxlength="4" placeholder="4 digit sandi..." style="width:100%; padding:10px; font-size:1.2rem; letter-spacing:0.35em; text-align:center; border:3px solid #35251A; background:#FFFDF8; font-weight:800;" />
-                <button class="pq-btn pq-btn-gold" id="pzDoorSubmit" type="button">Buka Pintu Rumah</button>
+                <button class="pq-btn pq-btn-gold" id="pzDoorSubmit" type="button">🔓 Buka Pintu Rumah Kecil</button>
               </div>`;
             body.querySelector('#pzDoorSubmit').addEventListener('click', () => {
               const val = body.querySelector('#pzDoorCode').value.trim();
               if (val === '1303') {
                 SoundEngine.chimeCelebration();
                 fb.style.color = '#2E6F4E';
-                fb.textContent = 'Gembok terbuka. Selamat datang di Ruang Keluarga...';
+                fb.textContent = '🎉 KLIK! Gembok pintu terbuka! Selamat datang di Ruang Keluarga...';
                 setTimeout(() => {
                   close();
                   enterHouseInterior();
@@ -11672,7 +11970,7 @@
               } else {
                 SoundEngine.chimeError();
                 fb.style.color = '#8E243D';
-                fb.textContent = 'Kombinasi 4 digit salah. Cek lagi catatan petunjuk di Tas.';
+                fb.textContent = '💥 Kombinasi 4 digit salah! Cek lagi catatan petunjuk dari ke-4 penjaga di Tas (🎒).';
               }
             });
           }
@@ -11682,7 +11980,7 @@
       // 6) TEKA-TEKI PERAPIAN & JAM TUA DI DALAM RUMAH -> Fragmen Sandi Laptop #2 ('31')
       function openFireplacePuzzle() {
         openPixelPuzzle({
-          tag: 'TEKA-TEKI JAM TUA PERAPIAN',
+          tag: '🔥 TEKA-TEKI JAM TUA PERAPIAN',
           title: 'Hitung Sudut Jarum Jam 03:15',
           desc: 'Di atas perapian ada jam tua yang berhenti tepat pukul 03:15. Berapakah derajat sudut terkecil antara jarum jam dan jarum menit pada pukul 03:15? (Ingat: jarum jam ikut bergeser seperempat jam!)',
           render: (body, fb, close) => {
@@ -11700,7 +11998,7 @@
                   updateQuestHud();
                   SoundEngine.chimeCelebration();
                   fb.style.color = '#2E6F4E';
-                  fb.textContent = 'Benar (7.5°). Fragmen Sandi Laptop #2: "31"';
+                  fb.textContent = '✨ Benar (7.5°)! Fragmen Sandi Laptop #2 terungkap: "31"';
                   setTimeout(() => {
                     close();
                     showDialogue({
@@ -11708,7 +12006,7 @@
                       role: 'Ruang Keluarga',
                       portraitKind: 'sender',
                       pages: [
-                        'Laci kecil di balik jam tua terbuka. Di dalamnya ada catatan Fragmen Sandi Laptop #2: "31".',
+                        'Laci kecil di balik jam tua terbuka! Di dalamnya ada kertas bertuliskan Fragmen Sandi Laptop #2: "31" 🔐',
                         'Kumpulkan ketiga fragmen (Arcade Tetris, Perapian, dan Aku di tengah ruangan) untuk membuka sandi Laptop di meja kanan!'
                       ],
                       finishLabel: 'Tutup Dialog'
@@ -11717,7 +12015,7 @@
                 } else {
                   SoundEngine.chimeError();
                   fb.style.color = '#8E243D';
-                  fb.textContent = 'Belum tepat. Hitung pergeseran jarum jam selama 15 menit (15/60 × 30°).';
+                  fb.textContent = '💥 Belum tepat! Hitung pergeseran jarum jam selama 15 menit (15/60 × 30°).';
                 }
               });
               box.appendChild(b);
@@ -11729,7 +12027,7 @@
       // 7) LAYAR KUNCI PASSWORD LAPTOP TULIPOS (SANDI: MOY313)
       function openLaptopLockPuzzle() {
         openPixelPuzzle({
-          tag: 'SANDI LAPTOP TULIPOS',
+          tag: '💻 LAPTOP TULIPOS TERKUNCI SANDI',
           title: 'Masukkan Password 6 Karakter',
           desc: 'Gabungkan 3 fragmen password dari: (1) Mesin Arcade Tetris (minimal 2 baris penuh / skor ≥ 300), (2) Teka-Teki Jam Tua Perapian, dan (3) Obrolan & Kue Harapan bersama Aku di tengah karpet!',
           render: (body, fb, close) => {
@@ -11742,7 +12040,7 @@
                   ${state.lapFrag3Sender ? ' · #3: <b>3</b>' : ' · #3: ???'}
                 </p>
                 <input id="pzLapPass" type="text" maxlength="8" placeholder="Ketik password laptop..." style="width:100%; padding:10px; font-size:1.1rem; letter-spacing:0.2em; text-align:center; border:3px solid #35251A; background:#FFFDF8; font-weight:800; text-transform:uppercase;" />
-                <button class="pq-btn pq-btn-gold" id="pzLapSubmit" type="button">Buka Laptop TulipOS</button>
+                <button class="pq-btn pq-btn-gold" id="pzLapSubmit" type="button">🔓 Buka Kunci Laptop TulipOS</button>
               </div>`;
             body.querySelector('#pzLapSubmit').addEventListener('click', () => {
               const val = body.querySelector('#pzLapPass').value.trim().toUpperCase();
@@ -11753,7 +12051,7 @@
                 SoundEngine.chimeCelebration();
                 ConfettiFX.grandCelebration();
                 fb.style.color = '#2E6F4E';
-                fb.textContent = 'Sandi benar. Membuka TulipOS...';
+                fb.textContent = '🎉 Password benar! Membuka Surat Pengakuan Jujur untukmu...';
                 setTimeout(() => {
                   close();
                   openLaptopModal('Surat');
@@ -11761,7 +12059,7 @@
               } else {
                 SoundEngine.chimeError();
                 fb.style.color = '#8E243D';
-                fb.textContent = 'Sandi salah. Kumpulkan dulu ketiga fragmen sandi di ruangan ini.';
+                fb.textContent = '💥 Password salah! Kumpulkan dulu ketiga fragmen sandinya di ruangan ini.';
               }
             });
           }
@@ -11870,11 +12168,11 @@
             role: 'Yang menunggumu',
             portraitKind: 'sender',
             pages: [
-              'Kamu benar-benar berjuang sampai berhasil menembus 12 tantangan dan memecahkan semua teka-teki di Taman Kecil, Moy.',
+              'Kamu benar-benar berjuang sampai berhasil menembus 12 game dan memecahkan semua teka-teki di Taman Kecil, Moy... 🤍',
               'Di halaman ulang tahunmu tadi, aku sengaja menahan semuanya supaya tetap santai. Tapi karena kamu sudah berjuang sejauh ini, aku titipkan Fragmen Sandi Laptop #3: angka "3".',
               'Sebelum membuka Laptop TulipOS di meja kanan, pejamkan mata sebentar dan tiup kue harapan dulu yuk — lalu kumpulkan juga fragmen dari Arcade Tetris & Perapian!'
             ],
-            finishLabel: 'Buat Harapan →',
+            finishLabel: 'Buat Harapan ✨ →',
             onFinish: () => {
               state.lapFrag3Sender = true;
               updateQuestHud();
@@ -11893,7 +12191,7 @@
               role: 'Ruang Keluarga',
               portraitKind: 'sender',
               pages: [
-                'Fragmen Sandi Laptop #2 dari jam tua perapian: "31"'
+                'Fragmen Sandi Laptop #2 dari jam tua perapian adalah: "31" 🔐'
               ],
               finishLabel: 'Tutup Dialog'
             });
@@ -12786,8 +13084,8 @@
           role: state.houseUnlocked ? `Sandi Laptop ${lCount}/3` : `Kunci Taman ${kCount}/4`,
           portraitKind: 'moy',
           pages: [
-            `Pecahan Kunci Taman (${kCount}/4):\n• #1 Pak Tua: ${state.keyFrag1Elder ? 'Sudah (Digit Pintu #1 = 1)' : 'Belum dipecahkan'}\n• #2 Kedai Matcha: ${state.keyFrag2Barista ? 'Sudah (Digit Pintu #2 = 3)' : 'Belum dipecahkan'}\n• #3 Prasasti Batu: ${state.keyFrag3Shrine ? 'Sudah (Digit Pintu #3 = 0)' : 'Belum dipecahkan'}\n• #4 Penjaga Sungai: ${state.keyFrag4Bridge ? 'Sudah (Digit Pintu #4 = 3)' : 'Belum dipecahkan'}`,
-            `Fragmen Sandi Laptop (${lCount}/3):\n• #1 Arcade Tetris (2 baris / 300+ skor): ${state.lapFrag1Tetris ? 'MOY' : 'Terkunci'}\n• #2 Jam Tua Perapian: ${state.lapFrag2Fireplace ? '31' : 'Terkunci'}\n• #3 Obrolan & Kue Harapan: ${state.lapFrag3Sender ? '3' : 'Terkunci'}`
+            `🗝️ Pecahan Kunci Taman (${kCount}/4):\n• #1 Pak Tua: ${state.keyFrag1Elder ? 'Sudah (Digit Pintu #1 = 1)' : 'Belum dipecahkan'}\n• #2 Kedai Matcha: ${state.keyFrag2Barista ? 'Sudah (Digit Pintu #2 = 3)' : 'Belum dipecahkan'}\n• #3 Prasasti Batu: ${state.keyFrag3Shrine ? 'Sudah (Digit Pintu #3 = 0)' : 'Belum dipecahkan'}\n• #4 Penjaga Sungai: ${state.keyFrag4Bridge ? 'Sudah (Digit Pintu #4 = 3)' : 'Belum dipecahkan'}`,
+            `🔐 Fragmen Sandi Laptop (${lCount}/3):\n• #1 Arcade Tetris (2 baris / 300+ skor): ${state.lapFrag1Tetris ? 'MOY' : 'Terkunci'}\n• #2 Jam Tua Perapian: ${state.lapFrag2Fireplace ? '31' : 'Terkunci'}\n• #3 Obrolan & Kue Harapan: ${state.lapFrag3Sender ? '3' : 'Terkunci'}`
           ],
           finishLabel: 'Tutup Tas'
         });
@@ -12843,7 +13141,7 @@
 
       function openWishCakeModal() {
         drawPixelCake(!state.candleBlown);
-        blowWishBtn.textContent = state.candleBlown ? 'Lanjut ke Pesan Rahasia' : 'Padamkan lilinnya';
+        blowWishBtn.textContent = state.candleBlown ? 'Lanjut ke Pesan Rahasia ✨' : 'Padamkan lilinnya ✨';
         openModal('pqCakeWishModal');
       }
 
@@ -12866,7 +13164,7 @@
               role: 'Fragmen Sandi #3',
               portraitKind: 'sender',
               pages: [
-                'Semoga harapanmu terkabul ya, Moy. Ini Fragmen Sandi Laptop #3 dariku: angka "3".',
+                'Semoga harapanmu terkabul ya, Moy 🤍 Ini Fragmen Sandi Laptop #3 dariku: angka "3".',
                 'Sekarang gabungkan dengan fragmen dari Mesin Arcade Tetris (kiri) & Jam Tua Perapian (tengah), lalu jalan sendiri ke Laptop TulipOS di meja kanan untuk membuka surat pengakuan jujurku!'
               ],
               finishLabel: 'Tutup Dialog'
@@ -12958,7 +13256,7 @@
         {
           img: './7f80c4a83a9f085ffa6f870ac767e940.jpg',
           title: 'Kopi, Matcha & Obrolan Kita',
-          caption: 'Dari bahas hal-hal receh, kopi Americano, minuman matcha, dimas mentai, sampai cerita kuliah — semuanya selalu terasa lebih seru kalau sama kamu.'
+          caption: 'Dari bahas hal-hal receh, kopi Americano, minuman matcha, dimsum mentai, sampai cerita kuliah — semuanya selalu terasa lebih seru kalau sama kamu.'
         },
         {
           img: './1fe257472207bd33c3e9426df5389b0e.jpg',
@@ -13031,7 +13329,7 @@
           btn.classList.add('picked');
           responseText.textContent = opt.response;
           activeCopyText = opt.copyText;
-          copyBtn.textContent = 'Salin Pesan untuk Chat';
+          copyBtn.textContent = '📋 Salin Pesan Singkat untuk Chat';
           responseBox.classList.add('show');
 
           // Pose berdua di Photobooth HANYA terbuka kalau dia memilih jawaban "Iyaa" (opt.isYes === true)!
@@ -13056,9 +13354,9 @@
         if (!activeCopyText) return;
         try {
           await navigator.clipboard.writeText(activeCopyText);
-          copyBtn.textContent = 'Pesan tersalin, tinggal tempel di chat';
+          copyBtn.textContent = '✅ Pesan tersalin! Tinggal tempel di chat';
         } catch (_) {
-          copyBtn.textContent = 'Kamu bisa balas langsung lewat chat kapan saja';
+          copyBtn.textContent = '✨ Kamu bisa balas langsung lewat chat kapan saja';
         }
       });
 
@@ -13265,31 +13563,31 @@
 
       // 7 Pose Solo Moy (selalu tersedia sejak awal, tanpa pose berdua)
       const PB_SOLO_POSES = [
-        { id: 'tulip', label: 'Tulip Putih' },
-        { id: 'normal', label: 'Senyum' },
-        { id: 'peace', label: 'Peace' },
-        { id: 'matcha', label: 'Matcha' },
-        { id: 'wink', label: 'Kedip' },
-        { id: 'wave', label: 'Halo' },
-        { id: 'star', label: 'Bintang' }
+        { id: 'tulip', label: '🤍 Tulip Putih' },
+        { id: 'normal', label: '😊 Senyum' },
+        { id: 'peace', label: '✌️ Peace!' },
+        { id: 'matcha', label: '🍵 Matcha' },
+        { id: 'wink', label: '😉 Kedip' },
+        { id: 'wave', label: '👋 Halo!' },
+        { id: 'star', label: '✨ Bintang' }
       ];
 
       // 6 Pose Spesial Berdua (baru terbuka jika dia menjawab "Iyaa" di surat Laptop TulipOS!)
       const PB_DUO_POSES = [
-        { id: 'duo_tulip', label: 'Berdua · Tulip', senderPose: 'normal', moyPose: 'tulip' },
-        { id: 'duo_coffee_matcha', label: 'Kopi & Matcha', senderPose: 'americano', moyPose: 'matcha' },
-        { id: 'duo_peace', label: 'Berdua · Peace', senderPose: 'peace', moyPose: 'peace' },
-        { id: 'duo_heart', label: 'Berdua · Hati', senderPose: 'heart', moyPose: 'wink', hearts: true },
-        { id: 'duo_wave', label: 'Berdua · Halo', senderPose: 'wave', moyPose: 'wave' },
-        { id: 'duo_star', label: 'Berdua · Bintang', senderPose: 'star', moyPose: 'star', sparkles: true }
+        { id: 'duo_tulip', label: '👫 Berdua · Tulip', senderPose: 'normal', moyPose: 'tulip' },
+        { id: 'duo_coffee_matcha', label: '☕🍵 Kopi & Matcha', senderPose: 'americano', moyPose: 'matcha' },
+        { id: 'duo_peace', label: '✌️ Berdua · Peace!', senderPose: 'peace', moyPose: 'peace' },
+        { id: 'duo_heart', label: '🫶 Berdua · Hati', senderPose: 'heart', moyPose: 'wink', hearts: true },
+        { id: 'duo_wave', label: '👋 Berdua · Halo!', senderPose: 'wave', moyPose: 'wave' },
+        { id: 'duo_star', label: '✨ Berdua · Bintang', senderPose: 'star', moyPose: 'star', sparkles: true }
       ];
 
       const PB_BGS = [
-        { id: 'park', label: 'Taman Pixel', top: '#7EC4F7', bot: '#4E7948' },
-        { id: 'sunset', label: 'Pantai Senja', top: '#E27E58', bot: '#F3C178' },
-        { id: 'cozy', label: 'Ruang Keluarga', top: '#8C5B3C', bot: '#D9C2A3' },
-        { id: 'night', label: 'Malam Bintang', top: '#141830', bot: '#29325C' },
-        { id: 'tulip', label: 'Kebun Tulip', top: '#FCE4EC', bot: '#B9DCBA' }
+        { id: 'park', label: '🌳 Taman Pixel', top: '#7EC4F7', bot: '#4E7948' },
+        { id: 'sunset', label: '🌅 Pantai Senja', top: '#E27E58', bot: '#F3C178' },
+        { id: 'cozy', label: '🏠 Ruang Keluarga', top: '#8C5B3C', bot: '#D9C2A3' },
+        { id: 'night', label: '🌙 Malam Bintang', top: '#141830', bot: '#29325C' },
+        { id: 'tulip', label: '🌷 Kebun Tulip', top: '#FCE4EC', bot: '#B9DCBA' }
       ];
 
       let activePbPose = 'tulip';
@@ -13542,14 +13840,14 @@
               await navigator.share({
                 files,
                 title: 'Foto Kenangan Taman Kecil',
-                text: 'Foto kenangan Taman Kecil'
+                text: 'Simpan foto kenangan Taman Kecil ke galeri HP 🌷📸'
               });
-              if (statusTargetEl) statusTargetEl.textContent = `${files.length} foto siap disimpan ke galeri.`;
+              if (statusTargetEl) statusTargetEl.textContent = `✅ ${files.length} foto siap disimpan ke Galeri HP!`;
               return;
             }
           } catch (err) {
             if (err && err.name === 'AbortError') {
-              if (statusTargetEl) statusTargetEl.textContent = 'Tekan tombol simpan lagi atau buka Galeri Simpan untuk tekan lama gambarnya.';
+              if (statusTargetEl) statusTargetEl.textContent = '💡 Kamu bisa tekan tombol simpan lagi atau buka Galeri Simpan untuk tekan-lama gambar.';
               return;
             }
           }
@@ -13564,8 +13862,8 @@
         }
         if (statusTargetEl) {
           statusTargetEl.textContent = items.length > 1
-            ? `${items.length} foto mulai diunduh. Di HP, buka Galeri Simpan lalu tekan lama fotonya.`
-            : 'Foto berhasil diunduh. Di HP, bisa juga lewat Galeri Simpan lalu tekan lama fotonya.';
+            ? `✅ ${items.length} foto mulai diunduh! Kalau di HP belum masuk galeri otomatis, klik "📱 Galeri Simpan" lalu tekan lama fotonya ya.`
+            : '✅ Foto berhasil diunduh! Kalau dibuka di HP, bisa juga lewat "📱 Galeri Simpan" lalu tekan lama fotonya.';
         }
       }
 
@@ -13609,7 +13907,7 @@
                 sCtx.font = `bold ${14 * scale}px monospace`;
                 sCtx.textAlign = 'center';
                 const hasDuo = allTakenPhotos.slice(-list.length).some((p) => p.isDuo);
-                const footer = (state.confessionAccepted && hasDuo) ? 'TAMAN KECIL · MOY & AKU' : 'TAMAN KECIL · MOY';
+                const footer = (state.confessionAccepted && hasDuo) ? 'TAMAN KECIL · MOY & AKU 🌷' : 'TAMAN KECIL · MOY 🌷';
                 sCtx.fillText(footer, stripCanvas.width / 2, stripCanvas.height - 24 * scale);
                 resolve(stripCanvas.toDataURL('image/png'));
               }
@@ -13624,15 +13922,15 @@
         document.getElementById('pqPbStep3').classList.toggle('active', capturedShots.length > 0 && capturedShots.length < 3);
         document.getElementById('pqPbStep4').classList.toggle('active', capturedShots.length === 3 || allTakenPhotos.length > 0);
         pbShutterBtn.textContent = capturedShots.length < 3
-          ? `Ambil Foto ${capturedShots.length + 1}`
-          : 'Ambil Set Strip Baru (Foto 1)';
+          ? `📸 Ambil Foto ${capturedShots.length + 1}`
+          : '📸 Jepret Set Strip Baru (Foto 1)';
         if (pbTotalBadge) {
           pbTotalBadge.textContent = allTakenPhotos.length ? `· Total ${allTakenPhotos.length} foto tersimpan` : '';
         }
         if (pbSaveAllBtn) {
           pbSaveAllBtn.textContent = allTakenPhotos.length > 0
-            ? `Simpan Semua (${allTakenPhotos.length})`
-            : 'Simpan Semua';
+            ? `🖼️ Simpan Semua Foto (${allTakenPhotos.length})`
+            : '🖼️ Simpan Semua Foto';
         }
       }
 
@@ -13669,7 +13967,7 @@
           isDuo
         });
         SoundEngine.chimePluck(capturedShots.length);
-        if (pbSaveStatus) pbSaveStatus.textContent = `Foto #${shotSeqCounter} tersimpan (${allTakenPhotos.length} total).`;
+        if (pbSaveStatus) pbSaveStatus.textContent = `📸 Foto #${shotSeqCounter} terekam! Total ${allTakenPhotos.length} foto siap disimpan ke galeri.`;
         refreshPbStripSlots();
         updatePbSteps();
       });
@@ -13677,7 +13975,7 @@
       pbResetBtn.addEventListener('click', () => {
         capturedShots.length = 0;
         refreshPbStripSlots();
-        if (pbSaveStatus) pbSaveStatus.textContent = 'Slot strip dikosongkan. Foto sebelumnya masih tersimpan di Galeri Simpan.';
+        if (pbSaveStatus) pbSaveStatus.textContent = 'Slot 3 strip dikosongkan. Foto sebelumnya masih aman di 📱 Galeri Simpan!';
         updatePbSteps();
       });
 
@@ -13708,7 +14006,7 @@
         const stripUrl = await buildStripDataUrl(capturedShots.length ? capturedShots : allTakenPhotos.slice(-3).map((p) => p.dataUrl));
         const cards = [
           {
-            label: `Strip Foto (${Math.min(3, capturedShots.length || allTakenPhotos.length)} Foto)`,
+            label: `🎞️ Strip Foto (${Math.min(3, capturedShots.length || allTakenPhotos.length)} Foto)`,
             filename: 'photobooth-strip-taman-kecil.png',
             dataUrl: stripUrl
           },
@@ -13726,7 +14024,7 @@
           btn.style.fontSize = '0.58rem';
           btn.style.padding = '6px 9px';
           btn.style.width = '100%';
-          btn.textContent = 'Simpan ke Galeri';
+          btn.textContent = '💾 Simpan ke Galeri';
           btn.addEventListener('click', () => saveImagesToDevice([item], pbGalStatus));
           card.appendChild(btn);
           pbGalGrid.appendChild(card);
@@ -13754,8 +14052,8 @@
           shotSeqCounter = 0;
           refreshPbStripSlots();
           updatePbSteps();
-          pbGalGrid.innerHTML = '<p style="font-size:0.82rem; color:#5B4631;">Galeri kosong. Tutup jendela ini untuk mengambil foto baru.</p>';
-          if (pbGalStatus) pbGalStatus.textContent = 'Galeri dibersihkan.';
+          pbGalGrid.innerHTML = '<p style="font-size:0.82rem; color:#5B4631;">Galeri dikosongkan. Tutup jendela ini untuk menjepret foto baru! 📸</p>';
+          if (pbGalStatus) pbGalStatus.textContent = '🗑️ Semua foto di galeri sementara sudah dibersihkan.';
         });
       }
 
@@ -13840,152 +14138,152 @@
       // Daftar pertanyaan kepo & rasa ingin tahu tinggi Moy kepada si Cantik tentang si pembuat web ini lengkap dengan tombol pilihan jawaban!
       const MOY_CURIOUS_QUESTIONS = [
         {
- question:'Jujur deh sama aku... Sebenarnya kamu siapanya si pembuat web ini sih, Cantik?! Kok si pencinta kopi Americano itu mau banget sampai begadang buatin web taman tulip ini cuma untuk ngucapin selamat ulang tahun ke kamu, padahal kan aku (Moy) yang selalu dia panggil?!',
+          question: '🤔 Jujur deh sama aku... Sebenarnya kamu siapanya si pembuat web ini sih, Cantik?! Kok si pencinta kopi Americano itu mau banget sampai begadang buatin web taman tulip ini cuma untuk ngucapin selamat ulang tahun ke kamu, padahal kan aku (Moy) yang selalu dia panggil?!',
           choices: [
             {
- label:'Lah Moy, "Cantik"sama "Moy"itu kan kita orang yang sama!',
- reply:'EHHH IYA JUGA YA!! Pantesan aja dari kerudung pashmina, jaket hitam, celana jeans, sampai sepatu Ventela putih kita persis sama! Jadi "Moy"yang selalu dipanggil si pembuat web ini tuh kamu juga toh, Cantik?! Cieee!'
+              label: '😂 Lah Moy, "Cantik" sama "Moy" itu kan kita orang yang sama!',
+              reply: 'EHHH IYA JUGA YA!! 🤯😂 Pantesan aja dari kerudung pashmina, jaket hitam, celana jeans, sampai sepatu Ventela putih kita persis sama! Jadi "Moy" yang selalu dipanggil si pembuat web ini tuh kamu juga toh, Cantik?! Cieee!'
             },
             {
- label:'Seseorang yang spesial dong buat dia, makanya dipanggil Cantik & Moy',
- reply:'Ecieee spesial katanya!! Biasanya selalu dipanggil "Moy"sama si pembuat web ini, giliran di halaman ulang tahun ini dipanggil "Cantik"terus aku dijadiin penjaga taman kembaran kamu! Niat banget sih dia!'
+              label: '🤍 Seseorang yang spesial dong buat dia, makanya dipanggil Cantik & Moy',
+              reply: 'Ecieee spesial katanya!! 🤭🌷 Biasanya selalu dipanggil "Moy" sama si pembuat web ini, giliran di halaman ulang tahun ini dipanggil "Cantik" terus aku dijadiin penjaga taman kembaran kamu! Niat banget sih dia!'
             },
             {
- label:'Cieee penjaga taman Moy protes gara-gara pembuat web ini manggil aku Cantik',
- reply:'Habisnya aku kaget tau! Biasanya kan si pembuat web ini selalu manggil "Moy", eh di halaman ini semua tulisannya buat "Cantik"! Ternyata "Cantik"sama "Moy"itu sama-sama kamu di dunia nyata yaa wleee!'
+              label: '😜 Cieee penjaga taman Moy protes gara-gara pembuat web ini manggil aku Cantik',
+              reply: 'Habisnya aku kaget tau! 😝 Biasanya kan si pembuat web ini selalu manggil "Moy", eh di halaman ini semua tulisannya buat "Cantik"! Ternyata "Cantik" sama "Moy" itu sama-sama kamu di dunia nyata yaa wleee!'
             }
           ]
         },
         {
- question:'Terus nih ya Cantik, si pembuat web ini sebenarnya nggak tau pasti tulip warna putih ini beneran kesukaan kamu apa nggak, cuma dia pernah liat itu warna tulip yang kamu jadiin wallpaper di laptop kamu! Emang tulip putih itu warna favorit kamu atau gimana sih?',
+          question: '💻 Terus nih ya Cantik, si pembuat web ini sebenarnya nggak tau pasti tulip warna putih ini beneran kesukaan kamu apa nggak, cuma dia pernah liat itu warna tulip yang kamu jadiin wallpaper di laptop kamu! Emang tulip putih itu warna favorit kamu atau gimana sih?',
           choices: [
             {
- label:'Iya bener kok, tulip putih emang warna kesukaanku!',
- reply:'Waaah tebakan si pembuat web ini tepat sasaran dong!! Diam-diam dia merhatiin wallpaper laptop kamu tuh Cantik, makanya tulip putihnya ditaruh paling spesial di tengah buket!'
+              label: '🤍 Iya bener kok, tulip putih emang warna kesukaanku!',
+              reply: 'Waaah tebakan si pembuat web ini tepat sasaran dong!! 🎯🤍 Diam-diam dia merhatiin wallpaper laptop kamu tuh Cantik, makanya tulip putihnya ditaruh paling spesial di tengah buket!'
             },
             {
- label:'Nggak harus putih sih, kebetulan bagus aja buat wallpaper laptop',
- reply:'Ooooh gitu toh!! Untung aja aku tanyain langsung ke kamu ya Cantik! Soalnya si pembuat web ini sambil nyeruput kopi Americano-nya sempet nebak-nebak gara-gara liat wallpaper di laptopmu wkwkwk!'
+              label: '💻 Nggak harus putih sih, kebetulan bagus aja buat wallpaper laptop',
+              reply: 'Ooooh gitu toh!! 😂💻 Untung aja aku tanyain langsung ke kamu ya Cantik! Soalnya si pembuat web ini sambil nyeruput kopi Americano-nya sempet nebak-nebak gara-gara liat wallpaper di laptopmu wkwkwk!'
             },
             {
- label:'Wah pembuat web ini merhatiin sampai ke wallpaper laptopku segala ya?!',
- reply:'Hihihi ketauan deh!! Jangan salah Cantik, detail sekecil wallpaper laptop kamu aja diperhatiin sama si pembuat web ini saking pengennya bikin taman tulip yang pas buat kamu!'
+              label: '👀 Wah pembuat web ini merhatiin sampai ke wallpaper laptopku segala ya?!',
+              reply: 'Hihihi ketauan deh!! 🤭✨ Jangan salah Cantik, detail sekecil wallpaper laptop kamu aja diperhatiin sama si pembuat web ini saking pengennya bikin taman tulip yang pas buat kamu!'
             }
           ]
         },
         {
- question:'Satu lagi nih Cantik yang si pembuat web ini juga belum tau alasannya sampai sekarang... Sebenarnya alasan kamu suka bunga tulip itu apa sih? Entah itu karena masa lalu kamu, atau emang karena kamu suka aja?',
+          question: '🌷 Satu lagi nih Cantik yang si pembuat web ini juga belum tau alasannya sampai sekarang... Sebenarnya alasan kamu suka bunga tulip itu apa sih? Entah itu karena masa lalu kamu, atau emang karena kamu suka aja?',
           choices: [
             {
- label:'Emang karena suka aja kok, bunganya cantik & menenangkan',
- reply:'Ooooh murni karena suka bunganya aja yaa! Syukurlah kalau gitu, soalnya si pembuat web ini penasaran banget jangan-jangan ada alasan khusus yang dia belum tau! Nanti ceritain langsung ke dia juga ya!'
+              label: '🌷 Emang karena suka aja kok, bunganya cantik & menenangkan',
+              reply: 'Ooooh murni karena suka bunganya aja yaa! 🌷✨ Syukurlah kalau gitu, soalnya si pembuat web ini penasaran banget jangan-jangan ada alasan khusus yang dia belum tau! Nanti ceritain langsung ke dia juga ya!'
             },
             {
- label:'Ada cerita atau kenangan dari masa laluku soal bunga tulip...',
- reply:'Waaah ternyata beneran ada cerita dari masa lalu di baliknya toh... Kapan-kapan kalau kamu lagi santai, si pembuat web ini bakal seneng banget lho dengerin ceritanya langsung dari kamu sambil ngopi Americano!'
+              label: '🕰️ Ada cerita atau kenangan dari masa laluku soal bunga tulip...',
+              reply: 'Waaah ternyata beneran ada cerita dari masa lalu di baliknya toh... 🥺🌷 Kapan-kapan kalau kamu lagi santai, si pembuat web ini bakal seneng banget lho dengerin ceritanya langsung dari kamu sambil ngopi Americano!'
             },
             {
- label:'Rahasia dong! Suruh pembuat webnya tanya langsung ke aku nanti',
- reply:'SIAP LAKSANAKAN CANTIK!! Nanti aku bisikin ke si pembuat web ini biar dia tanya langsung ke kamu lewat chat ya! Awas kalau ditanya beneran jangan lupa dijawab lho!'
+              label: '🤫 Rahasia dong! Suruh pembuat webnya tanya langsung ke aku nanti',
+              reply: 'SIAP LAKSANAKAN CANTIK!! 🫡😜 Nanti aku bisikin ke si pembuat web ini biar dia tanya langsung ke kamu lewat chat ya! Awas kalau ditanya beneran jangan lupa dijawab lho!'
             }
           ]
         },
         {
- question:'Aku masih kepo banget nih Cantik! Waktu halaman ini baru kebuka terus lagu Happy Birthday To You dari Pamungkas langsung muter dari detik pertama, reaksi kamu gimana hayo?!',
+          question: '👀 Aku masih kepo banget nih Cantik! Waktu halaman ini baru kebuka terus lagu Happy Birthday To You dari Pamungkas langsung muter dari detik pertama, reaksi kamu gimana hayo?!',
           choices: [
             {
- label:'Senyum-senyum sendiri, kaget sekaligus seneng!',
- reply:'TUH KAN BENER!! Dari tadi juga aku perhatiin pipi kamu merah tuh nahan senyum! Nanti aku laporin ke si pembuat web ini ah kalau kamu seneng banget sama kejutannya!'
+              label: '🥰 Senyum-senyum sendiri, kaget sekaligus seneng!',
+              reply: 'TUH KAN BENER!! 👀✨ Dari tadi juga aku perhatiin pipi kamu merah tuh nahan senyum! Nanti aku laporin ke si pembuat web ini ah kalau kamu seneng banget sama kejutannya!'
             },
             {
- label:'Biasa aja kok Moy, aku mah kalem~',
- reply:'Halah halah alasan bilang kalem! Mulut bilang biasa aja tapi mata kamu berbinar-binar tuh liatin bunga tulip bikinan si pembuat web ini, ketauan deh sama Moy!'
+              label: '😌 Biasa aja kok Moy, aku mah kalem~',
+              reply: 'Halah halah alasan bilang kalem! 😜 Mulut bilang biasa aja tapi mata kamu berbinar-binar tuh liatin bunga tulip bikinan si pembuat web ini, ketauan deh sama Moy!'
             },
             {
- label:'Salfok liatin kamu pake jeans & Ventela putih!',
- reply:'Hehehe si pembuat web ini kan hafal banget kamu nggak suka pake rok di dunia nyata, makanya aku didesain pake celana jeans sama sepatu Ventela Classic putih biar persis kayak kamu!'
+              label: '👟 Salfok liatin kamu pake jeans & Ventela putih!',
+              reply: 'Hehehe si pembuat web ini kan hafal banget kamu nggak suka pake rok di dunia nyata, makanya aku didesain pake celana jeans sama sepatu Ventela Classic putih biar persis kayak kamu! 👟✨'
             }
           ]
         },
         {
- question:'Nah kalau soal selera nih Cantik... Si pembuat web ini kan pecinta berat kopi Americano, sedangkan kamu tim minuman Matcha & dimas mentai! Menurut kamu gimana tuh perpaduan tim Americano & tim Matcha-Mentai kalau lagi ngobrol atau jalan bareng?',
+          question: '☕ Nah kalau soal selera nih Cantik... Si pembuat web ini kan pecinta berat kopi Americano, sedangkan kamu tim minuman Matcha & dimsum mentai! Menurut kamu gimana tuh perpaduan tim Americano & tim Matcha-Mentai kalau lagi ngobrol atau jalan bareng?',
           choices: [
             {
- label:'Cocok banget dong, Americano pahit ketemu minuman Matcha & dimas mentai!',
- reply:'AAA SETUJU BANGET!! Si pembuat web ini dengan kopi Americano-nya yang pahit-pahit segar, ketemu kamu dengan minuman Matcha segar plus dimas mentai! Pasangan nongkrong paling klop sedunia!'
+              label: '☕🍵 Cocok banget dong, Americano pahit ketemu minuman Matcha & dimsum mentai!',
+              reply: 'AAA SETUJU BANGET!! ☕🍵🥟 Si pembuat web ini dengan kopi Americano-nya yang pahit-pahit segar, ketemu kamu dengan minuman Matcha segar plus dimsum mentai! Pasangan nongkrong paling klop sedunia!'
             },
             {
- label:'Tetep lebih enak minuman Matcha & dimas mentai daripada Americano pahitnya dia!',
- reply:'Hahaha bener juga sih Cantik! Si pembuat web ini tuh tahan banget ya minum Americano pahit tanpa gula sambil begadang ngoding web ini buat kamu!'
+              label: '😂 Tetep lebih enak minuman Matcha & dimsum mentai daripada Americano pahitnya dia!',
+              reply: 'Hahaha bener juga sih Cantik! 😂 Si pembuat web ini tuh tahan banget ya minum Americano pahit tanpa gula sambil begadang ngoding web ini buat kamu!'
             },
             {
- label:'Kapan-kapan harus adu traktir Americano vs Matcha & dimas mentai nih sama dia!',
- reply:'Waaah ide bagus tuh Cantik!! Nanti tagih si pembuat web ini buat traktir kamu minuman Matcha plus dimas mentai sambil dia ngopi Americano ya!'
+              label: '🤭 Kapan-kapan harus adu traktir Americano vs Matcha & dimsum mentai nih sama dia!',
+              reply: 'Waaah ide bagus tuh Cantik!! 🤭✨ Nanti tagih si pembuat web ini buat traktir kamu minuman Matcha plus dimsum mentai sambil dia ngopi Americano ya!'
             }
           ]
         },
         {
- question:'Pertanyaan kepo berikutnya nih Cantik! Di mata kamu, si pembuat web ini orangnya gimana sih setiap kali kalian lagi ngobrol, bercanda, atau mabar gim bareng?',
+          question: '🤔 Pertanyaan kepo berikutnya nih Cantik! Di mata kamu, si pembuat web ini orangnya gimana sih setiap kali kalian lagi ngobrol, bercanda, atau mabar gim bareng?',
           choices: [
             {
- label:'Asik, hangat, perhatian, dan selalu bikin nyaman',
- reply:'Cieee nyaman katanya!! Kalau si pembuat web ini denger kamu jawab gini, pasti kopi Americano-nya langsung berasa manis tanpa gula deh Cantik!'
+              label: '☕ Asik, hangat, perhatian, dan selalu bikin nyaman',
+              reply: 'Cieee nyaman katanya!! 🤭🤍 Kalau si pembuat web ini denger kamu jawab gini, pasti kopi Americano-nya langsung berasa manis tanpa gula deh Cantik!'
             },
             {
- label:'Kadang usil, suka godain soal mabar & mirip kamu Moy!',
- reply:'Hahaha ketauan deh! Iya sih, sifat usil sama kepoku yang suka nanya-nanya ini kan emang didesain langsung sama si pembuat web ini buat ngegodain kamu, Cantik!'
+              label: '😤 Kadang usil, suka godain soal mabar & mirip kamu Moy!',
+              reply: 'Hahaha ketauan deh! 😂 Iya sih, sifat usil sama kepoku yang suka nanya-nanya ini kan emang didesain langsung sama si pembuat web ini buat ngegodain kamu, Cantik!'
             },
             {
- label:'Baik banget & selalu sabar dengerin semua ceritaku',
- reply:'Soalnya buat si pembuat web ini, dengerin cerita kamu tuh bagian paling ditunggu dalam sehari tau Cantik! Jangan bosen-bosen cerita sama mabar terus sama dia yaa!'
+              label: '🌷 Baik banget & selalu sabar dengerin semua ceritaku',
+              reply: 'Soalnya buat si pembuat web ini, dengerin cerita kamu tuh bagian paling ditunggu dalam sehari tau Cantik! Jangan bosen-bosen cerita sama mabar terus sama dia yaa! 🤍'
             }
           ]
         },
         {
- question:'Pertanyaan terakhir sebelum diulang lagi nih Cantik! Habis baca semua ucapan dan tiup lilin kue pake mikrofon di bawah nanti, kamu mau bilang apa nih ke si pembuat web ini?',
+          question: '🎂 Pertanyaan terakhir sebelum diulang lagi nih Cantik! Habis baca semua ucapan dan tiup lilin kue pake mikrofon di bawah nanti, kamu mau bilang apa nih ke si pembuat web ini?',
           choices: [
             {
- label:'Makasih banyak ya udah nyiapin kejutan seindah ini buatku',
- reply:'Aaaah manis banget sih kamu Cantik!! Jangan lupa sampein langsung ke si pembuat web ini lewat chat juga ya, begadangnya ditemenin kopi Americano pasti langsung terbayar lunas!'
+              label: '🤍 Makasih banyak ya udah nyiapin kejutan seindah ini buatku',
+              reply: 'Aaaah manis banget sih kamu Cantik!! 🥺🌷 Jangan lupa sampein langsung ke si pembuat web ini lewat chat juga ya, begadangnya ditemenin kopi Americano pasti langsung terbayar lunas!'
             },
             {
- label:'Ayo traktir aku minuman Matcha & dimas mentai sambil kamu ngopi Americano!',
- reply:'NAH INI BARU MANTAP!! Eh Cantik, kalau kalian jadi jalan beli minuman Matcha, dimas mentai, sama kopi Americano bareng, aku harus diajak juga pokoknya!'
+              label: '🍵 Ayo traktir aku minuman Matcha & dimsum mentai sambil kamu ngopi Americano!',
+              reply: 'NAH INI BARU MANTAP!! 🍵🥟☕ Eh Cantik, kalau kalian jadi jalan beli minuman Matcha, dimsum mentai, sama kopi Americano bareng, aku harus diajak juga pokoknya!'
             },
             {
- label:'Awas ya udah naro penjaga taman Moy yang cerewet & kepo ini!',
- reply:'Wkwkwk jangan marahin si pembuat web ini dong Cantik, kan dia bikin aku jadi penjaga taman yang cerewet dan banyak tanya gini biar halaman ulang tahun kamu makin rame dan seru!'
+              label: '😝 Awas ya udah naro penjaga taman Moy yang cerewet & kepo ini!',
+              reply: 'Wkwkwk jangan marahin si pembuat web ini dong Cantik, kan dia bikin aku jadi penjaga taman yang cerewet dan banyak tanya gini biar halaman ulang tahun kamu makin rame dan seru! 😜✌️'
             }
           ]
         }
       ];
 
       const STICKY_PRANK_MESSAGES = [
-'Halooo Cantik!! Kenalin lagi nih aku MOY (kembaranmu yang dibuat si pembuat web ini)!! Jangan serius-serius amat bacanya dong, muka kamu keliatan senyum-senyum sendiri tuh dari sini wleee!',
-'PENGUMUMAN DARI MOY: Pajak baca web ini adalah 1 minuman Matcha plus seporsi dimas mentai buat kamu & 1 kopi Americano buat si pembuat web ini! Klik tombol di bawah buat bayar sekarang!',
-'Cieee fokus banget sih Cantik baca tulisannya... Aku tempelin kertas ini tepat di tengah layar biar kamu keganggu wkwkwk! Rasain!',
-'Eh Cantik, liat deh si pembuat web ini tau banget kamu nggak suka pake rok, makanya aku dipakein celana jeans sama sepatu Ventela Classic putih biar lariku cepet buat ngerecokin kamu!',
-'Lagu Pamungkas pilihan si pembuat web ini enak kan? Awas ya kalau nggak ikut nyanyi, nanti kartu halaman ini aku miringin lagi nih!',
-'Bercanda deng Cantik! Selamat ulang tahun yaa dari si pembuat web ini... tapi tetep aja aku bakal ngoceh dan nanya-nanya terus sampai bawah wleee!'
+        'Halooo Cantik!! Kenalin lagi nih aku MOY (kembaranmu yang dibuat si pembuat web ini)!! Jangan serius-serius amat bacanya dong, muka kamu keliatan senyum-senyum sendiri tuh dari sini wleee! 😜🌷',
+        '🚧 PENGUMUMAN DARI MOY: Pajak baca web ini adalah 1 minuman Matcha plus seporsi dimsum mentai buat kamu & 1 kopi Americano buat si pembuat web ini! Klik tombol di bawah buat bayar sekarang! 🍵🥟☕',
+        '👀 Cieee fokus banget sih Cantik baca tulisannya... Aku tempelin kertas ini tepat di tengah layar biar kamu keganggu wkwkwk! Rasain! 😈',
+        '👟 Eh Cantik, liat deh si pembuat web ini tau banget kamu nggak suka pake rok, makanya aku dipakein celana jeans sama sepatu Ventela Classic putih biar lariku cepet buat ngerecokin kamu! 🏃‍♀️💨',
+        '💿 Lagu Pamungkas pilihan si pembuat web ini enak kan? Awas ya kalau nggak ikut nyanyi, nanti kartu halaman ini aku miringin lagi nih! 🎧😝',
+        '🤍 Bercanda deng Cantik! Selamat ulang tahun yaa dari si pembuat web ini... tapi tetep aja aku bakal ngoceh dan nanya-nanya terus sampai bawah wleee! 😜🎂'
       ];
       let stickyMsgIdx = 0;
 
       // Kumpulan ocehan Moy yang super cerewet & usil tentang si pembuat web ini — muncul bergantian terus!
       const CHATTY_BABBLE_POOL = [
-'Halooo Cantiiik! Aku Moy! Jangan diem aja dong, jawab pertanyaan-pertanyaanku tentang si pembuat web ini, aku kan kepo banget!',
-'Eh Cantik, liat deh sepatu Ventela Classic putih sama celana jeans baruku! Si pembuat web ini hafal banget kan gaya pakaian kamu di dunia nyata?!',
-'Tau gak Cantik, si pembuat web ini tuh nyiapin taman tulip cat air ini sambil begadang ditemenin kopi Americano favoritnya lho!',
-'Cantiiik kok bacanya pelan banget sih? Lagi baper ya baca surat ulang tahun dari si pembuat web ini? Cieee!',
-'Woy Cantik! Jangan cuekin aku dong! Kalau aku dicuekin, kartunya aku miringin semua nih!',
-'Eh Cantik, kira-kira berapa gelas kopi Americano ya yang dihabisin si pembuat web ini buat ngelukis taman tulip sama bikin aku se-cerewet ini?!',
-'Eh eh, kursor kamu mau klik apa tuh?! Awas ya kalau berani jitak aku, aku ngadu ke si pembuat web ini nih sambil lari pake Ventela putihku!',
-'Lalalala~ Taman tulipnya bagus ya Cantik, apalagi ada bunga tulip putih kayak di wallpaper laptop kamu!',
-'Cantik jangan lupa jawab pertanyaanku ya! Si pembuat web ini beneran pengen tau alasan kamu suka bunga tulip sama soal tulip putih di wallpaper laptopmu!',
-'Hihihi dari tadi aku perhatiin kamu betah banget di sini, Cantik! Ayo scroll lagi biar aku bisa nanya-nanya di bagian bawah juga!',
-'Tok tok tok!! Halooo Cantik (alias Moy di dunia nyata)! Masih fokus atau udah mulai gemes digangguin penjaga taman bikinan si pembuat web ini?!',
-'Kalau aku diem 2 detik aja rasanya sariawan tau Cantik, makanya si pembuat web ini bikin aku ngoceh dan nanya-nanya terus sampai kamu selesai baca semuanya!',
-'Eh tulip putih yang mirip wallpaper laptopmu jangan dipetik semua dong Cantik, sisain satu buat aku bawa lari!',
-'Cieee yang hari ini ulang tahun! Selamat ulang tahun ya Cantik, semoga makin sering mabar dan ngobrol bareng si pembuat web ini (tim Americano × tim Matcha)!'
+        'Halooo Cantiiik! Aku Moy! Jangan diem aja dong, jawab pertanyaan-pertanyaanku tentang si pembuat web ini, aku kan kepo banget! 😜🌷',
+        'Eh Cantik, liat deh sepatu Ventela Classic putih sama celana jeans baruku! Si pembuat web ini hafal banget kan gaya pakaian kamu di dunia nyata?! 👟✨',
+        'Tau gak Cantik, si pembuat web ini tuh nyiapin taman tulip cat air ini sambil begadang ditemenin kopi Americano favoritnya lho! ☕😝',
+        'Cantiiik kok bacanya pelan banget sih? Lagi baper ya baca surat ulang tahun dari si pembuat web ini? Cieee! 🤭🤍',
+        'Woy Cantik! Jangan cuekin aku dong! Kalau aku dicuekin, kartunya aku miringin semua nih! 😈💥',
+        'Eh Cantik, kira-kira berapa gelas kopi Americano ya yang dihabisin si pembuat web ini buat ngelukis taman tulip sama bikin aku se-cerewet ini?! ☕😂',
+        'Eh eh, kursor kamu mau klik apa tuh?! Awas ya kalau berani jitak aku, aku ngadu ke si pembuat web ini nih sambil lari pake Ventela putihku! 🏃‍♀️💨',
+        'Lalalala~ 🎵 Taman tulipnya bagus ya Cantik, apalagi ada bunga tulip putih kayak di wallpaper laptop kamu! 🌷😝',
+        'Cantik jangan lupa jawab pertanyaanku ya! Si pembuat web ini beneran pengen tau alasan kamu suka bunga tulip sama soal tulip putih di wallpaper laptopmu! 💻🤍',
+        'Hihihi dari tadi aku perhatiin kamu betah banget di sini, Cantik! Ayo scroll lagi biar aku bisa nanya-nanya di bagian bawah juga! 😈',
+        'Tok tok tok!! 👊😜 Halooo Cantik (alias Moy di dunia nyata)! Masih fokus atau udah mulai gemes digangguin penjaga taman bikinan si pembuat web ini?!',
+        'Kalau aku diem 2 detik aja rasanya sariawan tau Cantik, makanya si pembuat web ini bikin aku ngoceh dan nanya-nanya terus sampai kamu selesai baca semuanya! 🗣️✨',
+        'Eh tulip putih yang mirip wallpaper laptopmu jangan dipetik semua dong Cantik, sisain satu buat aku bawa lari! 🤍🌷',
+        'Cieee yang hari ini ulang tahun! Selamat ulang tahun ya Cantik, semoga makin sering mabar dan ngobrol bareng si pembuat web ini (tim Americano × tim Matcha)! 🎂☕🍵'
       ];
       let chattyIdx = 0;
 
@@ -13993,8 +14291,8 @@
         const isCalmed = performance.now() < mascot.calmedUntil;
         if (hudStatus) {
           hudStatus.textContent = isCalmed
-?`Moy Lagi Pusing... (${mascot.bonkCount}x dijitak)`
- :`Moy: Lagi Usil (${mascot.bonkCount}x dijitak)`;
+            ? `😵 Moy Lagi Pusing... (${mascot.bonkCount}x dijitak)`
+            : `😈 Maskot Moy: Lagi Usil! (${mascot.bonkCount}x dijitak)`;
         }
       }
 
@@ -14023,7 +14321,7 @@
             // Tampilkan reaksi cerewet Moy atas jawaban yang dipilih si Cantik, lalu sediakan tombol lanjut ke pertanyaan berikutnya
             say(ch.reply, 'laugh', 11000, [
               {
- label:'Pertanyaan Moy Berikutnya →',
+                label: '💬 Pertanyaan Moy Berikutnya →',
                 onSelect: () => askNextCuriousQuestion()
               }
             ]);
@@ -14096,38 +14394,38 @@
         ConfettiFX.burst(mascot.x, Math.max(130, mascot.y - 110), 28);
 
         if (stickyNote && stickyText) {
- stickyText.innerHTML =' <b>BOCORAN RAHASIA DARI MOY:</b><br/>Sebenarnya layar kunci di depan punya kata sandi rahasia kedua! Coba balik ke <b>Layar Kunci</b> terus masukin tanggal lahir si pembuat web ini: <b style="color:#B5435E; font-size:0.98rem;">13032004</b>! Ada halaman rahasia yang dia sembunyiin khusus buat kamu di sana...';
+          stickyText.innerHTML = '🤫 <b>BOCORAN RAHASIA DARI MOY:</b><br/>Sebenarnya layar kunci di depan punya kata sandi rahasia kedua! Coba balik ke <b>Layar Kunci (🔒)</b> terus masukin tanggal lahir si pembuat web ini: <b style="color:#B5435E; font-size:0.98rem;">13032004</b>! Ada halaman rahasia yang dia sembunyiin khusus buat kamu di sana... 😜🗝️';
           stickyNote.classList.add('show');
         }
 
         say(
-'Jangan bilang-bilang si pembuat web ini kalau aku yang bocorin ya!! Sebenarnya... layar kunci di depan tadi punya KATA SANDI RAHASIA LAIN lho! Coba deh kamu balik ke Layar Kunci (), terus masukin tanggal lahir si pembuat web ini: 13032004! Di balik angka 13032004 itu ada satu halaman rahasia yang sengaja dia sembunyiin karena malu kalau langsung dikasih liat di sini... Berani coba buka sekarang nggak, Cantik?!',
+          '🤫 Jangan bilang-bilang si pembuat web ini kalau aku yang bocorin ya!! Sebenarnya... layar kunci di depan tadi punya KATA SANDI RAHASIA LAIN lho! Coba deh kamu balik ke Layar Kunci (🔒), terus masukin tanggal lahir si pembuat web ini: 13032004! Di balik angka 13032004 itu ada satu halaman rahasia yang sengaja dia sembunyiin karena malu kalau langsung dikasih liat di sini... Berani coba buka sekarang nggak, Cantik?! 😜🗝️',
           'wink',
           30000,
           [
             {
- label:'Ayo bawa aku ke Layar Kunci sekarang! (Coba 13032004)',
+              label: '🔒 Ayo bawa aku ke Layar Kunci sekarang! (Coba 13032004)',
               onSelect: () => {
                 if (stickyNote) stickyNote.classList.remove('show');
                 ViewRouter.show('lock');
                 window.scrollTo({ top: 0, behavior: 'instant' });
                 const fb = document.getElementById('lockFeedback');
                 if (fb) {
- fb.textContent ='Bisikan Moy: Coba masukkan tanggal lahir si pembuat web ini (13032004)...';
+                  fb.textContent = '🤫 Bisikan Moy: Coba masukkan tanggal lahir si pembuat web ini (13032004)...';
                   fb.classList.add('ok');
                 }
               }
             },
             {
- label:'Oke Moy, aku simpen dulu kodenya: 13032004!',
+              label: '🤫 Oke Moy, aku simpen dulu kodenya: 13032004!',
               onSelect: () => {
                 say(
-'Hehehe inget baik-baik ya angkanya: 13032004! Kapan pun kamu siap dan penasaran apa yang dia sembunyiin dari kamu, tinggal klik tombol kunci di pojok kanan atas terus masukin kode itu di layar kunci wleee!',
+                  'Hehehe inget baik-baik ya angkanya: 13032004! Kapan pun kamu siap dan penasaran apa yang dia sembunyiin dari kamu, tinggal klik tombol gembok 🔒 di pojok kanan atas terus masukin kode itu di layar kunci wleee! 😜✨',
                   'laugh',
                   14000,
                   [
                     {
- label:'Langsung ke Layar Kunci sekarang →',
+                      label: '🔒 Langsung ke Layar Kunci sekarang →',
                       onSelect: () => {
                         if (stickyNote) stickyNote.classList.remove('show');
                         ViewRouter.show('lock');
@@ -14135,7 +14433,7 @@
                       }
                     },
                     {
- label:'Lanjut ngobrol sama Moy dulu →',
+                      label: '💬 Lanjut ngobrol sama Moy dulu →',
                       onSelect: () => askNextCuriousQuestion()
                     }
                   ]
@@ -14155,11 +14453,11 @@
         SoundEngine.chimeConfess();
 
         const introTeaser = reason === 'long_stay'
-?'Psst... Cantiiik!! Sini deh merapat bentar! Aku perhatiin kamu udah lebih dari 15 menit betah banget diam di dalam halaman utama ini ya?! Karena kamu setia banget di sini... aku mau bocorin satu RAHASIA BESAR yang disembunyiin sama si pembuat web ini dari kamu! Mau tau nggak?!'
- :`Psst... Cantiiik!! Sini deh merapat bentar! Aku perhatiin kamu udah bolak-balik keluar-masuk halaman utama ini dan masukin kata sandi tanggal lahirmu sampai ${window.__bdayEntryCount || 5} kali ya?! Karena kamu keliatan penasaran banget... akhirnya aku kasih tau satu RAHASIA BESAR yang disembunyiin si pembuat web ini dari kamu! Mau tau nggak?!`;
+          ? '🤫 Psst... Cantiiik!! Sini deh merapat bentar! Aku perhatiin kamu udah lebih dari 15 menit betah banget diam di dalam halaman utama ini ya?! Karena kamu setia banget di sini... aku mau bocorin satu RAHASIA BESAR yang disembunyiin sama si pembuat web ini dari kamu! Mau tau nggak?! 👀✨'
+          : `🤫 Psst... Cantiiik!! Sini deh merapat bentar! Aku perhatiin kamu udah bolak-balik keluar-masuk halaman utama ini dan masukin kata sandi tanggal lahirmu sampai ${window.__bdayEntryCount || 5} kali ya?! Karena kamu keliatan penasaran banget... akhirnya aku kasih tau satu RAHASIA BESAR yang disembunyiin si pembuat web ini dari kamu! Mau tau nggak?! 👀✨`;
 
         if (stickyNote && stickyText) {
- stickyText.innerHTML =' <b>PSST... CANTIK! ADA RAHASIA BESAR!</b><br/>Karena kamu udah betah banget di halaman utama ini, aku mau bocorin satu kata sandi rahasia milik si pembuat web ini: <b style="color:#B5435E;">13032004</b>! Klik pilihan di balon obrolanku buat denger cerita lengkapnya ya!';
+          stickyText.innerHTML = '🤫 <b>PSST... CANTIK! ADA RAHASIA BESAR!</b><br/>Karena kamu udah betah banget di halaman utama ini, aku mau bocorin satu kata sandi rahasia milik si pembuat web ini: <b style="color:#B5435E;">13032004</b>! Klik pilihan di balon obrolanku buat denger cerita lengkapnya ya! 👀🗝️';
           stickyNote.classList.add('show');
         }
 
@@ -14169,11 +14467,11 @@
           28000,
           [
             {
- label:'Rahasia apaan tuh Moy?! Kasih tau dong, aku penasaran!',
+              label: '😳 Rahasia apaan tuh Moy?! Kasih tau dong, aku penasaran!',
               onSelect: () => revealSecretConfessionPasscodeStep2()
             },
             {
- label:'Hah?! Emang masih ada halaman rahasia lain di web ini?!',
+              label: '👀 Hah?! Emang masih ada halaman rahasia lain di web ini?!',
               onSelect: () => revealSecretConfessionPasscodeStep2()
             }
           ]
@@ -14214,16 +14512,16 @@
           // Perkenalan resmi Moy kepada si Cantik saat pertama kali masuk halaman utama,
           // langsung dilanjutkan ke pertanyaan kepo pertamanya!
           say(
-'Hallo Cantik, kenalin aku Moy, ciee yang ulang tahun, ciee ciee yang tambah tua, eh tunggu... kok dari kerudung pashmina, jaket hitam, celana jeans, sampai sepatu Ventela putih kita mirip banget ya?! Aku penjaga taman yang super usil, super cerewet, dan paling banyak tanya di taman tulip yang disiapkan sama pembuat web untuk nemenin kamu selama ada di taman ini loh!',
+            'Hallo Cantik, kenalin aku Moy, ciee yang ulang tahun, ciee ciee yang tambah tua, eh tunggu... kok dari kerudung pashmina, jaket hitam, celana jeans, sampai sepatu Ventela putih kita mirip banget ya?! 🤭 Aku penjaga taman yang super usil, super cerewet, dan paling banyak tanya di taman tulip yang disiapkan sama pembuat web untuk nemenin kamu selama ada di taman ini loh!',
             'laugh',
             16000,
             [
               {
- label:'Halo juga Moy! Boleh dong, mau nanya apa tuh?',
+                label: '👋 Halo juga Moy! Boleh dong, mau nanya apa tuh?',
                 onSelect: () => askNextCuriousQuestion(0)
               },
               {
- label:'Halo Moy! Baru juga masuk kok udah mau diinterogasi sih?',
+                label: '😅 Halo Moy! Baru juga masuk kok udah mau diinterogasi sih?',
                 onSelect: () => askNextCuriousQuestion(0)
               }
             ]
@@ -14247,26 +14545,26 @@
 
           if (mascot.envelopeBlocksLeft === 2) {
             if (sealText) {
- sealText.innerHTML ='WLEEE MELESET! AMPLOPNYA DIGESER MOY!<br/><span style="font-size:0.68rem; color:#8E243D;">Masih harus klik 2x lagi buat rebut dari Moy!</span>';
+              sealText.innerHTML = '😝 WLEEE MELESET! AMPLOPNYA DIGESER MOY!<br/><span style="font-size:0.68rem; color:#8E243D;">Masih harus klik 2x lagi buat rebut dari Moy!</span>';
             }
- say('Hahaha meleset Cantik!! Aku kan udah bilang namaku Moy si paling usil, mana bisa semudah itu buka amplopnya! Klik lagi sini!','laugh');
+            say('Hahaha meleset Cantik!! 😜 Aku kan udah bilang namaku Moy si paling usil, mana bisa semudah itu buka amplopnya! Klik lagi sini!', 'laugh');
           } else if (mascot.envelopeBlocksLeft === 1) {
             if (sealText) {
- sealText.innerHTML ='AMPLOPNYA LARI LAGI!<br/><span style="font-size:0.68rem; color:#8E243D;">Ayo klik 1x lagi buat lepasin segel Moy!</span>';
+              sealText.innerHTML = '🏃‍♀️💨 AMPLOPNYA LARI LAGI!<br/><span style="font-size:0.68rem; color:#8E243D;">Ayo klik 1x lagi buat lepasin segel Moy!</span>';
             }
- say('Masih belum kenaaa wleee! Untung aku pake sepatu Ventela putih jadi lariku gesit! Satu klik lagi baru aku kasih buka!','wink');
+            say('Masih belum kenaaa wleee! 😝 Untung aku pake sepatu Ventela putih jadi lariku gesit! Satu klik lagi baru aku kasih buka!', 'wink');
           } else {
             if (sealText) {
- sealText.innerHTML ='SEGEL MOY HAMPIR LEPAS!<br/><span style="font-size:0.68rem; color:#4E6E58;">Klik 1x lagi sekarang untuk membuka surat!</span>';
+              sealText.innerHTML = '😤 SEGEL MOY HAMPIR LEPAS!<br/><span style="font-size:0.68rem; color:#4E6E58;">Klik 1x lagi sekarang untuk membuka surat!</span>';
             }
- say('Aduh aduh segelku hampir copot! Klik sekali lagi deh baru aku bolehin Cantik baca suratnya!','cheeky');
+            say('Aduh aduh segelku hampir copot! 😤 Klik sekali lagi deh baru aku bolehin Cantik baca suratnya!', 'cheeky');
           }
           return true; // Masih ditahan sama Moy!
         }
 
         // Setelah amplop berhasil direbut, biarkan terbuka lalu langsung gangguin pakai kertas tempel waktu Cantik lagi baca!
         if (sealBanner) sealBanner.classList.add('is-removed');
- say('Iya deh iyaaa nih baca suratnya buat Cantik! Tapi aku bakal tetep ngoceh terus di sebelah kupingmu sambil kamu baca wleee!','cheeky');
+        say('Iya deh iyaaa nih baca suratnya buat Cantik! 😤🤍 Tapi aku bakal tetep ngoceh terus di sebelah kupingmu sambil kamu baca wleee!', 'cheeky');
         setTimeout(() => {
           if (ViewRouter.getCurrent() === 'birthday' && performance.now() >= mascot.calmedUntil) {
             showStickyNotePrank(0);
@@ -14305,8 +14603,8 @@
           }
           say(
             idx === 5
-?'Eits! Tulip putih itu kan favorit aku juga! Klik sekali lagi kalau mau rebut buat Cantik!'
- :'Hahaha bunganya aku umpetin dulu! Klik tulipnya sekali lagi dong kalau berani!',
+              ? 'Eits! Tulip putih itu kan favorit aku juga! 🤍😜 Klik sekali lagi kalau mau rebut buat Cantik!'
+              : 'Hahaha bunganya aku umpetin dulu! 🌷😝 Klik tulipnya sekali lagi dong kalau berani!',
             'laugh'
           );
           return true;
@@ -14331,10 +14629,10 @@
             cakeCard.classList.add('moy-sabotage-tilt-right');
             setTimeout(() => cakeCard.classList.remove('moy-sabotage-tilt-right'), 1100);
           }
- say('HAHAHAHA! Baru juga ditiup, 2 lilinnya aku nyalain lagi pake korek! Ayo tiup sekali lagi yang kenceng dong Cantik!','laugh', 8500);
+          say('🔥 HAHAHAHA! Baru juga ditiup, 2 lilinnya aku nyalain lagi pake korek! Ayo tiup sekali lagi yang kenceng dong Cantik! 😜🎂', 'laugh', 8500);
           const statusPill = document.getElementById('cakeStatusPill');
           if (statusPill) {
- statusPill.textContent ='2 lilin dinyalakan lagi sama Penjaga Taman Moy!';
+            statusPill.textContent = '😈 2 lilin dinyalakan lagi sama Penjaga Taman Moy!';
           }
           return true;
         }
@@ -14345,7 +14643,7 @@
       window.moyCelebratePlantedWish = (colorName = 'Tulip Putih') => {
         const wishCard = document.getElementById('wishGardenCard');
         if (wishCard) moveToElement(wishCard, 48, -32);
- say(`Waaah!! Harapanmu baru aja mekar jadi ${colorName} yang cantik banget, Cantik!! Aamiin paling kenceng ya! Sini aku jagain bunganya di taman ini biar mekar terus & nggak diganggu kumbang usil!`,'happy', 9000);
+        say(`🌷 Waaah!! Harapanmu baru aja mekar jadi ${colorName} yang cantik banget, Cantik!! Aamiin paling kenceng ya! Sini aku jagain bunganya di taman ini biar mekar terus & nggak diganggu kumbang usil! 🤍✨`, 'happy', 9000);
       };
 
       // -----------------------------------------------------------------------
@@ -14363,7 +14661,7 @@
         closeStickyBtn.addEventListener('click', () => {
           stickyNote.classList.remove('show');
           SoundEngine.chimePluck(2);
- say('Yaaah kertas tempelanku dicabut! Tunggu keusilanku berikutnya ya Cantik wleee!','wink');
+          say('Yaaah kertas tempelanku dicabut! 😭 Tunggu keusilanku berikutnya ya Cantik wleee!', 'wink');
         });
       }
 
@@ -14389,41 +14687,41 @@
 
         if (secId === 'buket' && typeof window.moyStealBackOneTulip === 'function' && window.moyStealBackOneTulip()) {
           SoundEngine.chimeError();
- say('Hehehe! Satu bunga tulip yang udah kamu petik barusan aku pasang balik ke buket! Petik ulang sana Cantik wleee!','laugh');
+          say('Hehehe! Satu bunga tulip yang udah kamu petik barusan aku pasang balik ke buket! Petik ulang sana Cantik wleee! 😈🌷', 'laugh');
           return;
         }
 
         if (secId === 'musik') {
           mascot.prop = 'peace';
           SoundEngine.chimeKey(6);
- say('DJ MOY IN THE HOUSE! Meja piringan hitamnya aku miringin dulu biar makin asik dengerin Pamungkas-nya! Wleee','laugh');
+          say('🎧 DJ MOY IN THE HOUSE! Meja piringan hitamnya aku miringin dulu biar makin asik dengerin Pamungkas-nya! Wleee 😜💿', 'laugh');
           return;
         }
 
         if (secId === 'polaroid') {
           mascot.prop = 'peace';
           SoundEngine.chimeKey(3);
- say('Cieee liatin foto polaroid ya Cantik? Bingkainya aku senggol biar miring semua hehehe!','wink');
+          say('📸 Cieee liatin foto polaroid ya Cantik? Bingkainya aku senggol biar miring semua hehehe! ✌️😜', 'wink');
           return;
         }
 
         if (secId === 'galaksi') {
           mascot.prop = 'tulip';
           SoundEngine.chimeKey(5);
- say('Wuuuush! Awas jangan kelamaan liat galaksi tulipnya Cantik, nanti pusing liat aku muter-muter di sini!','laugh');
+          say('🌌 Wuuuush! Awas jangan kelamaan liat galaksi tulipnya Cantik, nanti pusing liat aku muter-muter di sini! 🌀😝', 'laugh');
           return;
         }
 
         if (secId === 'kue') {
           mascot.prop = 'matcha';
           SoundEngine.chimeKey(1);
- say('Hati-hati tiup lilinnya Cantik, aku udah siap-siap bawa korek buat nyalain balik lho hehehe!','cheeky');
+          say('🎂 Hati-hati tiup lilinnya Cantik, aku udah siap-siap bawa korek buat nyalain balik lho hehehe! 🔥😜', 'cheeky');
           return;
         }
 
         // Keusilan andalan: tempel kertas catatan usil di tengah layar!
         showStickyNotePrank();
- say('Hehehe! Aku tempelin catatan usil di tengah layar biar kamu keganggu bacanya!','laugh');
+        say('Hehehe! Aku tempelin catatan usil di tengah layar biar kamu keganggu bacanya! 😜📝', 'laugh');
       }
 
       // -----------------------------------------------------------------------
@@ -14445,9 +14743,9 @@
         ConfettiFX.burst(mascot.x, mascot.y - 60, 26);
 
         const bonkReplies = [
-'ADUH!! Sakit tauuu Cantik! Iya-iya aku minggir ke pojokan 10 detik deh!',
-'AAAA dijitak lagi!! Ampun Cantik! Aku diem bentar deh di pojok, jangan dijitak terus!',
-'Waaah galak banget! Oke aku kalem 10 detik... tapi habis itu aku gangguin lagi ya wleee!'
+          'ADUH!! Sakit tauuu Cantik! 😣💥 Iya-iya aku minggir ke pojokan 10 detik deh!',
+          ' AAAA dijitak lagi!! 😭🌷 Ampun Cantik! Aku diem bentar deh di pojok, jangan dijitak terus!',
+          'Waaah galak banget! 😵💫 Oke aku kalem 10 detik... tapi habis itu aku gangguin lagi ya wleee!'
         ];
         say(bonkReplies[(mascot.bonkCount - 1) % bonkReplies.length], 'bonked', 6500);
 
@@ -14458,7 +14756,7 @@
         setTimeout(() => {
           if (ViewRouter.getCurrent() === 'birthday' && performance.now() >= mascot.calmedUntil - 100) {
             updateHud();
- say('Hehehe udah 10 detik! Pusingku udah ilang, saatnya gangguin Cantik lagi!!','laugh');
+            say('Hehehe udah 10 detik! Pusingku udah ilang, saatnya gangguin Cantik lagi!! 😈🌷', 'laugh');
           }
         }, 10100);
       }
@@ -14484,12 +14782,12 @@
             moveToElement(card, (Math.random() > 0.5 ? 1 : -1) * 145, -12);
 
             const secTaunts = {
- surat:'Masih baca surat ya Cantik? Awas jangan baper lho wleee!',
- buket:'Hayo mau petik tulip yang mana? Tulip putih di tengah itu punya aku ya!',
- musik:'Wah masuk bagian musik! Putar yang kenceng dong Cantik biar aku bisa joget!',
- polaroid:'Cieee liat-liat dinding polaroid... Awas nanti fotonya aku halangin semua lho!',
- galaksi:'Galaksi tulip 3D-nya bagus kan? Coba puter yang kenceng kalau berani!',
- kue:'Bagian tiup lilin nih! Siap-siap ya Cantik, lilinnya bakal aku nyalain balik hehehe!'
+              surat: 'Masih baca surat ya Cantik? Awas jangan baper lho wleee! 💌😜',
+              buket: 'Hayo mau petik tulip yang mana? Tulip putih di tengah itu punya aku ya! 🌷😝',
+              musik: 'Wah masuk bagian musik! Putar yang kenceng dong Cantik biar aku bisa joget! 💿🎧',
+              polaroid: 'Cieee liat-liat dinding polaroid... Awas nanti fotonya aku halangin semua lho! 📸😜',
+              galaksi: 'Galaksi tulip 3D-nya bagus kan? Coba puter yang kenceng kalau berani! 🌌✨',
+              kue: 'Bagian tiup lilin nih! Siap-siap ya Cantik, lilinnya bakal aku nyalain balik hehehe! 🎂🔥'
             };
             if (secTaunts[entry.target.id]) {
               say(secTaunts[entry.target.id], 'wink');
@@ -14956,7 +15254,7 @@
         if (el) el.addEventListener('click', () => {
           SoundEngine.chimeUnlock();
           playTulipBloomTransition(
-`Selamat Ulang Tahun, ${BIRTHDAY_CONFIG.recipientName}.`,
+            `Selamat Ulang Tahun, ${BIRTHDAY_CONFIG.recipientName}! 🤍🌷`,
             { confession: false },
             () => {
               ViewRouter.show('birthday');
@@ -15465,7 +15763,7 @@
       const TULIP_PALETTES = {
         white: {
           label: 'Tulip Putih',
-          dotClass: 'dot-white',
+          emoji: '🤍',
           main0: '#E7D9C9', main1: '#FFFDF8', main2: '#FFFFFF',
           side0: '#DECDBD', side1: '#FBF5EE', side2: '#FFFFFF',
           back0: '#CDBAA6', back1: '#F2E7DC',
@@ -15477,7 +15775,7 @@
         },
         rose: {
           label: 'Tulip Merah Muda',
-          dotClass: 'dot-rose',
+          emoji: '🌸',
           main0: '#D56482', main1: '#F49BB2', main2: '#FFD8E3',
           side0: '#C45372', side1: '#ED89A4', side2: '#FFC5D5',
           back0: '#A9415E', back1: '#DE7895',
@@ -15489,7 +15787,7 @@
         },
         butter: {
           label: 'Tulip Mentega',
-          dotClass: 'dot-butter',
+          emoji: '💛',
           main0: '#D99432', main1: '#F7C65E', main2: '#FFF0B8',
           side0: '#C98324', side1: '#F1B949', side2: '#FFE79E',
           back0: '#B2701B', back1: '#E5A83A',
@@ -15783,7 +16081,7 @@
           id: Date.now(),
           text,
           color: colorKey,
-          dotClass: pal.dotClass,
+          emoji: pal.emoji,
           colorLabel: pal.label,
           dateLabel: new Date().toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })
         };
@@ -15799,7 +16097,7 @@
           return;
         }
         plantedWrap.style.display = 'block';
-        plantedCount.textContent = `${list.length} harapan tersimpan`;
+        plantedCount.textContent = `${list.length} tulip harapan sudah mekar 🌱`;
         plantedList.innerHTML = '';
 
         list.forEach((item, idx) => {
@@ -15807,12 +16105,12 @@
           const btn = document.createElement('button');
           btn.type = 'button';
           btn.className = 'planted-wish-pill' + (item.id === highlightId ? ' active' : '');
-          btn.innerHTML = `<span class="swatch-dot ${item.dotClass || 'dot-white'}" aria-hidden="true"></span><span>${shortTitle}</span>`;
+          btn.innerHTML = `<span>${item.emoji || '🌷'}</span><span>${shortTitle}</span>`;
           btn.addEventListener('click', () => {
             Array.from(plantedList.children).forEach((el) => el.classList.remove('active'));
             btn.classList.add('active');
             previewText.textContent = `"${item.text}"`;
-            previewMeta.textContent = `${item.colorLabel || 'Tulip Putih'} · ${item.dateLabel}`;
+            previewMeta.textContent = `${item.emoji || '🌷'} Mekar sebagai ${item.colorLabel || 'Tulip Putih'} · Ditanam pada ${item.dateLabel}`;
             previewBox.classList.add('show');
             SoundEngine.chimeKey((idx % 6) + 1);
             if (window.MotionSystem) window.MotionSystem.springPop(previewBox, { fromScale: 0.96, y: 8, duration: 0.34 });
@@ -15824,7 +16122,7 @@
           const chosen = list.find((it) => it.id === highlightId) || list[0];
           if (chosen) {
             previewText.textContent = `"${chosen.text}"`;
-            previewMeta.textContent = `${chosen.colorLabel || 'Tulip Putih'} · ${chosen.dateLabel}`;
+            previewMeta.textContent = `${chosen.emoji || '🌷'} Mekar sebagai ${chosen.colorLabel || 'Tulip Putih'} · Ditanam pada ${chosen.dateLabel}`;
             previewBox.classList.add('show');
           }
         }
@@ -15838,13 +16136,13 @@
         const pal = TULIP_PALETTES[colorKey] || TULIP_PALETTES.white;
         isAnimating = true;
         submitBtn.disabled = true;
-        submitBtn.textContent = 'Menanam harapan...';
+        submitBtn.textContent = '✨ Sedang Menumbuhkan Tulip Harapanmu...';
         plantAnotherBtn.style.display = 'none';
         statusNote.textContent = '';
 
         const clean = wishText.replace(/\s+/g, ' ').trim();
         miniText1.textContent = clean.slice(0, 22) + (clean.length > 22 ? '…' : '');
-        miniText2.textContent = clean.length > 22 ? clean.slice(22, 46) + (clean.length > 46 ? '…' : '') : 'Semoga terkabul';
+        miniText2.textContent = clean.length > 22 ? clean.slice(22, 46) + (clean.length > 46 ? '…' : '') : 'Semoga diaminkan semesta 🤍';
 
         resetStageToIdle();
 
@@ -15856,12 +16154,12 @@
           });
           isBloomed = true;
           stageBox.classList.add('bloom-glow');
-          stageCaption.textContent = `Harapanmu mekar sebagai ${pal.label}. Semoga semesta mengaminkannya.`;
+          stageCaption.textContent = `🌷 Harapanmu sudah mekar sebagai ${pal.label} & terbang ke langit! Semoga semesta mengaminkannya ya, Cantik 🤍✨`;
           const saved = saveWish(wishText, colorKey);
           renderPlantedWishes(saved.id);
           isAnimating = false;
           submitBtn.disabled = false;
-          submitBtn.textContent = 'Tanam Harapan';
+          submitBtn.textContent = '🌱 Tanam Harapan & Terbangkan ✨';
           plantAnotherBtn.style.display = 'inline-flex';
           return;
         }
@@ -15874,13 +16172,13 @@
             isAnimating = false;
             isBloomed = true;
             submitBtn.disabled = false;
-            submitBtn.textContent = 'Tanam Harapan';
+            submitBtn.textContent = '🌱 Tanam Harapan & Terbangkan ✨';
             plantAnotherBtn.style.display = 'inline-flex';
 
             const saved = saveWish(wishText, colorKey);
             renderPlantedWishes(saved.id);
-            statusNote.textContent = 'Harapanmu sudah tersimpan di bawah.';
-            stageCaption.textContent = `${pal.label} harapanmu telah mekar. Semoga terkabul di waktu terbaik.`;
+            statusNote.textContent = `✨ Harapanmu sudah tersimpan & mekar di Kebun Harapanmu di bawah! (Klik bunganya buat tebar kilau ✨)`;
+            stageCaption.textContent = `🤍 ${pal.label} harapanmu sudah mekar sempurna & doamu terbang ke angkasa. Semoga semesta mengaminkannya di waktu terindah ✨`;
 
             // Animasi hidup abadi: bunga bergoyang lembut di poros batang (210, 154), daun bernapas, & kupu-kupu mengepak manis!
             ambientTweens.push(
@@ -15903,7 +16201,7 @@
 
         // BABAK 1: Surat harapan cat air muncul & terlipat berkilau
         tl.call(() => {
-          stageCaption.textContent = 'Melipat surat harapanmu...';
+          stageCaption.textContent = '✉️ Melipat surat harapanmu dengan hangat...';
           SoundEngine.chimeEnvelope();
           emitBurst(210, 110, 20, ['#FFF6C4', '#F8C4D4', '#FFFFFF'], 2.2, 0.015);
         })
@@ -15913,7 +16211,7 @@
 
         // BABAK 2: Benih tulip emas jatuh tertanam ke pot -> akar bercahaya menjalar di dalam tanah pot!
         tl.call(() => {
-          stageCaption.textContent = 'Menanam benih ke dalam pot...';
+          stageCaption.textContent = '🌰 Suratmu menjelma benih tulip emas, tertanam & menumbuhkan akar halus...';
           SoundEngine.chimePluck(3);
           emitBurst(210, 114, 26, ['#FFE58A', '#FFF9DC', '#F5B0C2'], 2.7, 0.02);
         })
@@ -15946,7 +16244,7 @@
 
         // BABAK 3: Sinar matahari pagi + 5 embun menyiram tanah -> tunas bayi menyembul!
         tl.call(() => {
-          stageCaption.textContent = 'Tunas kecil mulai tumbuh...';
+          stageCaption.textContent = '💧 Embun & sinar pagi membangunkan benihmu — tunas hijau mungil mulai menyembul!';
           SoundEngine.chimeKey(5);
         })
           .to(sunRays, { opacity: 0.85, x: 0, duration: 0.9, ease: 'power2.out' })
@@ -15959,7 +16257,7 @@
 
         // BABAK 4: Batang melengkung tumbuh tinggi & 3 daun cat air membentang organik!
         tl.call(() => {
-          stageCaption.textContent = 'Batang dan daun mulai tumbuh...';
+          stageCaption.textContent = '🌿 Batang tulip menjulang & tiga daun cat air membentang lembut...';
           SoundEngine.chimePluck(4);
         })
           .to(babySprout, { opacity: 0, scale: 0.4, duration: 0.35 })
@@ -15972,7 +16270,7 @@
 
         // BABAK 5: Kuncup hijau pucat muncul & membengkak penuh rona warna tepat di ujung batang (210, 154)!
         tl.call(() => {
-          stageCaption.textContent = 'Kuncup bersiap mekar...';
+          stageCaption.textContent = '🌱 Kuncup tulip mulai membengkak dan bersiap mekar...';
           SoundEngine.chimeKey(6);
         })
           .to(closedBud, { opacity: 1, scale: 1.05, duration: 0.72, ease: 'back.out(1.6)', svgOrigin: '210 154' })
@@ -15982,7 +16280,7 @@
         // BABAK 6: 9 KELOPAK CAT AIR MEKAR LEBAR SIMETRIS DI POROS (210, 154) + BENANG SARI EMAS + 2 KUPU-KUPU!
         tl.call(() => {
           stageBox.classList.add('bloom-glow');
-          stageCaption.textContent = `${pal.label} mulai mekar...`;
+          stageCaption.textContent = `🌷 ${pal.label} harapanmu mekar lebar sempurna kelopak demi kelopak... ✨`;
           SoundEngine.chimeCelebration();
           emitBurst(210, 126, 46, [pal.spark, '#FFFFFF', '#FFE89E', '#F8C4D4'], 3.3, 0.022, [2.2, 5.4], true);
           const boxRect = stageBox.getBoundingClientRect();
@@ -16013,7 +16311,7 @@
 
         // BABAK 7: Pesawat kertas cahaya lepas landas dari jantung bunga & terbang melengkung menuju langit!
         tl.call(() => {
-          stageCaption.textContent = 'Menerbangkan doamu ke langit...';
+          stageCaption.textContent = '✈️ Pesawat kertas cahaya menerbangkan doamu tinggi ke langit... ✨';
           SoundEngine.chimeConfess();
           emitBurst(210, 134, 24, ['#FFF7C8', '#FFFFFF', '#F8C6D6'], 2.4, 0.012, [2, 4.5], true);
         })
@@ -16098,7 +16396,7 @@
         const val = textarea.value.trim();
         if (!val) {
           SoundEngine.chimeError();
-          statusNote.textContent = 'Tulis dulu harapan atau keinginanmu di atas ya.';
+          statusNote.textContent = '🌷 Tulis dulu harapan atau keinginanmu di kertas atas (atau klik salah satu contoh ide cepat ya)!';
           textarea.focus();
           return;
         }
@@ -16112,7 +16410,7 @@
         charCount.textContent = '0 / 280';
         plantAnotherBtn.style.display = 'none';
         statusNote.textContent = '';
-        stageCaption.textContent = '';
+        stageCaption.textContent = 'Pot cat air sudah siap lagi! Tuliskan harapan berikutnya yang ingin kamu tanam & terbangkan 🌱✨';
         resetStageToIdle();
         textarea.focus();
         SoundEngine.chimeKey(2);
@@ -16259,6 +16557,6 @@
       }).observe(el, { attributes: true, attributeFilter: ['class'] });
     });
   })();
-</script>
+  </script>
 </body>
 </html>
